@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T10:27:38Z",
+  "generated_at": "2026-11-29T10:25:02Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-11-25",
-    "until": "2026-11-28"
+    "since": "2026-11-26",
+    "until": "2026-11-29"
   },
   "notices": [
     {
@@ -30848,7 +30848,13 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01820770&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-18"
+      "award_lookup_at": "2026-11-18",
+      "winner": "리더스시스템즈",
+      "bid_count": 60,
+      "award_amount_eok": 0.587,
+      "win_rate_pct": 97.458,
+      "status": "낙찰",
+      "award_to_budget_pct": 95.0
     },
     {
       "source": "g2b_api",
@@ -135758,14 +135764,14 @@
     }
   ],
   "stats": {
-    "raw": 147,
-    "classified": 136,
+    "raw": 100,
+    "classified": 93,
     "stored": 2400,
     "band": 521,
-    "with_winner": 824,
+    "with_winner": 825,
     "awards": {
-      "fetched": 2172,
-      "updated": 2
+      "fetched": 1469,
+      "updated": 1
     },
     "scope": {
       "생성형·Agent": 234,
@@ -135773,5 +135779,5 @@
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-11-28T10:27:37Z"
+  "reclassified_at": "2026-11-29T10:25:02Z"
 }
