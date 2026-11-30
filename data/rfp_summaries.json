@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T10:27:28Z",
+  "generated_at": "2026-11-30T11:46:07Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -25819,6 +25819,485 @@
           "최초 납품기한은 2026년 12월 28일까지이며 검수 후 10km 이내 지정장소로 사후 1회 이동·설치가 필요합니다.",
           "건물 측 전원 증설, 통신·배선 공사 및 냉방설비 공사 등은 공급범위에서 제외됩니다.",
           "취득한 내부 자료 및 네트워크 정보 유출 금지 등 보안 의무를 준수해야 합니다."
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01864051": {
+      "bid_no": "R26BK01864051",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:45:46Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "전남대학교 AI 기본 교육·연구용 GPU 클러스터 구축 사업 제안요청서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        },
+        {
+          "name": "전남대학교 AI 기본 교육·연구용 GPU 클러스터 구축_입찰공고서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "긴급입찰사유서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864051&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약 체결일로부터 ~2027. 10. 31일 이내(설치",
+        "sme_only": true,
+        "big_firm_limit": true
+      },
+      "chars": 38515,
+      "summary": {
+        "overview": "전남대학교 AI 컴퓨팅센터에 AI 기본 교육 및 연구용 150PF 규모 GPU 클러스터를 구축하고 학내망과 연동하기 위한 사업입니다. 고성능 GPU 서버 및 InfiniBand 스위치 등 장비의 공급, 설치·시운전, 클러스터 인프라 구성, 운영 교육 및 3년간의 사후관리 서비스를 포함합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 평가하며, 기술능력평가 점수가 배점한도의 85%(76.5점) 이상인 적격자 중 고득점 순으로 우선협상을 진행합니다.",
+        "tasks": [
+          "고성능 GPU 서버 및 InfiniBand 스위치 공급",
+          "800Gb/s XDR 클러스터 네트워크 구성 및 학내망 연동",
+          "장비 납품, 현장 설치, 시험 운전 및 성능 실측",
+          "GPU 가상화 및 다중 노드 클러스터 운영 환경 구축",
+          "운영 관리자 및 사용자 대상 교육 실시",
+          "3년간 무상점검, 수리 및 사후관리 서비스 지원"
+        ],
+        "tech": [
+          "GPU 서버 (NVIDIA DGX B300)",
+          "InfiniBand 스위치 (XDR 800Gb/s)",
+          "ConnectX-8 VPI / BlueField-3 DPU",
+          "OSFP 광 트랜시버 및 광케이블",
+          "NVIDIA DGX OS 7 / CUDA / NCCL",
+          "GPU 분할 가상화"
+        ],
+        "requirements": [
+          "나라장터에 컴퓨터서버(4321150102) 제조 또는 공급 물품 등록 업체",
+          "소프트웨어사업자(컴퓨터관련서비스업, 1468) 및 정보통신공사업(0036) 모두 등록한 업체",
+          "직접생산확인증명서(정보인프라구축서비스, 8111179901) 소지 업체",
+          "중·소기업 또는 소상공인 확인서를 소지한 중소기업자 (대기업 및 상호출자제한기업집단 참여 불가)"
+        ],
+        "cautions": [
+          "본 사업은 공동수급(공동계약) 및 하도급을 허용하지 않음 (단독 입찰)",
+          "계약 체결 후 10일 이내에 제조사 정품보증서, 공급확약서 및 기술지원확약서 제출 필수",
+          "설치 완료 후 수요기관 요구사양 기반 최대 240시간 이상 연속 시운전 실시 필요",
+          "사업 수행 중 취득한 비공개 정보 누출 금지 및 보안서약서·비밀유지계약서 제출 준수"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01864384": {
+      "bid_no": "R26BK01864384",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864384&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864384&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:43:46Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864384&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "5. 입찰공고문(서버).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864384&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 29593,
+      "summary": {
+        "overview": "본 사업은 중소·중견 조선해양기자재 기업의 지능형 시험평가 지원을 위해 클라우드 기반 AI 플랫폼 운용 서버 인프라를 구축하는 사업입니다. AI 연산 및 스토리지 서버, L2 스위치, 통합 보안 시스템(UTM) 등 하드웨어를 도입하고 시계열 데이터 수집·저장·보안 체계를 구현합니다. 계약 체결일로부터 12주 이내에 장비 납품과 시운전 및 운용 교육을 완료해야 합니다.",
+        "evaluation": "규격가격동시입찰 방식으로 진행되며, 기술(규격)평가 배점한도 100점 중 85점 이상인 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "AI 연산 및 스토리지 서버 구축",
+          "L2 스위치 및 네트워크 인프라 구성",
+          "통합 보안 시스템(UTM) 도입 및 보안 적용",
+          "스마트 랙 및 전원 이중화 환경 구성",
+          "시험 데이터 수집·저장·검색 체계 구현",
+          "장비 시운전 및 운용 교육 수행"
+        ],
+        "tech": [
+          "GPU 서버 (NVIDIA RTX 6000 Ada)",
+          "스토리지 서버 (SATA SSD/HDD, RAID)",
+          "L2 스위치 (10GbE)",
+          "통합 보안 시스템 (UTM)",
+          "스마트 랙 (Smart PDU)",
+          "LLM 추론 환경"
+        ],
+        "requirements": [
+          "컴퓨터관련서비스사업(업종코드 1468) 입찰참가등록 업체",
+          "컴퓨터서버, 터미널서버 또는 AI서버 세부품명 등록 업체",
+          "중소기업 또는 소상공인확인서 소지 업체",
+          "제조사 발행 정품공급확약서 또는 기술지원확약서 제출 가능 업체",
+          "국가계약법상 부정당업자 제재 및 조세포탈 결격사유가 없는 업체"
+        ],
+        "cautions": [
+          "공동수급(공동계약) 불허",
+          "제안서 나라장터 전자제출 외에 출력본 5부를 마감일까지 우편 또는 직접 제출 필수",
+          "납품기한은 계약 후 12주 이내이며 하자보증기간 3년(무상 SW 업데이트 포함) 적용",
+          "발주기관 승인 없는 외부 AI 서비스 및 국외 클라우드로의 데이터 전송 금지"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01866195": {
+      "bid_no": "R26BK01866195",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-11-30T11:44:24Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 과업내용서.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "수의견적 제출 안내공고.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3. 서비스 수준 협약서(SLA).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866195&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 19155,
+      "summary": {
+        "overview": "인천교통공사의 2027년 생성형 AI 기반 업무지원 서비스 제공 및 운영을 위한 용역입니다. 이용자 계정 관리, 사용자 인증, 서비스 운영 및 보안관리를 포함하여 공사 업무를 지원하는 생성형 AI 서비스를 안전하게 운용하는 것을 목적으로 합니다.",
+        "evaluation": "예정가격 대비 낙찰하한선 88% 이상 최저가 투찰자 중 수의계약 배제사유가 없는 업체를 계약상대자로 결정합니다.",
+        "tasks": [
+          "생성형 AI 업무지원 서비스 제공 및 운영",
+          "사용자 계정 생성·관리 및 인증",
+          "서비스 이용현황 및 접속기록 관리",
+          "보안관리 및 기술지원",
+          "SLA 기준(가용률 99.9%) 준수 및 장애 대응"
+        ],
+        "tech": [
+          "생성형 AI",
+          "LLM",
+          "클라우드 인프라"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "소기업 또는 소상공인 확인서 보유 업체",
+          "수의계약 배제사유에 해당하지 않는 업체",
+          "과업내용서상의 서비스·운영환경·보안요건 충족 업체"
+        ],
+        "cautions": [
+          "공동도급 투찰 불가",
+          "하도급은 원칙적으로 불허하며 위반 시 입찰참가자격 제한 조치",
+          "엄격한 정보보안 수칙 적용 (위규 시 감점, 보안 위약금 부과 및 부정당업자 제재)",
+          "회계연도 개시 전 계약으로 예산 미확정 시 계약 미체결 가능 및 실제 착수일 기준 정산"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01866213": {
+      "bid_no": "R26BK01866213",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:43:30Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 구매규격서(긴급).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 입찰공고문(긴급).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true,
+        "subcontract_limit": true
+      },
+      "chars": 20128,
+      "summary": {
+        "overview": "대신대학교의 외국인 유학생 상담 AI 플랫폼 구축을 위한 통합 데이터 인프라(H.W.) 도입 사업입니다. 기존 데이터 증가와 장비 노후화에 대응하여 학사 행정 서비스의 안정성을 확보하는 것을 목적으로 합니다. WEB·WAS·DB 서버, 스토리지, SAN스위치, 이중화 솔루션 등의 구비 및 인프라 설치·설정을 수행합니다.",
+        "evaluation": "규격·가격 분리 동시입찰 방식으로 진행되며 규격 적합 판정을 받은 업체 중 예정가격 대비 낙찰하한율 86.245% 이상 최저가순으로 적격심사를 실시해 낙찰자를 결정합니다.",
+        "tasks": [
+          "장비 반입 및 랙 실장",
+          "Windows Server 2025 및 펌웨어 설치",
+          "네트워크 및 RAID 구성",
+          "SAN 존 설정 및 스토리지 볼륨 할당",
+          "DB 서버 이중화 솔루션 설치 및 구성",
+          "통합 동작 및 Fail-over 시험"
+        ],
+        "tech": [
+          "x86 서버(Intel Xeon 6)",
+          "SAN 스토리지",
+          "32Gbps FC SAN 스위치",
+          "Active-Standby 서버 이중화 솔루션",
+          "Windows Server 2025",
+          "Oracle DBMS 이중화 지원"
+        ],
+        "requirements": [
+          "나라장터 '컴퓨터서버' 물품 입찰참가자격 등록 업체",
+          "정보통신공사업 면허 및 소프트웨어사업자 등록 업체",
+          "중·소기업·소상공인 또는 중견기업 확인서 소지 업체",
+          "품목별 제조사 물품공급·기술지원 확약서 제출 가능 업체",
+          "부정당업자 제재 및 파산·회생 절차가 진행 중이지 않은 업체"
+        ],
+        "cautions": [
+          "규격서 서류는 대신대학교 총무처에 직접 방문 제출해야 함 (우편/전자 제출 불가)",
+          "계약일로부터 10일 이내 설치 완료 준수 (긴급 납품)",
+          "공동수급 및 하도급 금지 (단, 제조사 기술지원 인력의 설치 참여는 예외)",
+          "기존 데이터 이관, DBMS 설치, 앱 개발 및 전산실 공사는 본 사업 범위에서 제외"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01866488": {
+      "bid_no": "R26BK01866488",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:44:10Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "3. 규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 공고서(원본).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 공고서(변환본).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 30일",
+        "sme_only": true
+      },
+      "chars": 12166,
+      "summary": {
+        "overview": "본 사업은 한국기술교육대학교 AI 챗봇의 안정적인 서비스 제공을 위해 OpenAI 및 Anthropic Claude의 공식 API 이용 크레딧을 구매하는 사업입니다. 발주기관이 기존에 보유한 서비스별 결제 계정에 직접 충전하는 방식으로 공급됩니다. 시스템 개발이나 플랫폼 제공, 운영관리 및 유지보수 용역은 포함되지 않는 순수 크레딧 공급 계약입니다.",
+        "evaluation": "예정가격의 88% 이상 최저가격으로 견적서를 제출한 자를 계약상대자로 결정하는 제한적 최저가(수의계약) 방식입니다.",
+        "tasks": [
+          "OpenAI API 크레딧 충전 (USD 28,000)",
+          "Anthropic Claude API 크레딧 충전 (USD 28,000)",
+          "발주기관 기존 결제 계정 대상 분할/직접 충전",
+          "충전 결과 증빙자료 제출 및 정상 작동 확인"
+        ],
+        "tech": [
+          "OpenAI API",
+          "Anthropic Claude API",
+          "SaaS API"
+        ],
+        "requirements": [
+          "인공지능(AI)소프트웨어(4323269801) 입찰참가자격 등록업체",
+          "소프트웨어사업자(컴퓨터관련서비스사업[업종코드: 1468]) 등록업체",
+          "소기업 및 소상공인 확인서 소지업체",
+          "조세포탈 등 유죄판결 확정 후 2년 미경과자"
+        ],
+        "cautions": [
+          "공동계약 불가",
+          "크레딧 충전 후 기존 API Key 및 서비스 연동이 변경 없이 유지되어야 함",
+          "1순위 낙찰 대상자는 연락 수신 후 7일 이내 물품공급 가능여부 통보 필요 (낙찰 포기 시 향후 본교 공고 참여 제한)",
+          "발주기관의 사전 승인 시 회차별 분할 충전 가능"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01867185": {
+      "bid_no": "R26BK01867185",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867185&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867185&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867185&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867185&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:45:09Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "견적공고문_화학촉매 Spark.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867185&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "DGXSpark 용도 설명 및 구매 사양서_화학촉매 Spark.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867185&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 7684,
+      "summary": {
+        "overview": "본 사업은 국가과학기술연구회 국가과학AI연구센터의 자율실험실 화학촉매 합성 실험 데이터 분석 및 연구지원 AI 에이전트 개발에 필요한 연구장비를 구매하는 건입니다. 개인용 AI 슈퍼컴퓨터인 NVIDIA DGX Spark 2대를 납품받아 지정 장소 설치 및 정상 구동을 목표로 합니다.",
+        "evaluation": "일반경쟁(총액) 전자입찰에 의한 수의견적 최저가 낙찰 방식으로 진행됩니다.",
+        "tasks": [
+          "NVIDIA DGX Spark 2대 납품",
+          "현장 설치 및 정상 구동 확인",
+          "엔비디아 코리아 정품 공급자 증명원 제출",
+          "납품일로부터 1년 무상 하자보증"
+        ],
+        "tech": [
+          "NVIDIA DGX Spark",
+          "NVIDIA Blackwell GPU",
+          "Arm CPU",
+          "128GB LPDDR5x 통합 메모리",
+          "4TB NVMe SSD",
+          "ConnectX-7 NIC 200Gbps"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 1468) 또는 기타자유업종(9999) 등록 업체",
+          "공동수급 불가",
+          "하도급 불가",
+          "조세포탈 등 부정당업자 제재 결격사유가 없는 업체"
+        ],
+        "cautions": [
+          "납품 기한은 계약 후 20일(3주) 이내임",
+          "공동수급 및 하도급 투찰 불가",
+          "엔비디아 코리아 정품 공급을 증명하는 공급자 증명원 제출 필수",
+          "면세사업자도 부가가치세 포함 금액으로 투찰해야 함"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01867203": {
+      "bid_no": "R26BK01867203",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867203&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867203&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867203&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867203&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:45:26Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "견적공고문_AI Ready Spark.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867203&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "용도_설명_및_구매_사양서_AI Ready Spark.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867203&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 7992,
+      "summary": {
+        "overview": "본 사업은 국가과학기술연구회 국가과학AI연구센터의 과학기술 연구데이터 AI-ready화 및 연구지원 AI 에이전트 개발을 위한 연구장비를 구매하는 건입니다. AI 슈퍼컴퓨터인 NVIDIA DGX Spark 1대와 데이터 백업용 외장 SSD 4개를 구매하여 현장에 납품하고 정상 구동을 확인하는 것을 목표로 합니다.",
+        "evaluation": "예정가격을 작성하지 않는 일반경쟁(총액) 입찰로 수의견적 최저가 낙찰 방식을 적용합니다.",
+        "tasks": [
+          "NVIDIA DGX Spark 1대 납품",
+          "외장 SSD 8TB 4개 납품",
+          "연구장비 현장 납품 및 정상 구동 확인",
+          "엔비디아 코리아 정품 공급자 증명원 제출"
+        ],
+        "tech": [
+          "NVIDIA DGX Spark",
+          "NVIDIA Blackwell GPU",
+          "NVIDIA DGX OS",
+          "ConnectX-7 NIC 200Gbps",
+          "NVMe SSD",
+          "외장 SSD 8TB"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 또는 기타자유업종(업종코드 9999) 등록 업체",
+          "엔비디아 코리아 정품 공급자 증명원 제출 가능 업체"
+        ],
+        "cautions": [
+          "계약 후 7일 이내의 짧은 납품 기한 준수",
+          "공동수급 및 하도급 불가",
+          "주장비에 대한 엔비디아 코리아 정품 공급자 증명원 제출 필수",
+          "납품일로부터 1년간 무상 하자보증 제공"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01867237": {
+      "bid_no": "R26BK01867237",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867237&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867237&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867237&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867237&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-11-30T11:44:53Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "견적공고문_화학촉매 Spark.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867237&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "DGXSpark 용도 설명 및 구매 사양서_화학촉매 Spark.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867237&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 7685,
+      "summary": {
+        "overview": "본 사업은 국가과학기술연구회 국가과학AI연구센터의 자율실험실 화학촉매 합성 실험 데이터 분석 및 연구지원 AI 에이전트 개발을 위해 추진됩니다. 개인용 AI 슈퍼컴퓨터인 NVIDIA DGX Spark 2대를 구매하고 납품 및 설치를 수행합니다. 계약 후 21일 이내 국가과학AI연구센터 내 설치 완료 및 정상 구동을 목표로 합니다.",
+        "evaluation": "일반경쟁(총액) 대상으로서 수의견적을 통한 최저가 낙찰 방식으로 진행됩니다.",
+        "tasks": [
+          "NVIDIA DGX Spark 2대 납품 및 현장 설치",
+          "장비 정상 구동 확인",
+          "엔비디아 코리아 정품 공급자 증명원 제출",
+          "납품 후 1년간 무상 하자보증 제공"
+        ],
+        "tech": [
+          "NVIDIA DGX Spark",
+          "NVIDIA Blackwell 아키텍처 GPU",
+          "20코어 Arm CPU",
+          "128GB LPDDR5x 통합 메모리",
+          "4TB NVMe M.2 SSD",
+          "NVIDIA DGX OS"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 1468) 또는 기타자유업종(9999) 등록 업체",
+          "엔비디아 코리아 정품 공급자 증명원 제출 가능 업체",
+          "조세포탈 등 부정당업자 제재 결격사유가 없는 자"
+        ],
+        "cautions": [
+          "공동수급 및 하도급 참여 불가",
+          "계약 후 21일 이내 빠른 납품 기한 준수 필요",
+          "엔비디아 코리아 정품 공급을 증명하는 공급자 증명원 제출 필수",
+          "수요기관 지정 위치 설치 후 정상 구동 검증 완료 필요"
         ]
       },
       "model": "gemini-3.5-flash",
