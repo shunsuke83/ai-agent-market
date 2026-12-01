@@ -1,11 +1,378 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:34:19Z",
+  "generated_at": "2026-12-01T19:13:07Z",
   "range": {
-    "since": "2026-11-16",
-    "until": "2026-11-30"
+    "since": "2026-11-29",
+    "until": "2026-12-02"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00309954",
+      "title": "Physical AI기반 인실리코 플랫폼 개발 운영환경",
+      "org": "건양대학교 산학협력단",
+      "order_org": "건양대학교 산학협력단",
+      "registered_at": "2026-12-01 22:17",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 2.5,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309954&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00309857",
+      "title": "전기차 충전인프라 AI 화재감시 시스템 도입",
+      "org": "서울에너지공사",
+      "order_org": "서울에너지공사",
+      "registered_at": "2026-12-01 18:15",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-04 23:59",
+      "asign_budget_eok": 10.9632,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309857&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309857&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309857&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00309808",
+      "title": "데이터안심구역 AI 기반 데이터 분석·활용 플랫폼 구축",
+      "org": "강원대학교 산학협력단",
+      "order_org": "강원대학교 산학협력단",
+      "registered_at": "2026-12-01 17:48",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 0.998,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309808&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309808&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00309796",
+      "title": "2027년 서울 AI 허브 건물(시설·미화)관리 용역 입찰_PA202602942",
+      "org": "서울대학교산학협력단",
+      "order_org": "서울대학교산학협력단",
+      "registered_at": "2026-12-01 17:43",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-04 23:59",
+      "asign_budget_eok": 10.8933,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309796&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309796&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309796&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309772",
+      "title": "강원대학교병원 [수탁연구비용] 실시간 AI모니터링 시스템",
+      "org": "강원대학교병원",
+      "order_org": "강원대학교병원",
+      "registered_at": "2026-12-01 17:26",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 0.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309772&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309746",
+      "title": "(세종앵커) 한두리 AX 산업현장 기반 PBL 프로그램 운영",
+      "org": "고려대학교 세종산학협력단",
+      "order_org": "고려대학교 세종산학협력단",
+      "registered_at": "2026-12-01 17:08",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 0.9,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [
+        "R26BK01870576"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309746&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309746&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309743",
+      "title": "2027년 전주시 지능형교통시스템(ITS) 유지관리 용역(긴급)",
+      "org": "전북특별자치도 전주시",
+      "order_org": "전북특별자치도 전주시",
+      "registered_at": "2026-12-01 17:07",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-04 23:59",
+      "asign_budget_eok": 5.4745,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309743&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309621",
+      "title": "AI기반 산업기술 R&D 전략기획 방법론 연구",
+      "org": "산업통상자원RnD전략기획단",
+      "order_org": "산업통상자원RnD전략기획단",
+      "registered_at": "2026-12-01 15:40",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 1.9994,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [
+        "R26BK01869973"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309621&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309600",
+      "title": "중학생 사회정서-AI 주도적 활용 교육 개발 및 운영 용역 업체선정",
+      "org": "사단법인 한국국제기아대책기구",
+      "order_org": "사단법인 한국국제기아대책기구",
+      "registered_at": "2026-12-01 15:17",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 2.32,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309600&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309600&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309600&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309540",
+      "title": "산업 고도화 설계를 위한 AI 협업 연구 및 PoC",
+      "org": "산업통상자원RnD전략기획단",
+      "order_org": "산업통상자원RnD전략기획단",
+      "registered_at": "2026-12-01 14:35",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 2.095,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01869663"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309540&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309523",
+      "title": "국립경국대학교 글로벌 AI 연구역량 강화 프로그램(QI) 운영 용역",
+      "org": "국립경국대학교",
+      "order_org": "국립경국대학교",
+      "registered_at": "2026-12-01 14:26",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-04 14:30",
+      "asign_budget_eok": 0.8,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309523&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309523&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309442",
+      "title": "2027년 천안시 빅데이터 플랫폼 유지관리 및 AI기반 분석 사업",
+      "org": "충청남도 천안시",
+      "order_org": "조달청",
+      "registered_at": "2026-12-01 13:18",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 3.0184,
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309442&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00309404",
+      "title": "「2026년 앵커사업」성운대학교 AI플랫폼 시스템 구축 건",
+      "org": "성운대학교 산학협력단",
+      "order_org": "성운대학교 산학협력단",
+      "registered_at": "2026-12-01 11:53",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 0.572,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01868687"
+      ],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00309397",
+      "title": "2026년(2차년도) AI 기반의 학생역량관리(SCM)시스템 고도화 구축 계약",
+      "org": "신안산대학교 산학협력단",
+      "order_org": "신안산대학교 산학협력단",
+      "registered_at": "2026-12-01 11:43",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 3.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309397&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00309347",
+      "title": "JST공유대학 AI 기반 학사관리시스템 고도화",
+      "org": "전북대학교",
+      "order_org": "전북대학교",
+      "registered_at": "2026-12-01 11:07",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-04 23:59",
+      "asign_budget_eok": 0.8,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309347&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00309317",
+      "title": "디자인융합스쿨 AI 첨단강의실 융합시스템 구축 용역",
+      "org": "한서대학교 산학협력단",
+      "order_org": "한서대학교 산학협력단",
+      "registered_at": "2026-12-01 10:41",
+      "registered_date": "2026-12-01",
+      "opinion_close_at": "2026-12-06 23:59",
+      "asign_budget_eok": 15.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309317&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00309009",
       "title": "한국방송통신대학교 생성형 AI 라이선스(ChatGPT Edu) 구매",

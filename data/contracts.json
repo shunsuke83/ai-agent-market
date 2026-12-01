@@ -1,7 +1,101 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:38:44Z",
+  "generated_at": "2026-12-01T19:18:03Z",
   "contracts": [
+    {
+      "contract_no": "R26TA02478542",
+      "title": "AI 인프라 및 생성형 AI 구축 사업",
+      "org": "신용보증재단중앙회",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-01",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 5.7428,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 디윅스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "8158702319"
+        }
+      ],
+      "bid_no": "R26BK01756240",
+      "registered_at": "2026-12-01 17:10",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02478542&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM",
+        "AI 인프라"
+      ],
+      "nature": "인프라"
+    },
+    {
+      "contract_no": "R26TA02483410",
+      "title": "Physical AI 기반 국방반도체 통합 실증 허브 구축 연구용역",
+      "org": "경상북도 구미시",
+      "contract_org": "경상북도 구미시",
+      "signed_date": "2026-12-01",
+      "period_text": "금차 180일, 총차 180일",
+      "end_date": "2027-05-30",
+      "amount_eok": 1.089,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 더비엔아이",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1148609487"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-01 14:46",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02483410&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사"
+    },
+    {
+      "contract_no": "R26TA02480441",
+      "title": "2026년 동해 남부 바다숲 조성 용역 성과 AI 활용 수중검측",
+      "org": "한국수산자원공단동해본부",
+      "contract_org": "한국수산자원공단동해본부",
+      "signed_date": "2026-11-30",
+      "period_text": "금차 28일, 총차 28일",
+      "end_date": "2026-12-24",
+      "amount_eok": 2.6467,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "블루해비탯 주식회사",
+          "role": "도급업체",
+          "share": 0.0,
+          "bizno": "8448803496"
+        },
+        {
+          "name": "(주)티에스엘",
+          "role": "주계약업체",
+          "share": 0.0,
+          "bizno": "4648703181"
+        }
+      ],
+      "bid_no": "R26BK01807034",
+      "registered_at": "2026-12-01 15:37",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02480441&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
     {
       "contract_no": "R26TA02466051",
       "title": "새만금 피지컬 AI 지원 시설 기본구상 용역",

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T11:46:07Z",
+  "generated_at": "2026-12-01T19:21:45Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -26298,6 +26298,508 @@
           "계약 후 21일 이내 빠른 납품 기한 준수 필요",
           "엔비디아 코리아 정품 공급을 증명하는 공급자 증명원 제출 필수",
           "수요기관 지정 위치 설치 후 정상 구동 검증 완료 필요"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01868132": {
+      "bid_no": "R26BK01868132",
+      "bid_ord": "000",
+      "source": "prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294969&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294969&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294969&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-01T19:19:44Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "4-3. 도면_스마트(AI)정수장 설비인프라 개선.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294969&fileType=BFDTL&fileSeq=2"
+        },
+        {
+          "name": "5. 안전보건관리계획서 및 세부 평가기준.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00294969&fileType=BFDTL&fileSeq=3"
+        }
+      ],
+      "fields": {
+        "period": "2026. 00. ~ 2027. 00"
+      },
+      "chars": 28351,
+      "summary": {
+        "overview": "본 사업은 한국수자원공사 충주정수장의 스마트(AI)정수장 구축을 위하여 설비 인프라를 개선하는 사업입니다. SCADA 및 COS 개량, 약품동 RCS 교체, 수질계측기 개량 및 일사량계 신설, 착수정 유입밸브 개도제어 모듈 추가 등을 포함합니다.",
+        "evaluation": "안전보건수준 세부 평가기준에 따라 계약단계(40점), 실행단계(40점), 재해발생 수준(20점)을 평가하여 S~D 등급을 부여합니다.",
+        "tasks": [
+          "SCADA 및 COS 개량",
+          "약품동 RCS#2 교체 및 엔지니어링",
+          "수질계측기 개량",
+          "일사량계 신설",
+          "착수정 유입밸브 개도제어 모듈 추가"
+        ],
+        "tech": [
+          "SCADA",
+          "HMI Software",
+          "RCS (Remote Control System)",
+          "수질계측기 (탁도·pH·잔류염소·EC)",
+          "L3 Switch 및 Network Hub",
+          "RS-232 / RS-485 / Ethernet"
+        ],
+        "requirements": [
+          "안전보건관리계획서 제출",
+          "최근 3년간 산재요양 승인·반려여부 확인서 제출",
+          "산재보험 가입증명원 제출"
+        ],
+        "cautions": [
+          "밀폐공간·고소·정전 등 위험작업 시 사전조사 및 안전작업허가서 승인 필요",
+          "설비 정비·수리 시 LOTO(Lock Out, Tag Out) 작업절차 준수",
+          "작업 전 안전점검회의(TBM) 이행 및 법정 안전보건교육 실시",
+          "최근 3년 이내 산업재해 발생 현황 서류 제출 및 안전보건수준평가 기준 충족"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01868486": {
+      "bid_no": "R26BK01868486",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868486&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868486&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868486&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-01T19:18:28Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서 등.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868486&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "물품구매입찰 재공고서(국가, 규가동, 중기간, 컴퓨터서버).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868486&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 32359,
+      "summary": {
+        "overview": "본 사업은 제주대학교 산학협력단(G-LAMP 사업단)의 대규모 언어모델(LLM) 데이터 학습 및 고성능 연산을 위한 GPU 연산 서버 1대를 구매 및 설치하는 사업입니다. 분자동역학 시뮬레이션, 대용량 과학 데이터 분석, 인공지능 기반 예측 모델 개발을 지원하며 기존 연구 인프라와의 연동을 포함합니다.",
+        "evaluation": "규격·가격 동시입찰 방식으로 진행되며, 규격 평가에서 85점 이상 획득한 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "고성능 GPU 연산 서버 납품 및 현장 설치",
+          "Ubuntu OS 및 연산 소프트웨어 환경 구축",
+          "기존 보유 서버 8대와 연동 및 통합 모니터링 구성",
+          "Web UI 기반 GPU 자원 관리·모니터링 도구 인계",
+          "GPU MIG 기능 기반 인스턴스 분할 구성",
+          "사용자 기술이전 교육 및 무상 하자보수"
+        ],
+        "tech": [
+          "4U 랙마운트 GPU 서버",
+          "High-Performance Computing GPU",
+          "NVMe SSD",
+          "Ubuntu OS",
+          "MLOps",
+          "MIG(Multi-Instance GPU)"
+        ],
+        "requirements": [
+          "컴퓨터서버(4321150102) 제조 등록 업체",
+          "컴퓨터서버 직접생산확인증명서 소지 업체",
+          "중소기업·소상공인 확인서 소지 업체",
+          "자사 소속 전문 기술인력 보유 업체 (직접 수행)",
+          "제조사 정품공급 증명서 및 기술지원 확약서 제출"
+        ],
+        "cautions": [
+          "공동수급(공동계약), 하도급 및 권리양도 절대 불가",
+          "계약 후 30일 이내 납품 완료 및 24개월 무상 하자보수 제공 조건",
+          "제안서(PDF, 300MB 이내) 전자 제출을 완료해야 가격입찰서 제출 가능",
+          "규격비교표 작성 시 단순히 '적합/유사'로 표기할 경우 평가 불이익 발생"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01868936": {
+      "bid_no": "R26BK01868936",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868936&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00284570&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00284570&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00284570&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-01T19:18:43Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "공고자료(기뢰전).zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868936&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "sme_only": true,
+        "subcontract_limit": true
+      },
+      "chars": 37347,
+      "summary": {
+        "overview": "본 사업은 1단계로 구축된 기뢰전 작전지원체계에 AI 및 빅데이터 기술을 적용하여 해군의 기뢰전 작전수행 능력을 향상시키기 위한 2단계 구축 사업입니다. 사전설계를 바탕으로 작전계획 모의분석, 최적경로 수립, 해양환경 모델, 실시간 재수립, 사후평가 등의 AI 모델을 개발하고 관련 HW 및 SW 인프라를 도입합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하는 협상에 의한 계약 방식으로, 기술평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
+        "tasks": [
+          "AI 작전계획 모의평가 모델 개발",
+          "강화학습 기반 작전 최적경로 수립 모델 개발",
+          "AI 기반 해양환경 센서 탐지거리 예측 모델 개발",
+          "작전계획 실시간 재수립 AI 모델 개발",
+          "작전 사후 평가 AI 기능 개발",
+          "선진국 최신 모의분석 알고리즘 적용"
+        ],
+        "tech": [
+          "AI·빅데이터",
+          "강화학습",
+          "GPU 학습서버",
+          "HTML5",
+          "ESB Adapter",
+          "서버보안 SW"
+        ],
+        "requirements": [
+          "정보통신공사업 등록업체",
+          "소프트웨어사업자(컴퓨터 관련 서비스사업) 신고업체",
+          "중소기업(총 예산 20억 미만으로 대기업 및 중견기업 참여 불가)",
+          "학습서버 대상 중소기업 직접생산확인증명서 보유 업체"
+        ],
+        "cautions": [
+          "공동이행방식 공동계약 허용 (5인 이하, 구성원 최소 지분율 10% 이상)",
+          "하도급 사전 승인 필수 (사업금액 50% 초과 불가 및 재하도급 원칙적 금지)",
+          "국방보안업무훈령 준수 및 장비·SW 보안적합성 검증 필수",
+          "국민건강보험료 등 사후정산 비목은 조정 없이 산출내역서에 반영 필요"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01869775": {
+      "bid_no": "R26BK01869775",
+      "bid_ord": "000",
+      "source": "prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00279754&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00279754&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00279754&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-01T19:20:32Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "[제안요청서]_AI의료융합데이터센터 플랫폼 구축 사업.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00279754&fileType=BFDTL&fileSeq=1"
+        }
+      ],
+      "fields": {
+        "period": "계약 체결일부터 5개월",
+        "sme_only": true,
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 40042,
+      "summary": {
+        "overview": "본 사업은 순천향대학교 산하 4개 병원(서울·부천·천안·구미)의 분산된 의료데이터(EMR, PACS, CDIS)를 천안 AI의료융합데이터센터로 통합 수집·저장·관리하는 플랫폼 소프트웨어 기반을 구축하는 사업입니다. 국제 표준(HL7 FHIR, DICOM 등) 기반으로 무손실 원본 데이터를 정규화·비식별화하고 메타데이터 카탈로그 및 수집 관제 체계를 마련합니다. 계약체결일로부터 5개월간 추진되며 향후 차년도 고도화 사업으로 유연하게 확장 가능한 구조로 설계하는 것을 목적으로 합니다.",
+        "evaluation": "기술평가 90%와 가격평가 10%를 합산하여 고득점순으로 우선협상을 진행하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "PACS 포워딩 에이전트 및 중계 게이트웨이 구축",
+          "기 축적 데이터 변환·수집 모듈 구축",
+          "비식별화 처리 시스템 구축",
+          "메타데이터 카탈로그 및 인덱싱 시스템 구축",
+          "데이터 표준화 및 정규화 변환 엔진 구축",
+          "수집 관제 및 모니터링 시스템 구축"
+        ],
+        "tech": [
+          "HL7 FHIR",
+          "DICOM",
+          "IHE",
+          "SHA-256",
+          "AES-256 / TLS 1.3",
+          "HTML5 Web DICOM Viewer"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업) 및 직접생산확인증명서(정보시스템개발서비스) 보유업체",
+          "중소 소프트웨어사업자(대기업 및 상호출자제한기업집단 참여 불가)",
+          "공고일 기준 최근 5년 이내 단일 계약 10억원 이상의 의료정보 구축 사업 실적 보유 업체(단독 실적)",
+          "입찰공고일 전부터 재직 중인 IT 구축/운영 경력 10년 이상의 사업관리자(PM) 투입"
+        ],
+        "cautions": [
+          "공동수급(공동이행)은 불가하며 사전 서면 승인을 득한 비핵심 과업에 한해 일부 하도급 허용",
+          "임시 개발·검증용 서버 5대(병원 각 1대 및 센터 1대)는 수행사가 임차 제공 후 철수 시 데이터 완전 삭제 필수",
+          "개인정보 및 누출금지 대상 정보 유출 시 부정당업자 등록 제재 및 민형사상 손해배상 책임 발생",
+          "계약 체결일로부터 5개월 내 구축 완료되어야 하며 무상 하자보수 기간은 검수 완료 후 12개월 이상 적용"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01870161": {
+      "bid_no": "R26BK01870161",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-01T19:20:57Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2_경기도_피지컬AI_확산센터_디자인_설계_및_조성_공사_용역_제안요청서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3_경기도_피지컬AI_확산센터_디자인_설계_및_조성_공사_용역_과업지시서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1_경기도_피지컬AI_확산센터_디자인_설계_및_조성_공사_용역_공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870161&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 90일 (※ 2027년 2월 센터 정상 개관 일정 준수)",
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 30654,
+      "summary": {
+        "overview": "본 사업은 경기도 시흥시 마유로 360 6층~7층(총 약 926㎡)에 경기도 피지컬 AI 확산센터를 신규 조성하기 위한 디자인 설계 및 조성 공사 용역입니다. 6층 교육·소통 공간과 7층 피지컬AI 실습·연구·테스트 공간의 디자인 개발, 실시설계, 인테리어 시공 및 설비 구축을 수행합니다. 사업기간은 계약일로부터 90일이며 총 예산은 5억 6,100만 원(VAT 포함)입니다.",
+        "evaluation": "기술능력평가 90점(정량 20점, 정성 70점)과 가격평가 10점을 합산하여 기술평가 85%(76.5점) 이상 대상자 중 고득점순으로 우선협상을 진행하는 협상에 의한 계약방식입니다.",
+        "tasks": [
+          "공간 디자인 개발 및 기본·실시설계",
+          "6·7층 철거, 경량철골, 목공 및 금속·유리 공사",
+          "7층 우레탄 바닥 마감 및 노출천장 도장 공사",
+          "샌딩부스, 급배기·집진설비 및 EHP 공조설비 시공",
+          "맞춤형 빌트인 가구 및 싸인·시트물 제작·설치",
+          "준공청소, 베이크아웃 및 공조·집진 종합 시운전"
+        ],
+        "tech": [
+          "EHP 공조시스템",
+          "급배기 및 집진설비",
+          "샌딩부스",
+          "전열환기 덕트",
+          "우레탄 바닥재",
+          "방염 및 친환경 자재"
+        ],
+        "requirements": [
+          "실내건축공사업[업종코드 4990] 등록업체",
+          "단독 수행 (공동수급 및 하도급 불가)",
+          "공고일 기준 최근 3년 이내 공공기관 민간위탁시설 조성/리모델링 단일건 2억원 이상 실적 보유자",
+          "건설기술자 현장대리인 상주 배치 및 사업총괄책임자(PM) 제안서 직접 발표",
+          "공고일 현재 휴·폐업, 영업정지, 부정당업자 지정 등 행정처분이 없는 업체"
+        ],
+        "cautions": [
+          "공동수급 및 일체의 하도급(재하도급 포함) 금지 및 단독 수행 원칙",
+          "2027년 2월 정상 개관을 위한 동절기 공사(계약일로부터 90일)로 엄격한 공정 및 양생 관리 필수",
+          "별도 분리발주되는 전기·소방·통신 공종 및 기존 건물 관리단과의 간섭 사항 사전 협의 필요",
+          "모든 방염 대상 자재의 방염필증 제출 및 과업 성과물의 저작권·지식재산권은 발주처(㈜오픈놀) 귀속"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01870369": {
+      "bid_no": "R26BK01870369",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-01T19:19:06Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870369&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 13907,
+      "summary": {
+        "overview": "아태 AI 특화지구 조성을 위해 충북 전략산업 AX실증 글로벌 허브 구축 및 대규모 AI 실증 데이터 생성을 위한 장비를 구입하는 사업입니다. 디지털 슬라이드 스캐너 2대를 구매하여 지정된 2개 장소에 분산 설치, 시운전, 교육 및 기술지원을 수행합니다.",
+        "evaluation": "예정가격 이하로서 낙찰하한율(80.495%) 이상 최저가격으로 입찰한 순으로 적격심사를 진행하여 종합평점 85점 이상인 자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "디지털 슬라이드 스캐너 2대 납품 및 설치",
+          "2개소 분산 설치 및 시운전",
+          "대용량 자동 연속 스캐닝 및 영상 생성",
+          "사용자 대상 기술 교육 실시",
+          "초기 안정화 기술 지원 및 유지보수"
+        ],
+        "tech": [
+          "디지털 슬라이드 스캐너",
+          "WSI (전체 슬라이드 이미지)",
+          "Z-stack (다층 스캔)",
+          "TIFF / DICOM / SVS 포맷",
+          "1D/2D 바코드 자동 인식",
+          "외부 IMS 및 AI 분석 SW 연계"
+        ],
+        "requirements": [
+          "지방계약법 시행령 제13조 자격을 갖춘 자",
+          "나라장터 물품분류번호 세포및조직병리검사·진단보조장치(4299130101) 등록업체",
+          "중·소기업 또는 소상공인 확인서 소지업체",
+          "SW 제조사 물품공급·기술지원 확약서 제출 가능 업체",
+          "구매 규격서에 명시된 성능 및 규격 이상 납품 가능 업체"
+        ],
+        "cautions": [
+          "공동수급 불허",
+          "입찰서 제출 마감일까지 SW 제조사 물품공급·기술지원 확약서 등 필수 서류 전자 제출 필수",
+          "계약 체결일로부터 30일 이내 납품 및 설치 완료 필요",
+          "충북과학기술혁신원(청주) 및 서울아산병원(서울) 2개소 분산 설치 수행"
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01870393": {
+      "bid_no": "R26BK01870393",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-01T19:21:28Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "4. 제안요청서_AX 자율주행 공동조사 차량 구축 용역(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3. 과업지시서_AX 자율주행 공동조사 차량 구축 용역(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 입찰공고문_AX 자율주행 공동조사 차량 구축 용역(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870393&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 2027. 11. 30.까지",
+        "presentation": true
+      },
+      "chars": 14469,
+      "summary": {
+        "overview": "본 사업은 기존 GPR 조사의 주행 경로 및 데이터 정합성 한계를 극복하기 위해 발주기관이 제공하는 미니버스 차량에 자율주행 시스템을 구축하고 실증 운행을 수행하는 용역입니다. 자율주행 센서·컴퓨팅 장비 장착 및 개조, 차량 임시운행허가 인증 취득, 3개월간의 실증 운행 및 SW·UI 유지보수 등을 추진합니다.",
+        "evaluation": "기술능력평가(정성평가 90점)와 입찰가격평가(10점)를 합산하여 종합평가점수 고득점순으로 협상을 실시하는 협상에 의한 계약방식입니다.",
+        "tasks": [
+          "자율주행 센서 및 컴퓨팅 장비 구매·장착",
+          "자율주행 센서/시스템 장착 차량 개조 및 랩핑",
+          "자율주행 시스템 통합 및 실증지 SW 연계",
+          "자율주행자동차 임시운행허가 등 차량 인증 취득",
+          "안전요원 채용·교육 및 3개월 실증 운행",
+          "자율주행 SW 및 차내 UI 업데이트·유지보수"
+        ],
+        "tech": [
+          "자율주행 센서",
+          "컴퓨팅 장비",
+          "자율주행 SW",
+          "차내 UI",
+          "자율주행 시스템 integration"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468)",
+          "제작자 등(자동차·국내 제작·조립, 업종코드 5898)",
+          "단독 참여 또는 분담이행방식 공동수급체 구성 가능(대표사는 업종코드 1468)",
+          "공동수급체 구성원 수는 대표사 포함 3개사 이하",
+          "하도급 시 발주기관 사전 승인 필요"
+        ],
+        "cautions": [
+          "대상 차량(현대 쏠라티 미니버스) 및 GPR 장비는 발주기관이 별도 제공하므로 구매 범위에서 제외됩니다.",
+          "본 용역은 연차별 보조사업(1차년도 ~2027.6.30, 2차년도 ~2027.11.30)으로 구분하여 정산 및 계약금액이 안분됩니다.",
+          "계약상대자는 차량 인수 후 과업 완료 시까지 차량 관리 책임을 지며 손상 시 원상복구 또는 배상해야 합니다.",
+          "과업 수행 중 새로 개발되는 성과물 및 취득한 운행 데이터의 지식재산권은 발주기관에 귀속됩니다."
+        ]
+      },
+      "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01870529": {
+      "bid_no": "R26BK01870529",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-01T19:19:25Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "4. 제안요청서_AX 자율주행 공동조사 차량 구축용 GPR 센서(가변형 주파수) 구매(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 과업지시서_AX 자율주행 공동조사 차량 구축용 GPR 센서(가변형 주파수) 구매(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 입찰공고문_AX 자율주행 공동조사 차량 구축용 GPR 센서(가변형 주파수) 구매(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870529&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 2027. 11. 30.까지",
+        "presentation": true
+      },
+      "chars": 14686,
+      "summary": {
+        "overview": "본 사업은 디지털도로 AI 신기술 지원사업(AX-Sprint)의 일환으로 자율주행 공동조사 차량에 탑재할 가변형 주파수 3D GPR 센서를 구매 및 구축하는 사업입니다. 도로 하부 공동 및 매설물을 정밀 탐지하기 위해 스텝주파수 방식 GPR 장비를 공급하고 차량 시스템과의 연동을 추진합니다. 1, 2차년도 연차별 계약으로 진행되며 장비 공급, 차량 탑재·연동 지원, 성능 시험, 교육 및 기술지원을 포함합니다.",
+        "evaluation": "기술능력평가(90점)와 입찰가격평가(10점)를 합산하여 배점한도의 85% 이상인 협상적격자 중 고득점순으로 협상을 진행합니다.",
+        "tasks": [
+          "가변형 주파수 3D GPR 장비 공급",
+          "특장 리프트 장착 지원 및 배선 연결",
+          "DMI·GNSS 및 자율주행 시스템 연동",
+          "입고 검수 및 현장 성능 시험",
+          "장비 운용 및 데이터 해석 교육",
+          "기술지원 및 1년 무상 하자보수"
+        ],
+        "tech": [
+          "3D GPR",
+          "스텝주파수(30MHz~4.5GHz)",
+          "RTK GNSS",
+          "DMI",
+          "PoE",
+          "Collection SW"
+        ],
+        "requirements": [
+          "나라장터 물품 세부품명 지질탐지기(4111380901) 참가자격 등록 업체",
+          "제조사 또는 국내 공급권자의 물품공급 및 기술지원 확약서 제출 가능 업체",
+          "제조사 인증 국내 수리 자격 인력 또는 기술지원 체계 보유 업체",
+          "국가를 당사자로 하는 계약에 관한 법률 시행령 제12조 자격 요건 충족 업체",
+          "조세포탈 등으로 유죄판결 확정 후 2년 미경과자 입찰 참여 불가"
+        ],
+        "cautions": [
+          "공동수급이 허용되지 않으며 단독으로만 참여 가능합니다.",
+          "설치·시험 등 일부 업무 하도급 시 발주기관의 사전 승인이 필요합니다.",
+          "2차년도 사업비 및 일정은 보조사업 협약 결과에 따라 조정될 수 있습니다.",
+          "규격 증빙서류 또는 물품공급·기술지원 확약서 미제출 시 평가 대상에서 제외될 수 있습니다."
         ]
       },
       "model": "gemini-3.5-flash",
