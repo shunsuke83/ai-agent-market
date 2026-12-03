@@ -1,7 +1,164 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T19:18:03Z",
+  "generated_at": "2026-12-03T00:31:57Z",
   "contracts": [
+    {
+      "contract_no": "R26TA02156295",
+      "title": "물류 AI 기반 구독형 WMS 구축",
+      "org": "비투엘물류 주식회사",
+      "contract_org": "비투엘물류 주식회사",
+      "signed_date": "2026-12-02",
+      "period_text": "금차 122일, 총차 122일",
+      "end_date": "2026-12-31",
+      "amount_eok": 1.9886,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 래디스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4178152743"
+        }
+      ],
+      "bid_no": "R26BK01640100",
+      "registered_at": "2026-12-02 11:09",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02156295&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "구독·라이선스"
+    },
+    {
+      "contract_no": "R25TA00909864",
+      "title": "GH AI Care Platform 구축 용역",
+      "org": "경기주택도시공사",
+      "contract_org": "경기주택도시공사",
+      "signed_date": "2026-12-02",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2026-12-31",
+      "amount_eok": 2.7246,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "송암시스콤 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1388112998"
+        },
+        {
+          "name": "주식회사 빅아이디언",
+          "role": "도급업체",
+          "share": 100.0,
+          "bizno": "2568100539"
+        }
+      ],
+      "bid_no": "R25BK00978872",
+      "registered_at": "2026-12-02 16:39",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA00909864&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02486622",
+      "title": "AI 기반의 X-ray 고도화 및 HPAI 의심축 부검이미지 판독 시스템 구축 사업",
+      "org": "농림축산식품부 농림축산검역본부",
+      "contract_org": "조달청 대구지방조달청",
+      "signed_date": "2026-12-02",
+      "period_text": "계약 후 150일 이내",
+      "end_date": "2027-05-01",
+      "amount_eok": 32.2146,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": true,
+      "firms": [
+        {
+          "name": "주식회사 미소정보기술",
+          "role": "주계약업체",
+          "share": 60.0,
+          "bizno": "2208725270"
+        },
+        {
+          "name": "주식회사 에이치엘시스템",
+          "role": "도급업체",
+          "share": 40.0,
+          "bizno": "1198633833"
+        }
+      ],
+      "bid_no": "R26BK01764593",
+      "registered_at": "2026-12-02 16:51",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02486622&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "비전·영상"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02480714",
+      "title": "AIOps 서비스 인프라 구축 장비 구매",
+      "org": "충남테크노파크",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-02",
+      "period_text": "계약 후 330일 이내",
+      "end_date": "2027-10-28",
+      "amount_eok": 27.5,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 마키나락스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4418601015"
+        }
+      ],
+      "bid_no": "R26BK01768004",
+      "registered_at": "2026-12-02 14:43",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02480714&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "인프라"
+    },
+    {
+      "contract_no": "R26TA02496983",
+      "title": "첨단 AI 기반 디지털의료기기 신속제품화 지원사업(AX-Sprint 300) - 디지털의료기기 신속 인허가의 규제 대응을 위한 기술 지원",
+      "org": "주식회사 알에스리햅",
+      "contract_org": "주식회사 알에스리햅",
+      "signed_date": "2026-12-02",
+      "period_text": "금차 180일, 총차 180일",
+      "end_date": "2027-05-31",
+      "amount_eok": 2.783,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 오비시스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1238642229"
+        }
+      ],
+      "bid_no": "R26BK01786136",
+      "registered_at": "2026-12-02 14:57",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02496983&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "의료·바이오 AI"
+      ],
+      "nature": null
+    },
     {
       "contract_no": "R26TA02478542",
       "title": "AI 인프라 및 생성형 AI 구축 사업",
@@ -60,6 +217,35 @@
         "AI 일반"
       ],
       "nature": "연구·교육·행사"
+    },
+    {
+      "contract_no": "R26TA02487299",
+      "title": "지능형 포렌식센터 프라이빗 클라우드 도입 및 구축",
+      "org": "한국인터넷진흥원",
+      "contract_org": "조달청 광주지방조달청",
+      "signed_date": "2026-12-01",
+      "period_text": "2026/12/31",
+      "end_date": "2026-12-31",
+      "amount_eok": 29.964,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 진인프라",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1298196937"
+        }
+      ],
+      "bid_no": "R26BK01780436",
+      "registered_at": "2026-12-02 09:33",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02487299&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA02480441",
@@ -9078,35 +9264,6 @@
       "nature": "운영·유지보수"
     },
     {
-      "contract_no": "R26TA02156295",
-      "title": "물류 AI 기반 구독형 WMS 구축",
-      "org": "비투엘물류 주식회사",
-      "contract_org": "비투엘물류 주식회사",
-      "signed_date": "2026-09-01",
-      "period_text": "금차 122일, 총차 122일",
-      "end_date": "2026-12-31",
-      "amount_eok": 1.805,
-      "long_term": "신규",
-      "method": "일반경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "주식회사 래디스",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "4178152743"
-        }
-      ],
-      "bid_no": "R26BK01640100",
-      "registered_at": "2026-08-25 10:37",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02156295&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": "구독·라이선스"
-    },
-    {
       "contract_no": "R26TA02193458",
       "title": "2026진주남강유등축제 AI플랫폼 개발 및 키오스크 운영 용역",
       "org": "재단법인 진주문화예술재단",
@@ -9320,41 +9477,6 @@
         "AI 일반"
       ],
       "nature": null
-    },
-    {
-      "contract_no": "R25TA00909864",
-      "title": "GH AI Care Platform 구축 용역",
-      "org": "경기주택도시공사",
-      "contract_org": "경기주택도시공사",
-      "signed_date": "2026-08-31",
-      "period_text": "금차 365일, 총차 365일",
-      "end_date": "2026-11-30",
-      "amount_eok": 2.7246,
-      "long_term": "신규",
-      "method": "제한경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "송암시스콤 주식회사",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "1388112998"
-        },
-        {
-          "name": "주식회사 빅아이디언",
-          "role": "도급업체",
-          "share": 100.0,
-          "bizno": "2568100539"
-        }
-      ],
-      "bid_no": "R25BK00978872",
-      "registered_at": "2026-09-01 10:08",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA00909864&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA02144364",
