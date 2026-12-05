@@ -21,7 +21,7 @@ from .gonogo import load_profile
 from .gonogo_policy import GO, NO_GO, REVIEW, score_policy
 from .normalize import list_exclude_reason, list_excluded, sort_notices
 from .render import KST, load_run_status, stamp_text
-from .rfp import load_summaries
+from .rfp import compact_summary, load_summaries
 
 DEADLINE_DAYS = 14
 NEW_DAYS = 7
@@ -214,6 +214,9 @@ def _slim_notice(
     }
     if extras:
         row["payload"] = extras
+    rfp = compact_summary(summary)
+    if rfp:
+        row["rfp_summary"] = rfp
     if scored:
         row["fit_verdict"] = scored.get("verdict")
         row["fit_score"] = scored.get("score")

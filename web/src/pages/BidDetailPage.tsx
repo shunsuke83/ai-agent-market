@@ -15,7 +15,13 @@ import {
 } from "@genonai/admin-design-system";
 import AsyncView from "../components/AsyncView";
 import FitBadge, { fitLabel } from "../components/FitBadge";
-import { dataClient, type FitVerdict, type NoticeBidder, type NoticeDetail } from "../data/client";
+import {
+  dataClient,
+  type FitVerdict,
+  type NoticeBidder,
+  type NoticeDetail,
+  type RfpSummary,
+} from "../data/client";
 import { useAsync } from "../hooks/useAsync";
 import { fmtDateTime, fmtEok, fmtNum, fmtWinRate, g2bUrl } from "../lib/format";
 
@@ -267,21 +273,122 @@ function infoItems(n: NoticeDetail) {
   return items;
 }
 
+function rfpOf(n: NoticeDetail): RfpSummary | null {
+  return n.rfp_summary ?? n.payload?.rfp_summary ?? null;
+}
+
+function RfpSummaryCard({ summary }: { summary: RfpSummary }) {
+  const rows: { label: string; value: ReactNode }[] = [];
+  if (summary.tasks?.length) {
+    rows.push({
+      label: "주요 과업",
+      value: (
+        <ul style={{ margin: 0, paddingLeft: 18 }}>
+          {summary.tasks.map((t, i) => (
+            <li key={i}>{t}</li>
+          ))}
+        </ul>
+      ),
+    });
+  }
+  if (summary.tech?.length) {
+    rows.push({ label: "요구 기술", value: summary.tech.join(", ") });
+  }
+  if (summary.requirements?.length) {
+    rows.push({
+      label: "자격·요건",
+      value: (
+        <ul style={{ margin: 0, paddingLeft: 18 }}>
+          {summary.requirements.map((t, i) => (
+            <li key={i}>{t}</li>
+          ))}
+        </ul>
+      ),
+    });
+  }
+  if (summary.evaluation) {
+    rows.push({ label: "평가", value: summary.evaluation });
+  }
+  if (summary.cautions?.length) {
+    rows.push({
+      label: "유의 사항",
+      value: (
+        <ul style={{ margin: 0, paddingLeft: 18 }}>
+          {summary.cautions.map((t, i) => (
+            <li key={i}>{t}</li>
+          ))}
+        </ul>
+      ),
+    });
+  }
+  if (summary.period) {
+    rows.push({ label: "사업 기간", value: summary.period });
+  }
+  if (summary.condition_flags?.length) {
+    rows.push({ label: "문서 내 조건", value: summary.condition_flags.join(" · ") });
+  }
+
+  const sourceLabel =
+    summary.source === "prespec"
+      ? "사전규격 규격서"
+      : summary.source === "notice+prespec"
+        ? "공고 첨부 + 사전규격 규격서"
+        : "공고 첨부";
+  const how = summary.status === "ok" ? "Gemini가 자동 요약" : "규칙으로 추출";
+  const files = (summary.files ?? []).filter((f) => f.url);
+  const updated = (summary.updated_at ?? "").slice(0, 10);
+
+  return (
+    <Card>
+      <div style={{ padding: 16, display: "grid", gap: 12 }}>
+        <Text as="h2" variant="heading">
+          제안요청서 요약
+        </Text>
+        {summary.overview ? <Text as="p">{summary.overview}</Text> : null}
+        {rows.length ? <DescriptionList items={rows} /> : null}
+        <Text variant="muted">
+          {sourceLabel}
+          {files.length ? (
+            <>
+              (
+              {files.map((f, i) => (
+                <span key={`${f.url}-${i}`}>
+                  {i > 0 ? " · " : null}
+                  <a href={f.url} target="_blank" rel="noreferrer">
+                    {f.name || `문서 ${i + 1}`}
+                  </a>
+                </span>
+              ))}
+              )
+            </>
+          ) : null}
+          를 {how}했습니다
+          {updated ? ` · ${updated}` : ""}. 오류가 있을 수 있으니 입찰 전 원문을 확인하세요.
+        </Text>
+      </div>
+    </Card>
+  );
+}
+
 export default function BidDetailPage() {
   const { id = "" } = useParams();
   const state = useAsync(() => dataClient.getNotice(id), [id]);
 
   return (
     <AsyncView state={state}>
-      {(n) =>
-        !n ? (
-          <Card>
-            <EmptyState title="공고를 찾을 수 없습니다" description={id} />
-            <div style={{ textAlign: "center" }}>
-              <Link to="/band">목록으로</Link>
-            </div>
-          </Card>
-        ) : (
+      {(n) => {
+        if (!n) {
+          return (
+            <Card>
+              <EmptyState title="공고를 찾을 수 없습니다" description={id} />
+              <div style={{ textAlign: "center" }}>
+                <Link to="/band">목록으로</Link>
+              </div>
+            </Card>
+          );
+        }
+        const rfp = rfpOf(n);
+        return (
           <DetailPageLayout
             title={n.title ?? n.bid_no}
             description={`${n.org ?? "-"} · ${n.bid_no}-${n.bid_ord}`}
@@ -329,10 +436,11 @@ export default function BidDetailPage() {
                 <DescriptionList items={infoItems(n)} />
               </div>
             </Card>
+            {rfp ? <RfpSummaryCard summary={rfp} /> : null}
             <BidderTable notice={n} />
           </DetailPageLayout>
-        )
-      }
+        );
+      }}
     </AsyncView>
   );
 }

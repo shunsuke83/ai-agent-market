@@ -81,3 +81,66 @@ def test_g2b_url_synthesized_without_seed():
     assert _g2b_url({"bid_no": "R1", "bid_ord": "1"}).endswith("bidPbancNo=R1&bidPbancOrd=001")
     assert _win_rate_pct({"award_to_budget_pct": 97.9}) == 97.9
     assert _win_rate_pct({"win_rate_pct": 88, "award_to_budget_pct": 97.9}) == 88.0
+
+
+def test_slim_notice_includes_rfp_summary(tmp_path: Path, monkeypatch):
+    from g2b import spa_export
+
+    root = tmp_path
+    (root / "data").mkdir()
+    (root / "data" / "notices.json").write_text(
+        json.dumps(
+            {
+                "notices": [
+                    {
+                        "bid_no": "R26BK01878193",
+                        "bid_ord": "000",
+                        "title": "AI 콜봇 고도화 사업",
+                        "org": "한국장학재단",
+                        "budget_eok": 8.01,
+                        "notice_date": "2026-12-03",
+                        "close_at": "2027-01-13 11:00",
+                        "source": "api",
+                    }
+                ]
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+    (root / "data" / "seed").mkdir()
+    (root / "data" / "run_status.json").write_text("{}", encoding="utf-8")
+    monkeypatch.setattr(spa_export, "load_profile", lambda: None)
+    monkeypatch.setattr(
+        spa_export,
+        "load_summaries",
+        lambda _root: {
+            "R26BK01878193": {
+                "bid_no": "R26BK01878193",
+                "status": "ok",
+                "source": "notice",
+                "updated_at": "2026-12-04T03:14:39Z",
+                "model": "gemini-3.5-flash",
+                "summary": {
+                    "overview": "생성형 AI 콜봇 고도화",
+                    "tasks": ["RAG 구축"],
+                    "tech": ["sLLM", "RAG"],
+                    "requirements": ["중소기업"],
+                    "evaluation": "기술 90 : 가격 10",
+                    "cautions": ["HW 포함"],
+                },
+                "fields": {"period": "6.5개월", "sme_only": True, "presentation": True},
+                "files": [{"name": "제안요청서.hwpx", "url": "https://www.g2b.go.kr/x"}],
+            }
+        },
+    )
+    monkeypatch.setattr(spa_export, "load_keywords", lambda: {})
+
+    payload = spa_export.build_spa_payload(root)
+    row = payload["notices"]["notices"][0]
+    rfp = row["rfp_summary"]
+    assert rfp["overview"] == "생성형 AI 콜봇 고도화"
+    assert rfp["tech"] == ["sLLM", "RAG"]
+    assert "중소기업 제한 언급" in rfp["condition_flags"]
+    assert rfp["period"] == "6.5개월"
+    assert payload["details"]["R26BK01878193-000"]["rfp_summary"]["overview"] == rfp["overview"]

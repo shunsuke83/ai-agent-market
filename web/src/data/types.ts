@@ -11,6 +11,23 @@ export type NoticeBidder = {
   total_score?: number | null;
 };
 
+/** Gemini/rule RFP summary from data/rfp_summaries.json (public). */
+export type RfpSummary = {
+  status?: string | null;
+  source?: string | null;
+  updated_at?: string | null;
+  model?: string | null;
+  overview?: string | null;
+  tasks?: string[];
+  tech?: string[];
+  requirements?: string[];
+  evaluation?: string | null;
+  cautions?: string[];
+  period?: string | null;
+  condition_flags?: string[];
+  files?: { name?: string; url?: string }[];
+};
+
 export type NoticePayload = {
   notice_files?: { name?: string; url?: string }[];
   price_rate?: number | null;
@@ -29,6 +46,7 @@ export type NoticePayload = {
   budget_kind?: string | null;
   source?: string | null;
   bidders?: NoticeBidder[];
+  rfp_summary?: RfpSummary | null;
   [key: string]: unknown;
 };
 
@@ -70,6 +88,7 @@ export type NoticeListItem = {
 
 export type NoticeDetail = NoticeListItem & {
   updated_at?: string | null;
+  rfp_summary?: RfpSummary | null;
 };
 
 export type NoticeListQuery = {

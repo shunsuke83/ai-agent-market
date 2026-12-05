@@ -15,7 +15,7 @@ from .gonogo_policy import score_policy
 from .classify import load_keywords
 from .normalize import list_exclude_reason, list_excluded, read_notices, sort_notices
 from .render import KST
-from .rfp import load_summaries
+from .rfp import compact_summary, load_summaries
 
 D1_BATCH = 25  # statements per HTTP call (D1 API limit is higher; stay conservative)
 
@@ -77,6 +77,9 @@ def _row(
         fit_reasons = list(scored.get("reasons") or [])
 
     slim = {k: v for k, v in n.items() if k not in ("_soft_excluded", "_exclude_reason")}
+    rfp = compact_summary(summaries.get(bid))
+    if rfp:
+        slim["rfp_summary"] = rfp
     sql = (
         "INSERT INTO notices ("
         "bid_no, bid_ord, title, org, scope, nature, fields_json, budget_eok, notice_date, "
