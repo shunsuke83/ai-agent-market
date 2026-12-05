@@ -32,12 +32,17 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   if (!row) return json({ error: "not_found" }, 404);
 
   const payload = row.payload_json ? JSON.parse(String(row.payload_json)) : null;
+  const rfp_summary =
+    payload && typeof payload === "object" && "rfp_summary" in payload
+      ? (payload as { rfp_summary?: unknown }).rfp_summary
+      : undefined;
   return json({
     ...row,
     soft_excluded: !!row.soft_excluded,
     fields: row.fields_json ? JSON.parse(String(row.fields_json)) : [],
     fit_reasons: row.fit_reasons_json ? JSON.parse(String(row.fit_reasons_json)) : [],
     payload,
+    rfp_summary: rfp_summary ?? null,
     id: `${row.bid_no}-${row.bid_ord}`,
   });
 };

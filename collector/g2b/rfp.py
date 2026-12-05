@@ -571,6 +571,49 @@ FIELD_LABELS = (
 )
 
 
+def compact_summary(entry: dict[str, Any] | None) -> dict[str, Any] | None:
+    """SPA/D1-safe RFP summary payload; None when nothing useful was extracted."""
+    if not entry or entry.get("status") not in (OK, FIELDS_ONLY):
+        return None
+    s = entry.get("summary") or {}
+    f = entry.get("fields") or {}
+    if not isinstance(s, dict):
+        s = {}
+    if not isinstance(f, dict):
+        f = {}
+    flags = [label for key, label in FIELD_LABELS if f.get(key)]
+    overview = (s.get("overview") or "").strip()
+    tasks = [str(x) for x in (s.get("tasks") or []) if x]
+    tech = [str(x) for x in (s.get("tech") or []) if x]
+    requirements = [str(x) for x in (s.get("requirements") or []) if x]
+    cautions = [str(x) for x in (s.get("cautions") or []) if x]
+    evaluation = (s.get("evaluation") or "").strip()
+    period = (f.get("period") or "").strip()
+    files = [
+        {"name": str(x.get("name") or ""), "url": str(x.get("url") or "")}
+        for x in (entry.get("files") or [])
+        if isinstance(x, dict) and x.get("url")
+    ]
+    if not any((overview, tasks, tech, requirements, cautions, evaluation, period, flags)):
+        return None
+    source = entry.get("source") or "notice"
+    return {
+        "status": entry.get("status"),
+        "source": source,
+        "updated_at": entry.get("updated_at"),
+        "model": entry.get("model"),
+        "overview": overview or None,
+        "tasks": tasks,
+        "tech": tech,
+        "requirements": requirements,
+        "evaluation": evaluation or None,
+        "cautions": cautions,
+        "period": period or None,
+        "condition_flags": flags,
+        "files": files,
+    }
+
+
 def _ul(items: list[str]) -> str:
     return "<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in items) + "</ul>" if items else ""
 
