@@ -1,11 +1,213 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T03:09:44Z",
+  "generated_at": "2026-12-05T10:39:49Z",
   "range": {
-    "since": "2026-12-01",
-    "until": "2026-12-04"
+    "since": "2026-12-02",
+    "until": "2026-12-05"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00312163",
+      "title": "레미콘 D-MES 구축 및 AX 품질정보 Platform 개발",
+      "org": "한국표준협회",
+      "order_org": "한국표준협회",
+      "registered_at": "2026-12-04 17:21",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-09 23:59",
+      "asign_budget_eok": 3.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01881421"
+      ],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00312160",
+      "title": "AI와 근무여건에 대한 실험조사_PA202602895",
+      "org": "서울대학교산학협력단",
+      "order_org": "서울대학교산학협력단",
+      "registered_at": "2026-12-04 17:19",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-07 23:59",
+      "asign_budget_eok": 0.48,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312160&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312160&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00311999",
+      "title": "[긴급]2027년 인공지능돌보미 지원사업 통합관제 인공지능스피커 임차용역(연간단가)",
+      "org": "서울특별시 서대문구",
+      "order_org": "서울특별시 서대문구",
+      "registered_at": "2026-12-04 16:07",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-07 23:59",
+      "asign_budget_eok": 0.7726,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311999&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00311973",
+      "title": "[순천향대학교 산학협력단] 2027학년도 「AI리터러시와윤리」 온라인 강의 콘텐츠 개발 용역",
+      "org": "순천향대학교 산학협력단",
+      "order_org": "순천향대학교 산학협력단",
+      "registered_at": "2026-12-04 15:47",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-09 23:59",
+      "asign_budget_eok": 0.8,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311973&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00311939",
+      "title": "예지보전 AI 학습 데이터 관리 시스템 구축 용역",
+      "org": "（재）한국섬유기계융합연구원",
+      "order_org": "（재）한국섬유기계융합연구원",
+      "registered_at": "2026-12-04 15:24",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-09 23:59",
+      "asign_budget_eok": 1.2,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311939&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00311937",
+      "title": "송원대학교 온라인 교육환경을 위한AI 플랫폼 구축",
+      "org": "송원대학교",
+      "order_org": "송원대학교",
+      "registered_at": "2026-12-04 15:22",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-08 23:59",
+      "asign_budget_eok": 1.56,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311937&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00311876",
+      "title": "의료기기 분야 인공지능 전환 정보화전략계획(ISP) 수립",
+      "org": "식품의약품안전처",
+      "order_org": "조달청",
+      "registered_at": "2026-12-04 14:37",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-09 23:59",
+      "asign_budget_eok": 5.817,
+      "scope": "AI SW 확대",
+      "fields": [
+        "의료·바이오 AI",
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311876&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00311849",
+      "title": "GMP AI Agent 솔루션 개발 용역",
+      "org": "재단법인춘천바이오산업진흥원",
+      "order_org": "재단법인춘천바이오산업진흥원",
+      "registered_at": "2026-12-04 14:18",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-07 23:59",
+      "asign_budget_eok": 0.6,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 에이전트"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311849&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311849&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311849&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00311792",
+      "title": "AI기반 개인 맞춤형 학습지원시스템 고도화 및 학습분석기반 구축 사업",
+      "org": "충북대학교",
+      "order_org": "충북대학교",
+      "registered_at": "2026-12-04 13:39",
+      "registered_date": "2026-12-04",
+      "opinion_close_at": "2026-12-09 23:59",
+      "asign_budget_eok": 4.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311792&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00311641",
       "title": "2026 에너지Data-Ready AI 프로젝트 스쿨 운영용역",
