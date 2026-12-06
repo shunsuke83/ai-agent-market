@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T10:44:51Z",
+  "generated_at": "2026-12-06T10:25:04Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-12-02",
-    "until": "2026-12-05"
+    "since": "2026-12-03",
+    "until": "2026-12-06"
   },
   "notices": [
     {
@@ -22564,7 +22564,11 @@
       ],
       "bid_count": 2,
       "first_rank": "전주비전대학교산학협력단",
-      "status": "1순위"
+      "status": "낙찰",
+      "winner": "전주비전대학교산학협력단",
+      "award_amount_eok": 0.15,
+      "win_rate_pct": 99.364,
+      "award_to_budget_pct": 100.0
     },
     {
       "source": "g2b_api",
@@ -154663,14 +154667,14 @@
     }
   ],
   "stats": {
-    "raw": 138,
-    "classified": 119,
+    "raw": 100,
+    "classified": 86,
     "stored": 2646,
     "band": 539,
-    "with_winner": 939,
+    "with_winner": 940,
     "awards": {
-      "fetched": 2385,
-      "updated": 9
+      "fetched": 1684,
+      "updated": 1
     },
     "scope": {
       "생성형·Agent": 256,
@@ -154678,5 +154682,5 @@
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-05T10:44:51Z"
+  "reclassified_at": "2026-12-06T10:25:04Z"
 }
