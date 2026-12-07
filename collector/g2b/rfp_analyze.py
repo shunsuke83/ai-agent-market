@@ -16,7 +16,15 @@ import requests
 
 from .normalize import read_notices, utc_now_iso
 from .rfp import GEMINI_MODELS, GEMINI_TIMEOUT, GEMINI_URL, QuotaExceeded
-from .rfp_checks import GOLD, gold_metrics, run_checks
+from .rfp_checks import (
+    GOLD,
+    gold_metrics,
+    notice_award_method,
+    notice_joint_method,
+    notice_tech_price,
+    pack_body_for_llm,
+    run_checks,
+)
 from .rfp_extract import DOCS_REL, extract_notice, preferred_bodies
 
 ANALYSIS_REL = Path("data") / "rfp_analysis"
@@ -242,7 +250,6 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
     """Deterministic skeleton good enough for gold gates + UI smoke."""
     metrics = gold_metrics(body)
     src = _primary_source(docs)
-    payload = n.get("payload") or {}
     reqs = []
     for rid in metrics["req_ids"]:
         reqs.append(
@@ -288,6 +295,13 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
                 }
             )
 
+    award = notice_award_method(n)
+    joint = notice_joint_method(n)
+    tech, price = notice_tech_price(n)
+    tech_price = None
+    if tech is not None or price is not None:
+        tech_price = {"tech": tech, "price": price}
+
     return {
         "schema_version": SCHEMA_VERSION,
         "bid_no": n.get("bid_no"),
@@ -297,8 +311,8 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
             "name": (docs[0].get("extractor") if docs else "unknown") or "unknown",
             "version": docs[0].get("extractor_version") if docs else None,
         },
-        "award_method": payload.get("award_method") or n.get("contract_method"),
-        "consortium_rule": payload.get("joint_method"),
+        "award_method": award,
+        "consortium_rule": joint,
         "close_at": n.get("close_at"),
         "requirement_summary_count": metrics["req_count"],
         "source_files": [
@@ -318,7 +332,7 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
             "proposal_format": None,
             "evaluation_procedure": None,
             "warranty": None,
-            "consortium": payload.get("joint_method"),
+            "consortium": joint,
             "impact_notes": [],
             "extra_rows": [],
             "cites": [{"quote": (n.get("title") or "")[:40], "source_file": src}] if n.get("title") else [],
@@ -328,12 +342,7 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
             "items": items,
             "total_points": metrics["points_sum_est"] or None,
             "pass_score": None,
-            "tech_price_ratio": {
-                "tech": payload.get("tech_rate"),
-                "price": payload.get("price_rate"),
-            }
-            if payload.get("tech_rate") is not None
-            else None,
+            "tech_price_ratio": tech_price,
             "grade_scale": [],
         },
         "defects": defects,
@@ -348,17 +357,16 @@ def gemini_analysis(
     *,
     session: requests.Session | None = None,
     models: tuple[str, ...] | None = None,
-) -> tuple[dict[str, Any], str]:
+) -> tuple[dict[str, Any], str, dict[str, Any]]:
     s = session or requests.Session()
     env_model = os.environ.get("GEMINI_MODEL")
-    # Cap prompt size for free tier while keeping gold regions (no silent FILE_CHARS on extract).
-    text = body if len(body) <= 180_000 else body[:90_000] + "\n…\n" + body[-90_000:]
+    packed = pack_body_for_llm(body)
     prompt = PROMPT.format(
         title=n.get("title") or "",
         org=n.get("org") or "",
         bid_no=n.get("bid_no") or "",
         bid_ord=n.get("bid_ord") or "000",
-        text=text,
+        text=packed["text"],
     )
     req_body = {
         "contents": [{"parts": [{"text": prompt}]}],
@@ -395,13 +403,25 @@ def gemini_analysis(
         raw = "".join(p.get("text", "") for p in parts)
         if not raw:
             raise RuntimeError(f"gemini empty ({cand.get('finishReason')})")
-        return json.loads(raw), model
+        return json.loads(raw), model, packed
     raise RuntimeError(last or "no gemini model")
 
 
-def _merge_llm(base: dict[str, Any], llm: dict[str, Any], model_id: str) -> dict[str, Any]:
+def _merge_llm(
+    base: dict[str, Any],
+    llm: dict[str, Any],
+    model_id: str,
+    *,
+    packed: dict[str, Any] | None = None,
+) -> dict[str, Any]:
     out = dict(base)
     out["model"] = {"id": model_id}
+    if packed:
+        out["model"]["truncation"] = {
+            "body_chars": packed.get("body_chars"),
+            "sent_chars": packed.get("sent_chars"),
+            "truncated": packed.get("truncated"),
+        }
     for key in (
         "award_method",
         "consortium_rule",
@@ -415,7 +435,23 @@ def _merge_llm(base: dict[str, Any], llm: dict[str, Any], model_id: str) -> dict
     ):
         if key in llm and llm[key] not in (None, [], {}):
             out[key] = llm[key]
-    # If LLM dropped reqs/eval, keep heuristic.
+    # Prefer notice-top-level award/joint when LLM omits or confuses with contract_method.
+    if not out.get("award_method") or out.get("award_method") == (out.get("business_card") or {}).get(
+        "contract_method"
+    ):
+        if base.get("award_method"):
+            out["award_method"] = base["award_method"]
+    if not out.get("consortium_rule") and base.get("consortium_rule"):
+        out["consortium_rule"] = base["consortium_rule"]
+    bc = dict(out.get("business_card") or {})
+    base_bc = base.get("business_card") or {}
+    if not bc.get("consortium") and base_bc.get("consortium"):
+        bc["consortium"] = base_bc["consortium"]
+    out["business_card"] = bc
+    ev = dict(out.get("evaluation") or {})
+    if not ev.get("tech_price_ratio") and (base.get("evaluation") or {}).get("tech_price_ratio"):
+        ev["tech_price_ratio"] = base["evaluation"]["tech_price_ratio"]
+    out["evaluation"] = ev
     if not out.get("requirements"):
         out["requirements"] = base.get("requirements") or []
     if not (out.get("evaluation") or {}).get("items"):
@@ -433,12 +469,11 @@ def analyze_notice(
 ) -> dict[str, Any]:
     body, docs, _index = _load_extract(repo_root, n, refresh=refresh_extract)
     base = heuristic_analysis(n, body, docs)
-    model_id = None
     key = None if no_llm else (api_key if api_key is not None else os.environ.get("GEMINI_API_KEY"))
     if key:
         try:
-            llm, model_id = gemini_analysis(n, body, key)
-            analysis = _merge_llm(base, llm, model_id)
+            llm, model_id, packed = gemini_analysis(n, body, key)
+            analysis = _merge_llm(base, llm, model_id, packed=packed)
         except (QuotaExceeded, RuntimeError, json.JSONDecodeError) as e:
             analysis = base
             analysis["model"] = {"id": "heuristic", "error": str(e)[:200]}
@@ -446,23 +481,10 @@ def analyze_notice(
         analysis = base
         analysis["model"] = {"id": "heuristic"}
 
+    # Status/badges from structured output vs gold/body — no body-only override.
     checked = run_checks(analysis, body, n)
     status = checked["status"]
-    # Gold IDs: full gate (table + prefix + hits), not ID/sum alone.
     nid = _notice_id(n)
-    if nid in GOLD:
-        from .rfp_checks import gold_gate
-
-        gate = gold_gate(nid, checked["metrics"])
-        analysis["checks"]["requirement_count_ok"] = gate["req_ok"] and gate["prefix_ok"]
-        analysis["checks"]["points_sum_ok"] = gate["points_ok"] and gate["hits_ok"] and gate["eval_ok"]
-        analysis["checks"]["table_structure_ok"] = gate["table_ok"]
-        if gate["pass"]:
-            status = "ok"
-            analysis["checks"]["incomplete_extraction"] = False
-        else:
-            status = "incomplete"
-            analysis["checks"]["incomplete_extraction"] = True
 
     record = {
         "bid_no": n.get("bid_no"),
@@ -483,11 +505,81 @@ def analyze_notice(
     return record
 
 
+def _has_attachments(n: dict[str, Any]) -> bool:
+    payload = n.get("payload") or {}
+    return bool(payload.get("notice_files") or n.get("notice_files"))
+
+
+def _select_analyze_targets(
+    notices: list[dict[str, Any]],
+    *,
+    limit: int,
+    repo_root: Path,
+) -> list[dict[str, Any]]:
+    from datetime import datetime
+
+    from .classify import load_keywords
+    from .gonogo import load_profile
+    from .gonogo_policy import score_policy
+    from .render import KST
+    from .rfp import load_summaries
+
+    by_id = {f"{n.get('bid_no')}-{n.get('bid_ord') or '000'}": n for n in notices if n.get("bid_no")}
+    targets: list[dict[str, Any]] = []
+    seen: set[str] = set()
+
+    def add(n: dict[str, Any]) -> None:
+        nid = _notice_id(n)
+        if nid in seen:
+            return
+        seen.add(nid)
+        targets.append(n)
+
+    for eid in GOLD:
+        if eid in by_id:
+            add(by_id[eid])
+
+    if limit and len(targets) >= limit:
+        return targets[:limit]
+
+    rules = load_keywords()
+    profile = load_profile()
+    summaries = load_summaries(repo_root)
+    now = datetime.now(KST)
+    now_s = now.strftime("%Y-%m-%d %H:%M")
+
+    scored: list[tuple[str, float, dict[str, Any]]] = []
+    for n in notices:
+        if not n.get("bid_no") or not _has_attachments(n):
+            continue
+        if (n.get("close_at") or "") < now_s:
+            continue
+        nid = _notice_id(n)
+        if nid in GOLD or nid in seen:
+            continue
+        if profile:
+            s = score_policy(n, profile, now, summary=summaries.get(n["bid_no"]), rules=rules)
+            verdict = s.get("verdict") or ""
+            score = float(s.get("score") or 0)
+        else:
+            verdict, score = "OPEN", 0.0
+        if verdict in ("GO", "REVIEW", "OPEN"):
+            scored.append((verdict, score, n))
+
+    order = {"GO": 0, "REVIEW": 1, "OPEN": 2}
+    scored.sort(key=lambda t: (order.get(t[0], 9), -t[1]))
+    for _, _, n in scored:
+        add(n)
+        if limit and len(targets) >= limit:
+            break
+    return targets[:limit] if limit else targets
+
+
 def run_analyze(
     repo_root: Path,
     *,
     bids: list[str] | None = None,
-    limit: int = 2,
+    limit: int = 8,
     no_llm: bool = False,
     refresh_extract: bool = False,
 ) -> dict[str, Any]:
@@ -495,8 +587,8 @@ def run_analyze(
     by_id = {f"{n.get('bid_no')}-{n.get('bid_ord') or '000'}": n for n in notices if n.get("bid_no")}
     by_no = {n["bid_no"]: n for n in notices if n.get("bid_no")}
 
-    targets: list[dict[str, Any]] = []
     if bids:
+        targets = []
         for b in bids:
             b = b.strip()
             if not b:
@@ -505,21 +597,7 @@ def run_analyze(
             if n:
                 targets.append(n)
     else:
-        for eid in GOLD:
-            if eid in by_id:
-                targets.append(by_id[eid])
-        # Also GO sample if limit allows
-        if limit > len(targets):
-            for n in notices:
-                if n.get("fit_verdict") == "GO" and _notice_id(n) not in GOLD:
-                    nid = _notice_id(n)
-                    if any(t.get("bid_no") == n.get("bid_no") for t in targets):
-                        continue
-                    if (n.get("payload") or {}).get("notice_files") or n.get("notice_files"):
-                        targets.append(n)
-                    if len(targets) >= limit:
-                        break
-        targets = targets[:limit] if limit else targets
+        targets = _select_analyze_targets(notices, limit=limit, repo_root=repo_root)
 
     results = []
     for n in targets:

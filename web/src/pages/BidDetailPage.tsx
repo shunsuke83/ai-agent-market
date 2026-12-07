@@ -392,6 +392,13 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
   if (card?.period) cardRows.push({ label: "기간", value: card.period });
   if (card?.consortium) cardRows.push({ label: "공동수급", value: card.consortium });
   if (a.award_method) cardRows.push({ label: "낙찰방식", value: a.award_method });
+  const ratio = a.evaluation?.tech_price_ratio;
+  if (ratio && (ratio.tech != null || ratio.price != null)) {
+    cardRows.push({
+      label: "기술:가격",
+      value: `${ratio.tech ?? "-"}:${ratio.price ?? "-"}`,
+    });
+  }
   if (a.close_at) cardRows.push({ label: "마감", value: a.close_at });
   if (card?.extra_rows?.length) {
     for (const row of card.extra_rows) {
@@ -434,7 +441,11 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
           ) : null}
           {checkBadge(checks?.requirement_count_ok, "요구사항")}
           {checkBadge(checks?.points_sum_ok, "배점합")}
+          {checks?.table_structure_ok === false ? <Badge tone="danger">표 없음</Badge> : null}
           {checks?.incomplete_extraction ? <Badge tone="danger">추출 미완</Badge> : null}
+          {checks?.truncated || a.model?.truncation?.truncated ? (
+            <Badge tone="warning">본문 절단</Badge>
+          ) : null}
         </div>
 
         {cardRows.length ? (

@@ -1180,7 +1180,7 @@ def build_parser() -> argparse.ArgumentParser:
         "extract-rfp",
         help="Full-body extract (syhwp/kordoc) into data/rfp_docs (no FILE_CHARS trim)",
     )
-    er.add_argument("--limit", type=int, default=2, help="Max notices when --bid omitted")
+    er.add_argument("--limit", type=int, default=8, help="Max notices when --bid omitted")
     er.add_argument("--bid", action="append", help="공고번호 or id (repeat or comma-separate)")
     er.set_defaults(func=cmd_extract_rfp)
 
@@ -1188,7 +1188,7 @@ def build_parser() -> argparse.ArgumentParser:
         "analyze-rfp",
         help="Structured RFP analysis (schema v1) + checks → data/rfp_analysis/",
     )
-    ar.add_argument("--limit", type=int, default=2, help="Max notices when --bid omitted (gold first)")
+    ar.add_argument("--limit", type=int, default=8, help="Max notices when --bid omitted (gold then GO)")
     ar.add_argument("--no-llm", action="store_true", help="Heuristic only (no Gemini)")
     ar.add_argument("--refresh", action="store_true", help="Re-run extract before analyze")
     ar.add_argument("--bid", action="append", help="공고번호 or id (repeat or comma-separate)")

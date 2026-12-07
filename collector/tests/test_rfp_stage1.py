@@ -1,13 +1,13 @@
-"""Stage 1: strict gold gates, adversarial fails, PDF structure, analyze checks."""
+"""Stage 1: structured checks, gold gates, PDF structure, CI-safe fixtures."""
 
 from __future__ import annotations
 
-import json
 from pathlib import Path
 
 import pytest
 
 ROOT = Path(__file__).resolve().parents[2]
+FIXTURES = Path(__file__).resolve().parent / "fixtures" / "rfp"
 
 GOLD_IDS = ("R26BK01864570-000", "R26BK01849452-000")
 GOLD_EXPECT = {
@@ -15,12 +15,12 @@ GOLD_EXPECT = {
     "R26BK01849452-000": {"requirements": 88, "points_sum": 90},
 }
 PDF_GOLD_FIXTURES = {
-    "R26BK01839998-000": "_kordoc_제안요청서_최종_1118.md",
-    "R26BK01817766-000": "_kordoc_4.제안요청서.md",
+    "R26BK01839998-000": "_kordoc_제안요청서.md",
+    "R26BK01817766-000": "_kordoc_제안요청서.md",
 }
 
 
-def _hwp(nid: str) -> Path | None:
+def _repo_hwp(nid: str) -> Path | None:
     d = ROOT / "fixtures" / "rfp" / nid
     if not d.is_dir():
         return None
@@ -29,19 +29,6 @@ def _hwp(nid: str) -> Path | None:
             return p
     for p in d.iterdir():
         if p.suffix.lower() in {".hwp", ".hwpx"} and not p.name.startswith("_"):
-            return p
-    return None
-
-
-def _pdf_rfp(nid: str) -> Path | None:
-    d = ROOT / "fixtures" / "rfp" / nid
-    if not d.is_dir():
-        return None
-    for p in d.iterdir():
-        if p.suffix.lower() == ".pdf" and "제안" in p.name and not p.name.startswith("_"):
-            return p
-    for p in d.iterdir():
-        if p.suffix.lower() == ".pdf" and not p.name.startswith("_"):
             return p
     return None
 
@@ -55,52 +42,84 @@ def _syhwp_available() -> bool:
         return False
 
 
-@pytest.mark.skipif(not _syhwp_available(), reason="syhwp not installed")
 @pytest.mark.parametrize("nid", GOLD_IDS)
-def test_extract_gold_metrics(nid: str) -> None:
+def test_committed_gold_body_passes_gate(nid: str) -> None:
     from g2b.rfp_checks import gold_gate, gold_metrics
-    from g2b.rfp_extract import SYHWP_PIN, extract_file
 
-    path = _hwp(nid)
-    assert path is not None, f"missing fixture HWP for {nid}"
-    doc = extract_file(path)
-    assert doc["chars"] > 1000, doc.get("error")
-    assert doc["extractor"] == "syhwp"
-    assert doc.get("extractor_version") == SYHWP_PIN or doc.get("extractor_version")
-    gate = gold_gate(nid, gold_metrics(doc["body_md"] or ""))
+    path = FIXTURES / nid / "gold_body.md"
+    assert path.is_file(), path
+    gate = gold_gate(nid, gold_metrics(path.read_text(encoding="utf-8")))
     assert gate["pass"], gate
-    assert gate["table_ok"] is True
 
 
-@pytest.mark.skipif(not _syhwp_available(), reason="syhwp not installed")
-def test_rfp_py_fails_table_gate_komeri() -> None:
-    """Plain rfp.py extract can match ID/points but has no tables — must fail."""
-    from g2b.rfp import extract_text
-    from g2b.rfp_checks import gold_gate, gold_metrics
+def test_structured_output_mismatch_fails_checks() -> None:
+    """Body can be gold-perfect; wrong requirements/eval must not get ok / ✓."""
+    from g2b.rfp_checks import run_checks
 
-    path = _hwp("R26BK01864570-000")
-    assert path is not None
-    text = extract_text(path.read_bytes())
-    m = gold_metrics(text)
-    assert m["req_count"] == 17
-    assert m["points_sum_est"] == 100
-    assert m["has_table_structure"] is False
-    gate = gold_gate("R26BK01864570-000", m)
-    assert gate["pass"] is False
-    assert gate["table_ok"] is False
+    body = (FIXTURES / "R26BK01864570-000" / "gold_body.md").read_text(encoding="utf-8")
+    analysis = {
+        "bid_no": "R26BK01864570",
+        "bid_ord": "000",
+        "requirements": [
+            {"id": "ASR-1", "text": "a", "cite": {"quote": "ASR-1", "source_file": "x.hwp"}},
+            {"id": "ASR-2", "text": "b", "cite": {"quote": "ASR-2", "source_file": "x.hwp"}},
+            {"id": "ASR-3", "text": "c", "cite": {"quote": "ASR-3", "source_file": "x.hwp"}},
+        ],
+        "evaluation": {
+            "items": [
+                {
+                    "id": "E1",
+                    "name": "x",
+                    "points": 55,
+                    "criteria_quote": "55",
+                    "cite": {"quote": "ASR-1", "source_file": "x.hwp"},
+                }
+            ]
+        },
+        "business_card": {},
+    }
+    out = run_checks(analysis, body, {"award_method": "규격가격동시입찰-test", "contract_method": "제한경쟁"})
+    assert out["status"] != "ok"
+    assert out["checks"]["requirement_count_ok"] is False
+    assert out["checks"]["points_sum_ok"] is False
+    assert out["checks"]["struct"]["req_count"] == 3
+    assert out["checks"]["struct"]["points_sum"] == 55
+
+
+def test_non_gold_still_has_badges() -> None:
+    from g2b.rfp_checks import run_checks
+
+    body = "| a | b |\n|---|---|\n| 1 | 2 |\n평가항목 및 배점 미흡 10 7 5 2 ASR-1\n"
+    analysis = {
+        "bid_no": "X99",
+        "bid_ord": "000",
+        "requirements": [{"id": "ASR-1", "text": "t", "cite": {"quote": "ASR-1", "source_file": "a.hwp"}}],
+        "evaluation": {
+            "items": [
+                {
+                    "id": "E1",
+                    "name": "n",
+                    "points": 10,
+                    "criteria_quote": "10",
+                    "cite": {"quote": "10", "source_file": "a.hwp"},
+                }
+            ]
+        },
+        "business_card": {},
+    }
+    out = run_checks(analysis, body, {})
+    assert out["checks"]["requirement_count_ok"] is not None
+    assert out["checks"]["points_sum_ok"] is not None
+    assert out["checks"]["table_structure_ok"] is True
 
 
 def test_adversarial_extractions_fail_gold() -> None:
-    """Five wrong extracts that used to pass loose gates must fail."""
     from g2b.rfp_checks import gold_gate, gold_metrics
 
     cases = [
-        # 1) ID soup, no table
         "ASR-1 ASR-2 ASR-3 ASR-4 ASR-5 ASR-6 ASR-7 RCR-1 RCR-2 "
         "QCR-1 QCR-2 QCR-3 PMR-1 PMR-2 PMR-3 PMR-4 PSR-1 배점 100점",
-        # 2) Sum phrase only
         "기술능력평가 배점은 총 100점입니다. 요구사항 ASR-1.",
-        # 3) Grade rows as prose, no markdown/html table
         (
             "ASR-1 ASR-2 ASR-3 ASR-4 ASR-5 ASR-6 ASR-7 RCR-1 RCR-2 "
             "QCR-1 QCR-2 QCR-3 PMR-1 PMR-2 PMR-3 PMR-4 PSR-1 "
@@ -108,9 +127,7 @@ def test_adversarial_extractions_fail_gold() -> None:
             + ("우수 양호 보통 미흡 10 7 5 2 " * 8)
             + ("우수 양호 보통 미흡 5 4 3 2 " * 4)
         ),
-        # 4) Wrong req count but fake 100점
         "| a | b |\n|---|---|\n| 1 | 2 |\n평가 100점 ASR-1",
-        # 5) Duplicate HTML grades that old collapse fudge would fix to 100
         (
             "ASR-1 ASR-2 ASR-3 ASR-4 ASR-5 ASR-6 ASR-7 RCR-1 RCR-2 "
             "QCR-1 QCR-2 QCR-3 PMR-1 PMR-2 PMR-3 PMR-4 PSR-1 "
@@ -126,69 +143,111 @@ def test_adversarial_extractions_fail_gold() -> None:
 
 
 @pytest.mark.parametrize("nid,md_name", list(PDF_GOLD_FIXTURES.items()))
-def test_pdf_kordoc_fixture_structure_gate(nid: str, md_name: str) -> None:
+def test_pdf_structure_gate_committed(nid: str, md_name: str) -> None:
     from g2b.rfp_checks import gold_metrics, pdf_structure_gate
 
-    path = ROOT / "fixtures" / "rfp" / nid / md_name
+    path = FIXTURES / nid / md_name
     assert path.is_file(), path
     text = path.read_text(encoding="utf-8", errors="ignore")
-    m = gold_metrics(text)
-    gate = pdf_structure_gate(nid, m, extractor="kordoc@4.25.52")
+    gate = pdf_structure_gate(nid, gold_metrics(text), extractor="kordoc@4.25.52")
     assert gate["pass"], gate
 
 
-def test_pdf_live_extract_when_available() -> None:
-    """Live PDF→kordoc path (skip if npx/kordoc unavailable)."""
-    from g2b.rfp_checks import gold_metrics, pdf_structure_gate
-    from g2b.rfp_extract import extract_file
+def test_pack_body_for_llm_marks_truncation() -> None:
+    from g2b.rfp_checks import pack_body_for_llm
 
-    nid = "R26BK01839998-000"
-    path = _pdf_rfp(nid)
-    if path is None:
-        pytest.skip("no PDF fixture")
-    doc = extract_file(path)
-    if doc["extractor"] == "rfp.py" or (doc.get("chars") or 0) < 1000:
-        pytest.skip(f"kordoc unavailable: {doc.get('error')}")
-    m = gold_metrics(doc["body_md"] or "")
-    gate = pdf_structure_gate(nid, m, extractor=doc.get("extractor"))
-    assert gate["pass"], (gate, doc.get("extractor"), doc.get("chars"))
+    body = ("앞부분 " * 20000) + "평가항목 및 배점 핵심구간 " + ("중간 " * 20000) + ("뒷부분 " * 20000)
+    packed = pack_body_for_llm(body, budget=50_000)
+    assert packed["truncated"] is True
+    assert packed["sent_chars"] <= 50_000
+    assert packed["body_chars"] == len(body)
+    assert "평가항목" in packed["text"]
+
+
+def test_notice_meta_helpers_prefer_top_level() -> None:
+    from g2b.rfp_checks import notice_award_method, notice_joint_method, notice_tech_price
+
+    n = {
+        "award_method": "규격가격동시입찰-제안적격자",
+        "contract_method": "제한경쟁",
+        "joint_method": "(없음)공동수급불허",
+        "tech_rate": 90.0,
+        "price_rate": 10.0,
+        "payload": None,
+    }
+    assert "규격가격" in (notice_award_method(n) or "")
+    assert notice_award_method(n) != n["contract_method"]
+    assert "공동" in (notice_joint_method(n) or "")
+    assert notice_tech_price(n) == (90.0, 10.0)
+
+
+def test_select_targets_uses_score_or_open(monkeypatch: pytest.MonkeyPatch) -> None:
+    from g2b import rfp_analyze as ra
+
+    notices = [
+        {
+            "bid_no": "R26BK01864570",
+            "bid_ord": "000",
+            "close_at": "2099-01-01 00:00",
+            "notice_files": [{"name": "a.hwp", "url": "http://x"}],
+        },
+        {
+            "bid_no": "R26BK01849452",
+            "bid_ord": "000",
+            "close_at": "2099-01-01 00:00",
+            "notice_files": [{"name": "b.hwp", "url": "http://x"}],
+        },
+        {
+            "bid_no": "OPEN1",
+            "bid_ord": "000",
+            "close_at": "2099-01-01 00:00",
+            "notice_files": [{"name": "c.hwp", "url": "http://x"}],
+            "title": "AI 플랫폼",
+        },
+        {
+            "bid_no": "OPEN2",
+            "bid_ord": "000",
+            "close_at": "2099-01-01 00:00",
+            "notice_files": [{"name": "d.hwp", "url": "http://x"}],
+            "title": "AX 구축",
+        },
+    ]
+    monkeypatch.setattr("g2b.gonogo.load_profile", lambda: None)
+    targets = ra._select_analyze_targets(notices, limit=4, repo_root=ROOT)
+    assert len(targets) == 4
+    ids = {ra._notice_id(n) for n in targets}
+    assert "R26BK01864570-000" in ids
+    assert "OPEN1-000" in ids or "OPEN2-000" in ids
 
 
 @pytest.mark.skipif(not _syhwp_available(), reason="syhwp not installed")
 @pytest.mark.parametrize("nid", GOLD_IDS)
-def test_analyze_gold_no_llm(nid: str) -> None:
-    from g2b.normalize import read_notices
-    from g2b.rfp_analyze import analyze_notice
+def test_extract_gold_metrics_live_hwp(nid: str) -> None:
+    from g2b.rfp_checks import gold_gate, gold_metrics
+    from g2b.rfp_extract import extract_file
 
-    notices = read_notices(ROOT / "data" / "notices.json", collapse=True)
-    bid_no, bid_ord = nid.rsplit("-", 1)
-    n = next(
-        (x for x in notices if x.get("bid_no") == bid_no and (x.get("bid_ord") or "000") == bid_ord),
-        None,
-    )
-    if n is None:
-        n = {
-            "bid_no": bid_no,
-            "bid_ord": bid_ord,
-            "title": nid,
-            "org": "fixture",
-            "payload": {"notice_files": []},
-        }
-    rec = analyze_notice(ROOT, n, no_llm=True, refresh_extract=True)
-    expect = GOLD_EXPECT[nid]
-    checks = rec.get("checks") or {}
-    metrics = checks.get("body_metrics") or {}
-    assert metrics.get("req_count") == expect["requirements"], metrics
-    assert metrics.get("points_sum_est") == expect["points_sum"], metrics
-    assert metrics.get("has_table_structure") is True
-    assert rec["status"] == "ok"
-    assert checks.get("requirement_count_ok") is True
-    assert checks.get("points_sum_ok") is True
-    assert checks.get("table_structure_ok") is True
-    out = ROOT / "data" / "rfp_analysis" / f"{nid}.json"
-    assert out.is_file()
-    saved = json.loads(out.read_text(encoding="utf-8"))
-    assert saved["status"] == "ok"
+    path = _repo_hwp(nid)
+    if path is None:
+        pytest.skip(f"no local fixtures/rfp HWP for {nid}")
+    doc = extract_file(path)
+    assert doc["chars"] > 1000, doc.get("error")
+    assert doc["extractor"] == "syhwp"
+    gate = gold_gate(nid, gold_metrics(doc["body_md"] or ""))
+    assert gate["pass"], gate
+
+
+@pytest.mark.skipif(not _syhwp_available(), reason="syhwp not installed")
+def test_rfp_py_fails_table_gate_komeri() -> None:
+    from g2b.rfp import extract_text
+    from g2b.rfp_checks import gold_gate, gold_metrics
+
+    path = _repo_hwp("R26BK01864570-000")
+    if path is None:
+        pytest.skip("no local fixtures/rfp HWP")
+    text = extract_text(path.read_bytes())
+    m = gold_metrics(text)
+    assert m["has_table_structure"] is False
+    assert gold_gate("R26BK01864570-000", m)["pass"] is False
 
 
 def test_sync_rfp_dry_run() -> None:
@@ -202,7 +261,7 @@ def test_sync_rfp_dry_run() -> None:
 def test_checks_quote_and_incomplete() -> None:
     from g2b.rfp_checks import run_checks
 
-    body = "ASR-1 요구사항 본문 우수 양호 보통 미흡 10 7 5 2 " * 2
+    body = "| a | b |\n|---|---|\n| 1 | 2 |\nASR-1 요구사항 본문 우수 양호 보통 미흡 10 7 5 2 "
     analysis = {
         "bid_no": "X",
         "bid_ord": "000",

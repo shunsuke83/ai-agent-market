@@ -202,10 +202,11 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
           RFP_BIDS: ${{ github.event.inputs.rfp_bids }}
         run: |
-          python -m g2b.collect extract-rfp --limit 2 ${RFP_BIDS:+--bid "$RFP_BIDS"}
-          python -m g2b.collect analyze-rfp --limit 2 --refresh ${RFP_BIDS:+--bid "$RFP_BIDS"}
+          python -m g2b.collect extract-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
+          python -m g2b.collect analyze-rfp --limit 8 --refresh ${RFP_BIDS:+--bid "$RFP_BIDS"}
         working-directory: collector
 
       # last_success_at only advances on success, so pages rendered from old data

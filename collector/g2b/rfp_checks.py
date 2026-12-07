@@ -1,6 +1,7 @@
-"""Code checks for RFP analysis (gold metrics + cite / API cross).
+"""Code checks for RFP analysis (gold metrics + structured output + cite / API cross).
 
 Gold pass requires table structure + req/prefix/eval/points — no sum/collapse fudges.
+Status badges compare structured analysis to gold/body, not body alone.
 """
 
 from __future__ import annotations
@@ -66,6 +67,8 @@ GRADE_ROW_RE = re.compile(
 )
 PAREN_POINTS_RE = re.compile(r"\(\s*(\d{1,2})\s*\)")
 
+LLM_BODY_BUDGET = 180_000
+
 
 def norm_req_id(raw: str) -> str:
     m = re.match(r"([A-Za-z]+)\s*[-_]?\s*(\d+)", raw.strip())
@@ -129,7 +132,6 @@ def gold_metrics(text: str) -> dict[str, Any]:
     eval_section = body[m.start() : m.start() + 12000] if m else body
 
     grade_max = [float(x.group(1)) for x in GRADE_ROW_RE.finditer(eval_section)]
-    # DSU-style pipe rows: skip 가격 평가 rows by label (not by sum==100 hack).
     table_pts = []
     for line in eval_section.splitlines():
         if "가격" in line and "평가" in line:
@@ -187,7 +189,6 @@ def gold_gate(nid: str, metrics: dict[str, Any]) -> dict[str, Any]:
     expected_hits = list(gold.get("point_hits") or [])
     hits_ok = [float(x) for x in hits] == [float(x) for x in expected_hits] if expected_hits else True
     table_ok = bool(metrics.get("has_table_structure"))
-    # All structural gates — ID count alone is not enough.
     passed = req_ok and sum_ok and pref_ok and eval_ok and hits_ok and table_ok
     return {
         "nid": nid,
@@ -250,12 +251,91 @@ def quote_in_body(quote: str | None, body: str) -> bool:
     return q in b
 
 
+def pack_body_for_llm(body: str, budget: int = LLM_BODY_BUDGET) -> dict[str, Any]:
+    """Prefer 요구사항/평가 구간, then fill with head/tail. Never silent about truncation."""
+    body = body or ""
+    if len(body) <= budget:
+        return {
+            "text": body,
+            "body_chars": len(body),
+            "sent_chars": len(body),
+            "truncated": False,
+        }
+
+    sections: list[tuple[int, str]] = []
+    for pat in (
+        r"요구사항|총괄표|기능\s*요구",
+        r"평가항목\s*및\s*배점|제안서\s*평가항목|배점한도|기술\s*능력\s*평가",
+    ):
+        for m in re.finditer(pat, body):
+            start = max(0, m.start() - 500)
+            end = min(len(body), m.start() + 40_000)
+            sections.append((start, body[start:end]))
+
+    # Dedupe overlapping by start order
+    sections.sort(key=lambda x: x[0])
+    picked: list[str] = []
+    used = 0
+    marker = "\n\n…[truncated]…\n\n"
+    for _, chunk in sections:
+        if used + len(chunk) + len(marker) > budget:
+            remain = budget - used - len(marker)
+            if remain > 2000:
+                picked.append(chunk[:remain])
+                used += remain
+            break
+        picked.append(chunk)
+        used += len(chunk)
+
+    leftover = budget - used
+    if leftover > 4000:
+        half = leftover // 2
+        head = body[:half]
+        tail = body[-half:]
+        if picked:
+            text = head + marker + marker.join(picked) + marker + tail
+        else:
+            text = head + marker + tail
+        if len(text) > budget:
+            text = text[:budget]
+    else:
+        text = marker.join(picked) if picked else body[:budget]
+
+    return {
+        "text": text,
+        "body_chars": len(body),
+        "sent_chars": len(text),
+        "truncated": True,
+    }
+
+
+def notice_award_method(notice: dict[str, Any]) -> str | None:
+    payload = notice.get("payload") or {}
+    return notice.get("award_method") or payload.get("award_method") or None
+
+
+def notice_joint_method(notice: dict[str, Any]) -> str | None:
+    payload = notice.get("payload") or {}
+    return notice.get("joint_method") or payload.get("joint_method") or None
+
+
+def notice_tech_price(notice: dict[str, Any]) -> tuple[Any, Any]:
+    payload = notice.get("payload") or {}
+    tech = notice.get("tech_rate")
+    if tech is None:
+        tech = payload.get("tech_rate")
+    price = notice.get("price_rate")
+    if price is None:
+        price = payload.get("price_rate")
+    return tech, price
+
+
 def run_checks(
     analysis: dict[str, Any],
     body: str,
     notice: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Populate analysis['checks'] and return status hint."""
+    """Populate analysis['checks']; badges reflect structured output, not body alone."""
     notice = notice or {}
     bid = analysis.get("bid_no") or ""
     ord_ = analysis.get("bid_ord") or "000"
@@ -264,18 +344,39 @@ def run_checks(
     metrics = gold_metrics(body)
     reqs = list(analysis.get("requirements") or [])
     eval_items = list((analysis.get("evaluation") or {}).get("items") or [])
-    points = [float(i.get("points") or 0) for i in eval_items]
-    points_sum = int(sum(points)) if points else 0
+    struct_points = [float(i.get("points") or 0) for i in eval_items]
+    struct_points_sum = int(sum(struct_points)) if struct_points else 0
+    struct_req_n = len(reqs)
+    struct_eval_n = len(eval_items)
 
     gold = GOLD.get(nid)
-    points_sum_ok = None
-    requirement_count_ok = None
-    table_ok = metrics["has_table_structure"]
+    table_ok = bool(metrics["has_table_structure"])
+    body_gate = gold_gate(nid, metrics) if gold else None
+
+    # Structured output vs gold (or vs body metrics when no gold).
     if gold:
-        gate = gold_gate(nid, metrics)
-        points_sum_ok = gate["points_ok"] and gate["hits_ok"] and gate["eval_ok"]
-        requirement_count_ok = gate["req_ok"] and gate["prefix_ok"]
-        table_ok = gate["table_ok"]
+        struct_req_ok = struct_req_n == gold["requirements"]
+        struct_points_ok = struct_points_sum == gold["points_sum"] and struct_eval_n == gold["eval_items"]
+        if gold.get("point_hits") and struct_eval_n == len(gold["point_hits"]):
+            struct_points_ok = struct_points_ok and [
+                float(x) for x in struct_points
+            ] == [float(x) for x in gold["point_hits"]]
+        requirement_count_ok = struct_req_ok
+        points_sum_ok = struct_points_ok
+        if body_gate:
+            table_ok = body_gate["table_ok"]
+    else:
+        # Non-gold: compare structure to body heuristics when body has signal.
+        if metrics["req_count"] > 0:
+            requirement_count_ok = struct_req_n == metrics["req_count"]
+        else:
+            requirement_count_ok = struct_req_n > 0
+        if metrics["points_sum_est"] > 0:
+            points_sum_ok = struct_points_sum == metrics["points_sum_est"] and struct_eval_n > 0
+        else:
+            points_sum_ok = struct_eval_n > 0 and struct_points_sum > 0
+        struct_req_ok = requirement_count_ok
+        struct_points_ok = points_sum_ok
 
     cite_found = []
     for i, r in enumerate(reqs[:200]):
@@ -287,8 +388,10 @@ def run_checks(
         q = cite.get("quote") or e.get("criteria_quote") or e.get("name")
         cite_found.append({"path": f"evaluation.items[{i}].cite", "ok": quote_in_body(q, body)})
 
+    cite_fail = sum(1 for c in cite_found if not c["ok"])
+    cite_ok = True if not cite_found else (cite_fail / max(len(cite_found), 1)) <= 0.5
+
     api_cross = []
-    payload = notice.get("payload") or {}
 
     def cross(field: str, extracted: Any, api: Any) -> None:
         if extracted in (None, "") and api in (None, ""):
@@ -301,12 +404,24 @@ def run_checks(
         )
 
     cross("close_at", analysis.get("close_at"), notice.get("close_at"))
-    cross("award_method", analysis.get("award_method"), payload.get("award_method") or notice.get("contract_method"))
+    cross("award_method", analysis.get("award_method"), notice_award_method(notice))
     budget = (analysis.get("business_card") or {}).get("budget_eok")
     cross("budget_eok", budget, notice.get("budget_eok"))
+    joint = (analysis.get("business_card") or {}).get("consortium") or analysis.get("consortium_rule")
+    cross("joint_method", joint, notice_joint_method(notice))
 
-    incomplete = (not reqs and metrics["req_count"] == 0) or (not eval_items and metrics["eval_item_est"] == 0)
-    if gold and (requirement_count_ok is False or points_sum_ok is False or not table_ok):
+    trunc = (analysis.get("model") or {}).get("truncation") or {}
+    truncated = bool(trunc.get("truncated"))
+
+    incomplete = (
+        struct_req_n == 0
+        or struct_eval_n == 0
+        or requirement_count_ok is False
+        or points_sum_ok is False
+        or not table_ok
+        or not cite_ok
+    )
+    if gold and body_gate and not body_gate["pass"]:
         incomplete = True
 
     checks = {
@@ -315,7 +430,16 @@ def run_checks(
         "requirement_count_ok": requirement_count_ok,
         "table_structure_ok": table_ok,
         "cite_found": cite_found,
+        "cite_ok": cite_ok,
         "incomplete_extraction": incomplete,
+        "truncated": truncated,
+        "struct": {
+            "req_count": struct_req_n,
+            "eval_count": struct_eval_n,
+            "points_sum": struct_points_sum,
+            "req_ok": struct_req_ok,
+            "points_ok": struct_points_ok,
+        },
         "body_metrics": {
             "req_count": metrics["req_count"],
             "points_sum_est": metrics["points_sum_est"],
@@ -323,11 +447,15 @@ def run_checks(
             "has_table_structure": metrics["has_table_structure"],
             "points_source": metrics.get("points_source"),
         },
+        "body_gate_pass": body_gate["pass"] if body_gate else None,
     }
+    if trunc:
+        checks["llm_pack"] = {
+            "body_chars": trunc.get("body_chars"),
+            "sent_chars": trunc.get("sent_chars"),
+            "truncated": truncated,
+        }
     analysis["checks"] = checks
 
-    if incomplete or (gold and not (points_sum_ok and requirement_count_ok and table_ok)):
-        status = "incomplete"
-    else:
-        status = "ok"
+    status = "incomplete" if incomplete else "ok"
     return {"status": status, "checks": checks, "metrics": metrics}

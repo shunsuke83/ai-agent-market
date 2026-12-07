@@ -83,10 +83,14 @@ export type RfpAnalysisBody = {
   checks?: {
     points_sum_ok?: boolean | null;
     requirement_count_ok?: boolean | null;
+    table_structure_ok?: boolean | null;
     incomplete_extraction?: boolean;
+    truncated?: boolean;
     api_cross?: { field: string; ok: boolean }[];
     body_metrics?: { req_count?: number; points_sum_est?: number };
+    struct?: { req_count?: number; eval_count?: number; points_sum?: number };
   };
+  model?: { id?: string; truncation?: { body_chars?: number; sent_chars?: number; truncated?: boolean } };
 };
 
 export type RfpAnalysisRecord = {
