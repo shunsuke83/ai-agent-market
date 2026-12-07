@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-07",
+  "owner": "제안담당자",
+  "notes": "정식 실적 원장. git에 올리지 말고 track_record_ledger.local.json 또는 secret으로 둡니다.",
+  "entries": [
+    {
+      "id": "ex-001",
+      "title": "예시 AX 플랫폼 구축",
+      "customer": "예시기관",
+      "amount_eok": 12.5,
+      "signed_date": "2024-06-01",
+      "end_date": "2025-05-31",
+      "role": "주관",
+      "share_pct": 100,
+      "channel": "g2b",
+      "tags": ["AX", "LLM"],
+      "evidence": "계약번호 또는 내부 문서 ID"
+    }
+  ]
+}

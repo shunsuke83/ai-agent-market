@@ -13,7 +13,7 @@
 | 분석 스키마 v1 | 통과(초안) | extra_rows·평가 대분류/정량·요구 name·메타·source_files 보강 |
 | 토큰·모델 | 문서 고정 | heuristic 고정(`method` 반환). A층 Gemini. B층 미정 |
 | 내부 Access | 제외 | Stage 0 범위 밖 |
-| 실적 원장 담당/형식 | 임시 | interim=`profile.track_record`+contracts. **정식 형식은 미결** |
+| 실적 원장 담당/형식 | 형식 완료 | 스키마·로더 반영. 로컬 `track_record_ledger.local.json` 또는 `TRACK_RECORD_LEDGER`. 담당·갱신은 사람 |
 | 예시 페이지 공개 범위 | 미결 | 사람 |
 
 ## 관문 확인 (배포)
@@ -59,14 +59,17 @@ npx wrangler pages deploy dist --project-name=ai-agent-market-internal --commit-
 
 [`collector/g2b/rfp_analysis_schema.md`](../collector/g2b/rfp_analysis_schema.md) — `extra_rows`, `consortium`, 평가 `category`/`kind`/`scoring_rule`, 요구 `name`, `requirement_summary_count`, `award_method`/`close_at`/`disqualify_rules`, `source_files`.
 
-## Stage 1 착수 시 고정값
+## Stage 1–4 고정값
 
 - HWP: `syhwp==0.0.8`. PDF/병합 셀: `kordoc@4.25.52`.
 - collect: Node setup을 summarize-rfp **앞** + analyze-rfp. 내부 deploy soft-fail 시 smoke가 **이번 run 실패면 exit 1** (이전 배포 JSON으로 통과 불가).
 - D1 본문: 바인딩 파라미터(`sync_d1.py`와 동일).
+- Stage 2–4: enrich / `company_strategy` / `track_record` — 요약 [`rfp-stages.md`](rfp-stages.md).
+- 실적 원장: [`track_record_ledger.example.json`](../collector/config/track_record_ledger.example.json) → `*.local.json`(gitignore).
 
 ## 재실행
 
 ```bash
 PYTHONPATH=collector python collector/scripts/rfp_extractor_bakeoff.py --limit-go 5
+PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
 ```

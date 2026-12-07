@@ -1,4 +1,8 @@
-"""Stage 4 interim: RFP 실적 요건 vs 프로필·계약 (정식 원장 형식 전)."""
+"""Stage 4: RFP 실적 요건 vs 원장·프로필·계약.
+
+원장: collector/config/track_record_ledger.local.json (또는 TRACK_RECORD_LEDGER).
+없으면 COMPANY_PROFILE.track_record + contracts.json 으로 폴백.
+"""
 
 from __future__ import annotations
 
@@ -7,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 from .gonogo_policy import _RECORD_RE
+from .track_record_ledger import ledger_capacity, ledger_customers, load_ledger
 
 PASS, FAIL, UNKNOWN = "pass", "fail", "unknown"
 
@@ -40,18 +45,29 @@ def _need_eok(notice: dict[str, Any], analysis: dict[str, Any]) -> float | None:
     return None
 
 
-def _known_capacity_eok(profile: dict[str, Any], repo_root: Path) -> tuple[float, list[dict[str, Any]]]:
-    """Max known from profile + recent own contracts (by company name/bizno)."""
+def _known_capacity_eok(
+    profile: dict[str, Any],
+    repo_root: Path,
+    *,
+    ledger: dict[str, Any] | None = None,
+) -> tuple[float, list[dict[str, Any]], str]:
+    """Max known from ledger (preferred) + profile + contracts."""
+    ledger = ledger if ledger is not None else load_ledger(repo_root)
+    led_best, led_sources = ledger_capacity(ledger)
+    known = led_best
+    sources: list[dict[str, Any]] = list(led_sources)
+    mode = "ledger" if led_best > 0 else "profile+contracts"
+
     record = profile.get("track_record") or {}
     company = profile.get("company") or {}
     largest = float(record.get("largest_g2b_contract_eok") or 0)
     outside = record.get("non_g2b_amounts_eok")
-    known = max(largest, float(outside or 0))
-    sources: list[dict[str, Any]] = []
     if largest:
         sources.append({"kind": "profile_g2b", "amount_eok": largest})
+        known = max(known, largest)
     if outside:
         sources.append({"kind": "profile_non_g2b", "amount_eok": float(outside)})
+        known = max(known, float(outside))
 
     try:
         from .plans import load_contracts
@@ -71,7 +87,11 @@ def _known_capacity_eok(profile: dict[str, Any], repo_root: Path) -> tuple[float
                 fn = str(f.get("name") or "").strip()
                 if (bizno and fb == bizno) or (fn and fn in names):
                     share = f.get("share")
-                    share_f = float(share) / 100.0 if share is not None else (1.0 if len(c.get("firms") or []) <= 1 else 0.0)
+                    share_f = (
+                        float(share) / 100.0
+                        if share is not None
+                        else (1.0 if len(c.get("firms") or []) <= 1 else 0.0)
+                    )
                     credited = amt * share_f
                     if credited > best:
                         best = credited
@@ -82,7 +102,7 @@ def _known_capacity_eok(profile: dict[str, Any], repo_root: Path) -> tuple[float
     except Exception:  # noqa: BLE001
         pass
 
-    return known, sources
+    return known, sources, mode
 
 
 def build_track_record_check(
@@ -92,8 +112,10 @@ def build_track_record_check(
     repo_root: Path,
 ) -> dict[str, Any]:
     need = _need_eok(notice, analysis)
-    known, sources = _known_capacity_eok(profile, repo_root)
+    ledger = load_ledger(repo_root)
+    known, sources, mode = _known_capacity_eok(profile, repo_root, ledger=ledger)
     customers = list((profile.get("track_record") or {}).get("own_customers") or [])
+    customers = list(dict.fromkeys([*ledger_customers(ledger), *customers]))
     org = notice.get("org") or ""
     own_customer = any(c and str(c) in org for c in customers) or any(
         org and org in str(c) for c in customers
@@ -106,21 +128,30 @@ def build_track_record_check(
             summary = "실적 제한 문구 있음 — 금액 파싱 실패, 원문 확인"
     elif known <= 0:
         status = UNKNOWN
-        summary = f"요건 {need:g}억 — 프로필·계약 실적 미등록"
+        summary = f"요건 {need:g}억 — 원장·프로필·계약 실적 미등록"
     elif need <= known:
         status = PASS
         summary = f"요건 {need:g}억 ≤ 보유 최대 {known:g}억"
     else:
-        status = FAIL if (profile.get("track_record") or {}).get("non_g2b_amounts_eok") is not None else UNKNOWN
+        # Ledger or explicit non_g2b makes a hard fail; profile-only gap stays unknown.
+        hard = mode == "ledger" or (profile.get("track_record") or {}).get("non_g2b_amounts_eok") is not None
+        status = FAIL if hard else UNKNOWN
         summary = f"요건 {need:g}억 > 보유 최대 {known:g}억"
 
+    note = (
+        "실적 원장(track_record_ledger) 우선 · 없으면 profile.track_record + contracts.json"
+        if mode == "ledger"
+        else "원장 없음 — COMPANY_PROFILE.track_record + contracts.json 대조. "
+        "작성: collector/config/track_record_ledger.example.json → *.local.json"
+    )
+
     return {
-        "source": "interim",  # formal ledger TBD
+        "source": mode,
         "status": status,
         "need_eok": need,
         "known_eok": known if known > 0 else None,
         "own_customer": own_customer,
         "summary": summary,
         "sources": sources[:6],
-        "note": "정식 실적 원장 형식 확정 전 — COMPANY_PROFILE.track_record + contracts.json 대조",
+        "note": note,
     }

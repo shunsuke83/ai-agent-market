@@ -44,3 +44,36 @@ def test_gap_when_need_exceeds_known() -> None:
     assert tr["need_eok"] == 30.0
     assert tr["status"] in ("unknown", "fail")
     assert "30" in tr["summary"]
+
+
+def test_ledger_overrides_profile(tmp_path: Path, monkeypatch) -> None:
+    import json
+
+    ledger = {
+        "schema_version": 1,
+        "entries": [
+            {
+                "id": "1",
+                "title": "큰 사업",
+                "customer": "기관A",
+                "amount_eok": 40,
+                "share_pct": 100,
+                "channel": "g2b",
+            }
+        ],
+    }
+    cfg = tmp_path / "collector" / "config"
+    cfg.mkdir(parents=True)
+    (cfg / "track_record_ledger.local.json").write_text(json.dumps(ledger), encoding="utf-8")
+    monkeypatch.delenv("TRACK_RECORD_LEDGER", raising=False)
+
+    tr = build_track_record_check(
+        {"bid_no": "X", "org": "기관A 본부", "record_limit": "실적 25억"},
+        {"requirements": [{"text": "실적 25억 이상"}]},
+        {"company": {}, "track_record": {"largest_g2b_contract_eok": 5}},
+        tmp_path,
+    )
+    assert tr["source"] == "ledger"
+    assert tr["status"] == "pass"
+    assert tr["known_eok"] == 40.0
+    assert tr["own_customer"] is True
