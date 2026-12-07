@@ -481,9 +481,20 @@ def analyze_notice(
         analysis = base
         analysis["model"] = {"id": "heuristic"}
 
+    # Stage 2: score_bar / grade sim / outline / market (code, not LLM).
+    from .rfp_enrich import enrich_analysis, komeri_sim_ok
+
+    enrich_analysis(analysis, body, n, repo_root)
+
     # Status/badges from structured output vs gold/body — no body-only override.
     checked = run_checks(analysis, body, n)
     status = checked["status"]
+    k_ok = komeri_sim_ok(analysis)
+    if k_ok is not None:
+        analysis["checks"]["komeri_sim_ok"] = k_ok
+        if k_ok is False:
+            status = "incomplete"
+            analysis["checks"]["incomplete_extraction"] = True
     nid = _notice_id(n)
 
     record = {

@@ -166,3 +166,8 @@ type RfpAnalysisV1 = {
 - **PDF·병합 셀 HTML: `kordoc@4.25.52`**. PDF 전용 RFP는 표 구조 게이트(`PDF_STRUCTURE_GOLD`).
 - `rfp.py`는 요약 파이프라인 전용. 분석 관문은 표 구조 없으면 실패(ID 개수·「100점」문구만으로는 통과 불가).
 - D1 본문은 바인딩 파라미터로 저장(SQL 100KB 한도).
+
+## Stage 2 메모
+
+- 코드 enrich [`rfp_enrich.py`](rfp_enrich.py): `score_bar`, `score_simulation`(KOMERI 86/84/83), `outline_constraints`+쪽 배분, `market_context`(pricing ContextIndex).
+- 검산: `checks.komeri_sim_ok` (KOMERI만).

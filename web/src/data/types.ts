@@ -69,12 +69,38 @@ export type RfpAnalysisBody = {
     impact_notes?: string[];
     extra_rows?: { label?: string; value?: string; impact?: string }[];
   };
+  score_bar?: {
+    total_points?: number | null;
+    tech_points?: number | null;
+    price_points?: number | null;
+    pass_score?: number | null;
+    items_summary?: { id?: string; name?: string; points?: number }[];
+  };
+  score_simulation?: {
+    scenarios?: { id?: string; label?: string; score?: number; target?: number }[];
+  };
+  outline_constraints?: {
+    required_toc?: string[];
+    page_limit?: number | null;
+    page_allocation_hint?: string;
+    page_allocation?: { id?: string; name?: string; pages?: number }[];
+    allocation_sum?: number;
+    allocation_ok?: boolean;
+  };
+  market_context?: {
+    similar_notice_ids?: string[];
+    notes?: string;
+    median_bids?: number | null;
+    sample_n?: number;
+    basis?: string;
+  };
   requirements?: RfpRequirement[];
   evaluation?: {
     items?: RfpEvalItem[];
     total_points?: number | null;
     pass_score?: number | null;
     tech_price_ratio?: { tech?: number; price?: number } | null;
+    grade_scale?: { max_points?: number; grades?: number[] }[];
   };
   defects?: { kind?: string; summary?: string }[];
   award_method?: string;
@@ -86,6 +112,7 @@ export type RfpAnalysisBody = {
     table_structure_ok?: boolean | null;
     incomplete_extraction?: boolean;
     truncated?: boolean;
+    komeri_sim_ok?: boolean | null;
     api_cross?: { field: string; ok: boolean }[];
     body_metrics?: { req_count?: number; points_sum_est?: number };
     struct?: { req_count?: number; eval_count?: number; points_sum?: number };

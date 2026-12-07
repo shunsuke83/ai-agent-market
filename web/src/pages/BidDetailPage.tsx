@@ -446,6 +446,8 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
           {checks?.truncated || a.model?.truncation?.truncated ? (
             <Badge tone="warning">본문 절단</Badge>
           ) : null}
+          {checks?.komeri_sim_ok === true ? <Badge tone="success">시뮬 86/84/83</Badge> : null}
+          {checks?.komeri_sim_ok === false ? <Badge tone="danger">시뮬 불일치</Badge> : null}
         </div>
 
         {cardRows.length ? (
@@ -454,6 +456,105 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
               사업 카드
             </Text>
             <DescriptionList items={cardRows} />
+          </div>
+        ) : null}
+
+        {a.score_bar || (a.score_simulation?.scenarios?.length ?? 0) > 0 ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              배점·점수 시뮬
+            </Text>
+            {a.score_bar ? (
+              <DescriptionList
+                items={[
+                  ...(a.score_bar.total_points != null
+                    ? [{ label: "총점", value: String(a.score_bar.total_points) }]
+                    : []),
+                  ...(a.score_bar.tech_points != null || a.score_bar.price_points != null
+                    ? [
+                        {
+                          label: "기술/가격",
+                          value: `${a.score_bar.tech_points ?? "-"} / ${a.score_bar.price_points ?? "-"}`,
+                        },
+                      ]
+                    : []),
+                ]}
+              />
+            ) : null}
+            {a.score_simulation?.scenarios?.length ? (
+              <ul style={{ margin: 0, paddingLeft: 18 }}>
+                {a.score_simulation.scenarios.map((s) => (
+                  <li key={s.id ?? s.label}>
+                    {s.label ?? s.id}: {s.score}
+                    {s.target != null ? ` (목표 ${s.target})` : ""}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+          </div>
+        ) : null}
+
+        {a.outline_constraints &&
+        (a.outline_constraints.page_limit != null ||
+          (a.outline_constraints.required_toc?.length ?? 0) > 0 ||
+          (a.outline_constraints.page_allocation?.length ?? 0) > 0) ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              목차·쪽 배분
+            </Text>
+            <DescriptionList
+              items={[
+                ...(a.outline_constraints.page_limit != null
+                  ? [{ label: "쪽수 상한", value: `${a.outline_constraints.page_limit}쪽` }]
+                  : []),
+                ...(a.outline_constraints.allocation_sum != null
+                  ? [
+                      {
+                        label: "배분 합",
+                        value: `${a.outline_constraints.allocation_sum}${
+                          a.outline_constraints.allocation_ok === false ? " (초과)" : ""
+                        }`,
+                      },
+                    ]
+                  : []),
+              ]}
+            />
+            {a.outline_constraints.required_toc?.length ? (
+              <Text variant="muted">목차: {a.outline_constraints.required_toc.join(" · ")}</Text>
+            ) : null}
+            {a.outline_constraints.page_allocation?.length ? (
+              <ul style={{ margin: 0, paddingLeft: 18 }}>
+                {a.outline_constraints.page_allocation.map((p) => (
+                  <li key={p.id ?? p.name}>
+                    {p.name ?? p.id}: {p.pages}쪽
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            {a.outline_constraints.page_allocation_hint ? (
+              <Text variant="muted">{a.outline_constraints.page_allocation_hint}</Text>
+            ) : null}
+          </div>
+        ) : null}
+
+        {a.market_context &&
+        (a.market_context.notes || (a.market_context.similar_notice_ids?.length ?? 0) > 0) ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              시장 맥락
+            </Text>
+            {a.market_context.notes ? <Text as="p">{a.market_context.notes}</Text> : null}
+            {(a.market_context.similar_notice_ids ?? []).length > 0 ? (
+              <Text variant="muted">
+                유사 공고:{" "}
+                {(a.market_context.similar_notice_ids ?? []).slice(0, 6).map((id, i) => (
+                  <span key={id}>
+                    {i > 0 ? " · " : null}
+                    <Link to={`/bids/${encodeURIComponent(id)}`}>{id}</Link>
+                  </span>
+                ))}
+              </Text>
+            ) : null}
           </div>
         ) : null}
 
