@@ -8,7 +8,7 @@
 | 항목 | 상태 | 메모 |
 |------|------|------|
 | 내부 `/api` 복구 | 완료(코드) | `collect.yml`: `working-directory: web`에서 `cp -a dist-internal dist` 후 deploy. `continue-on-error` 제거. 병합·재배포 후 `/api/meta`·`/api/notices` JSON 확인 |
-| 내부 Access `@genon.ai` | 미반영 | API 토큰에 Access Edit 없음(403). **Zero Trust 콘솔에서 수동 잠금** 필요(아래). 잠그기 전에는 누구나 `/api` 호출 가능 |
+| 내부 Access `@genon.ai` | 제외 | Stage 0 범위에서 뺌. Zero Trust/로그인 잠금은 이후 단계에서 별도 결정 |
 | 추출기 비교 | 완료(측정) | 표 중복 append 수정 후 재측정. [`rfp-extractor-bakeoff.md`](rfp-extractor-bakeoff.md) |
 | 토큰·모델 경로 | 완료(문서) | [`g2b/token_estimate.py`](../collector/g2b/token_estimate.py). A층=기존 Gemini 유지. B층=유료·비학습 **미정** |
 | 스키마 v1 초안 | 완료(초안) | [`rfp_analysis_schema.md`](../collector/g2b/rfp_analysis_schema.md) — submission/outline/grade_scale/score_bar 보강 |
@@ -30,16 +30,9 @@ npx wrangler pages deploy dist --project-name=ai-agent-market-internal --commit-
 
 공개 배포는 functions 없는 정적 복사본 유지.
 
-## Access — Zero Trust 콘솔 절차
+## Access / Zero Trust
 
-토큰에 **Access: Apps and Policies Edit**가 생길 때까지 Actions/`_setup_access.py`는 403입니다. 당장 잠그려면:
-
-1. [Cloudflare Zero Trust](https://one.dash.cloudflare.com/) → Access → Applications → Add self-hosted.
-2. Application domain: `ai-agent-market-internal.pages.dev`  
-   추가: `*.ai-agent-market-internal.pages.dev` (프리뷰).
-3. Policy: Allow, Include → Emails ending in `@genon.ai`.
-4. 시크릿 창에서 `https://ai-agent-market-internal.pages.dev/` → 로그인 게이트 확인.
-5. (선택) 토큰에 Access Edit 추가 후 `gh workflow run setup-access.yml` 또는 `cd web && python _setup_access.py`로 정책 upsert 유지.
+**Stage 0에서 제외.** `setup-access.yml` / `_setup_access.py`는 남겨 두되 이번 관문·체크리스트에는 넣지 않는다. 내부 URL·`/api`는 당분간 공개와 같이 로그인 없이 접근 가능하다는 전제로 1단계를 진행한다.
 
 ## 추출기 선정안 (재측정)
 
