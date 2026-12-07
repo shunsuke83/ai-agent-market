@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "collector"))
 
 from g2b.rfp import extract_text as rfp_extract_text  # noqa: E402
+from g2b.token_estimate import estimate_tokens  # noqa: E402
 
 EXAMPLE_IDS = ("R26BK01864570-000", "R26BK01849452-000")
 # Expected scales from the stage-0 plan (human gold pages).
@@ -138,8 +139,11 @@ def _run_hwp_hwpx_parser(path: Path) -> tuple[str, float, str | None]:
 
         reader = read(path)
         body = reader.extract_text() if hasattr(reader, "extract_text") else (reader.text or "")
+        body = str(body or "")
+        # extract_text already embeds tables; appending get_tables_as_markdown
+        # doubled pipe rows and inflated chars/tokens in the first bakeoff.
         tables = ""
-        if hasattr(reader, "get_tables_as_markdown"):
+        if hasattr(reader, "get_tables_as_markdown") and not _table_signals(body)["has_table_structure"]:
             try:
                 tables = "\n\n".join(reader.get_tables_as_markdown() or [])
             except Exception:  # noqa: BLE001
@@ -211,6 +215,7 @@ def main() -> int:
                         "extractor": name,
                         "seconds": round(elapsed, 3),
                         "error": err,
+                        "tokens_est": estimate_tokens(text) if text else 0,
                         **sig,
                     }
                 )
@@ -224,13 +229,13 @@ def main() -> int:
         "",
         "## Per-file results",
         "",
-        "| bid | file | extractor | chars | table? | pipe_rows | html_tr | eval_kw | req_kw | sec | error |",
-        "|-----|------|-----------|------:|:------:|----------:|--------:|--------:|-------:|----:|-------|",
+        "| bid | file | extractor | chars | tokens_est | table? | pipe_rows | html_tr | eval_kw | req_kw | sec | error |",
+        "|-----|------|-----------|------:|-----------:|:------:|----------:|--------:|--------:|-------:|----:|-------|",
     ]
     for r in rows:
         err = (r.get("error") or "").replace("|", "/")[:40]
         lines.append(
-            f"| {r['bid_id']} | {r['file'][:40]} | {r['extractor']} | {r['chars']} | "
+            f"| {r['bid_id']} | {r['file'][:40]} | {r['extractor']} | {r['chars']} | {r['tokens_est']} | "
             f"{'Y' if r['has_table_structure'] else 'N'} | {r['pipe_rows']} | {r['html_tr']} | "
             f"{r['eval_kw']} | {r['req_kw']} | {r['seconds']} | {err} |"
         )
@@ -254,7 +259,38 @@ def main() -> int:
             rs = [r for r in sub if r["extractor"] == name]
             ok = any(r["has_table_structure"] and r["chars"] > 1000 for r in rs)
             chars = max((r["chars"] for r in rs), default=0)
-            lines.append(f"- {name}: table_signal={'hit' if ok else 'miss'}, max_chars={chars}")
+            toks = max((r["tokens_est"] for r in rs), default=0)
+            lines.append(
+                f"- {name}: table_signal={'hit' if ok else 'miss'}, "
+                f"max_chars={chars}, max_tokens_est={toks}"
+            )
+
+    # Example RFP token band (제안요청서 files only, no double-count tables)
+    lines += ["", "## Token band (example RFP bodies)", ""]
+    for nid, gold in GOLD.items():
+        rfp_rows = [
+            r
+            for r in rows
+            if r["bid_id"] == nid
+            and re.search(r"제안요청|rfp", r["file"], re.I)
+            and not r.get("error")
+            and r["chars"] > 1000
+        ]
+        if not rfp_rows:
+            rfp_rows = [r for r in rows if r["bid_id"] == nid and r["chars"] > 1000 and not r.get("error")]
+        if not rfp_rows:
+            lines.append(f"- {gold['label']}: no text")
+            continue
+        by_ext = {}
+        for r in rfp_rows:
+            prev = by_ext.get(r["extractor"])
+            if prev is None or r["tokens_est"] > prev["tokens_est"]:
+                by_ext[r["extractor"]] = r
+        band = sorted(by_ext.values(), key=lambda x: x["tokens_est"])
+        lines.append(
+            f"- {gold['label']}: "
+            + ", ".join(f"{r['extractor']}={r['tokens_est']}" for r in band)
+        )
 
     # Recommendation
     table_hits = {}
@@ -268,9 +304,10 @@ def main() -> int:
         "",
         f"Table-structure hits by extractor: {', '.join(f'{k}={v}' for k, v in ranked)}.",
         "",
-        "- Prefer an extractor with table hits on both example RFPs for stage 1.",
-        "- Keep `rfp.py` as fallback for PDF/plain text and summary pipeline until cutover.",
-        "- If all optional extractors miss, stage 1 must add PDF/OCR or manual upload path.",
+        "- **Primary for stage 1: kordoc** (HWP+PDF table signals).",
+        "- **HWP fast path:** syhwp (or hwp-hwpx-parser without double-appending tables).",
+        "- Keep `rfp.py` for the summary pipeline until cutover.",
+        "- Do not use hwp-hwpx-parser chars from runs that concatenated body+tables (inflated).",
         "",
     ]
     args.out.write_text("\n".join(lines) + "\n", encoding="utf-8")

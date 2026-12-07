@@ -1,6 +1,7 @@
 # RFP 분석 스키마 v1 (초안)
 
-Stage 0 산출물. 블록 **2·3·4·9** (+ 검산 훅). 회사 자료·전략(B층) 필드는 포함하지 않습니다.
+Stage 0 산출물. Stage 1 탭은 블록 **2·3·4·9** (+ 검산). 회사 자료·전략(B층) 필드는 포함하지 않습니다.
+블록 1·7·14는 A층 후속(Stage 1~2)용 **예약 필드**만 둡니다.
 
 근거 단위: 모든 추출 항목에 `quote` / `source_file` / `locator`를 붙입니다.
 
@@ -19,6 +20,15 @@ type RfpAnalysisV1 = {
   extractor: { name: string; version?: string };
   model?: { id: string; params?: Record<string, string> };
 
+  /** 블록 1 입력 — 배점 막대·핵심 수치 (계산 모듈이 채움) */
+  score_bar?: {
+    total_points?: number;
+    tech_points?: number;
+    price_points?: number;
+    pass_score?: number | null;
+    items_summary?: Array<{ id: string; name: string; points: number }>;
+  };
+
   /** 블록 2 — 사업 한눈에 보기 */
   business_card: {
     org?: string;
@@ -33,10 +43,27 @@ type RfpAnalysisV1 = {
     cites: Cite[];
   };
 
+  /** 제출 형식 (블록 2·7 공통 재료) */
+  submission?: {
+    format?: string;           // 제안서 형식·부수
+    delivery?: string;         // 제출 방법·기한
+    parallel_required?: boolean | null;
+    cites: Cite[];
+  };
+
+  /** 지정 목차·쪽수 상한 (블록 7 재료, Stage 2에서 계산) */
+  outline_constraints?: {
+    required_toc?: string[];   // 지정 목차 항목
+    page_limit?: number | null;
+    page_allocation_hint?: string;
+    cites: Cite[];
+  };
+
   /** 블록 3 — 요구사항 목록 */
   requirements: Array<{
     id: string;             // 문서 ID 또는 생성 ID
     text: string;
+    category?: string;      // DSU 유형 등
     difficulty?: "low" | "mid" | "high";
     cost_drivers?: string[];
     eval_links?: string[];  // 평가항목 id
@@ -56,6 +83,12 @@ type RfpAnalysisV1 = {
     total_points?: number;
     pass_score?: number | null;
     tech_price_ratio?: { tech: number; price: number } | null;
+    /** 등급표 (예: 10점→10/7/5/2, 5점→5/4.5/4/3.5) — 점수 시뮬용 */
+    grade_scale?: Array<{
+      max_points: number;
+      grades: number[];     // 우수→미흡 점수
+      cite?: Cite;
+    }>;
   };
 
   /** 블록 9 — RFP 누락·모순 */
@@ -64,6 +97,12 @@ type RfpAnalysisV1 = {
     summary: string;
     cite: Cite;
   }>;
+
+  /** 블록 14 예약 — 시장 맥락 (Stage 2, 기존 pricing/bidders 데이터) */
+  market_context?: {
+    similar_notice_ids?: string[];
+    notes?: string;
+  };
 
   /** 검산 결과 (코드) */
   checks: {
@@ -81,11 +120,12 @@ type RfpAnalysisV1 = {
 | 검사 | 방법 | 실패 시 |
 |------|------|---------|
 | API 교차 | 예산·마감·기술/가격 비율·낙찰방식·공동수급 vs notices API 필드 | 화면 불일치 표시, 원문 우선 |
-| 합계 | 배점 합 = 만점, 총괄표 건수 ≈ 상세 건수 | defects로 보냄 |
+| 합계 | 배점 합 = 만점, 총괄표 건수 ≈ 상세 건수, 쪽 배분 합 ≤ 쪽수 상한 | defects로 보냄 |
 | 인용 | `quote`가 추출 본문에 존재 | 해당 항목 "근거 없음" |
 | 추출 완전성 | 평가표·요구사항 표가 0건 | `incomplete_extraction` |
+| 계산 재현 (Stage 2) | KOMERI 등급표로 86·84·83점 | 계산 모듈 수정 |
 
 ## Stage 1 메모
 
-- 추출기 1순위 후보: **kordoc**(HWP+PDF 표 신호 최다), HWP 고속 보조 **syhwp** / **hwp-hwpx-parser**.
+- 추출기 1순위 후보: **kordoc**(HWP+PDF 표 신호), HWP 고속 보조 **syhwp** (hwp-hwpx-parser는 표 중복 append 없이).
 - 현재 `rfp.py`는 요약 파이프라인 유지, 분석 경로와 분리.
