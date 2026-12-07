@@ -602,6 +602,26 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
                   : []),
               ]}
             />
+            {a.company_strategy.track_record?.summary ? (
+              <Alert
+                tone={
+                  a.company_strategy.track_record.status === "pass"
+                    ? "success"
+                    : a.company_strategy.track_record.status === "fail"
+                      ? "danger"
+                      : "warning"
+                }
+                title="실적 대조"
+              >
+                {a.company_strategy.track_record.summary}
+                {a.company_strategy.track_record.own_customer ? " · 기존 고객 기관" : ""}
+                {a.company_strategy.track_record.note ? (
+                  <Text as="p" variant="muted">
+                    {a.company_strategy.track_record.note}
+                  </Text>
+                ) : null}
+              </Alert>
+            ) : null}
             {a.company_strategy.focus?.length ? (
               <ul style={{ margin: 0, paddingLeft: 18 }}>
                 {a.company_strategy.focus.map((f, i) => (

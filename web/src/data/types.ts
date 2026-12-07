@@ -108,6 +108,15 @@ export type RfpAnalysisBody = {
     solution_priority?: string | null;
     engagement?: string | null;
     focus?: string[];
+    track_record?: {
+      source?: string;
+      status?: string;
+      need_eok?: number | null;
+      known_eok?: number | null;
+      own_customer?: boolean;
+      summary?: string;
+      note?: string;
+    };
   };
   requirements?: RfpRequirement[];
   evaluation?: {

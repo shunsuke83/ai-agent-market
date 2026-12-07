@@ -62,7 +62,8 @@ def test_profile_attaches_verdict_and_focus() -> None:
     assert strat["profile_present"] is True
     assert strat["verdict"] in ("GO", "REVIEW", "NO-GO")
     assert strat["focus"]
-    assert "배점 상위" in strat["focus"][0]
+    assert any("배점 상위" in f for f in strat["focus"])
+    assert strat.get("track_record")
     # Must not embed raw profile keys
     assert "todo_qualifications" not in str(strat)
     assert "scoring" not in str(strat)

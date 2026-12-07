@@ -13,7 +13,7 @@
 | 분석 스키마 v1 | 통과(초안) | extra_rows·평가 대분류/정량·요구 name·메타·source_files 보강 |
 | 토큰·모델 | 문서 고정 | heuristic 고정(`method` 반환). A층 Gemini. B층 미정 |
 | 내부 Access | 제외 | Stage 0 범위 밖 |
-| 실적 원장 담당/형식 | 미결 | 사람 |
+| 실적 원장 담당/형식 | 임시 | interim=`profile.track_record`+contracts. **정식 형식은 미결** |
 | 예시 페이지 공개 범위 | 미결 | 사람 |
 
 ## 관문 확인 (배포)

@@ -92,6 +92,13 @@ def build_company_strategy(
         now or datetime.now(KST),
         summary=entry,
     )
+    from .rfp_track_record import build_track_record_check
+
+    track = build_track_record_check(notice, analysis, profile, repo_root)
+    focus = _focus_from_analysis(analysis, scored)
+    if track.get("summary"):
+        focus = [f"실적 대조: {track['summary']}", *focus][:8]
+
     # Public-safe fields only — no raw profile YAML, no credit numbers beyond gate text.
     return {
         "layer": "B",
@@ -105,7 +112,8 @@ def build_company_strategy(
         "solution": scored.get("solution"),
         "solution_priority": scored.get("solution_priority"),
         "engagement": scored.get("engagement"),
-        "focus": _focus_from_analysis(analysis, scored),
+        "focus": focus,
+        "track_record": track,
         "profile_present": True,
     }
 

@@ -176,4 +176,4 @@ type RfpAnalysisV1 = {
 
 - [`rfp_strategy.py`](rfp_strategy.py): `company_strategy` = `score_policy`(COMPANY_PROFILE) + 배점/요구 포커스.
 - **회사 프로필·원문은 Gemini에 넣지 않음.** 내부 D1/UI만.
-- Stage 4(실적 원장 형식)는 사람 확정 후.
+- Stage 4 interim: [`rfp_track_record.py`](rfp_track_record.py) — `company_strategy.track_record`가 요건 억 vs `track_record`·contracts 대조. **정식 원장 스키마는 사람 확정 후 교체.**
