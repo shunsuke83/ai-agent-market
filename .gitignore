@@ -1,5 +1,8 @@
 collector/config/profile.local.yaml
 
+# Stage-0 RFP extractor bakeoff downloads (binaries)
+fixtures/rfp/
+
 public-dist/
 web/node_modules/
 web/.wrangler/

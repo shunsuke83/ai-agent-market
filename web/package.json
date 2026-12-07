@@ -10,7 +10,7 @@
     "build:public": "tsc -b && vite build --mode public",
     "build:internal": "tsc -b && vite build --mode internal",
     "preview": "vite preview",
-    "dev:pages": "wrangler pages dev dist --d1=DB --persist-to=.wrangler/state",
+    "dev:pages": "wrangler pages dev dist --persist-to=.wrangler/state",
     "deploy:internal": "wrangler pages deploy dist --project-name=ai-agent-market-internal",
     "deploy:public": "node scripts/deploy-public.mjs",
     "db:migrate:local": "wrangler d1 migrations apply ai-agent-market --local",

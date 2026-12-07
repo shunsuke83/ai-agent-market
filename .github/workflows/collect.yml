@@ -291,9 +291,13 @@ jobs:
             echo "CLOUDFLARE_API_TOKEN unset — skip internal Pages deploy."
             exit 0
           fi
-          npx --prefix web wrangler pages deploy web/dist-internal \
+          # Deploy from web/ so wrangler picks up web/functions + wrangler.toml (D1).
+          # web/dist-internal alone drops Functions and /api returns the SPA HTML shell.
+          rm -rf web/dist
+          cp -a web/dist-internal web/dist
+          npx wrangler pages deploy dist \
             --project-name=ai-agent-market-internal --commit-dirty=true
-        working-directory: .
+        working-directory: web
 
       # GitHub Pages (main/): rebuild with base /ai-agent-market/ then sync into repo root on commit.
       - name: Build GitHub Pages SPA
