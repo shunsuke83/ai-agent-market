@@ -55,6 +55,13 @@ def api(method: str, path: str, body: dict | None = None) -> dict:
     return payload
 
 
+POLICY = {
+    "name": "Allow genon.ai",
+    "decision": "allow",
+    "include": [{"email_domain": {"domain": "genon.ai"}}],
+}
+
+
 def main() -> None:
     listed = api("GET", f"/accounts/{ACCOUNT_ID}/access/apps")
     existing = [
@@ -62,31 +69,37 @@ def main() -> None:
         for a in (listed.get("result") or [])
         if a.get("domain") == DOMAIN or a.get("name") == APP_NAME
     ]
-    if existing:
-        app = existing[0]
-        print(json.dumps({"already": True, "id": app.get("id"), "domain": app.get("domain")}, ensure_ascii=False))
-        return
 
     # Also cover preview URLs: *.ai-agent-market-internal.pages.dev
-    created = api(
-        "POST",
-        f"/accounts/{ACCOUNT_ID}/access/apps",
-        {
-            "type": "self_hosted",
-            "name": APP_NAME,
-            "domain": DOMAIN,
-            "self_hosted_domains": [DOMAIN, f"*.{DOMAIN}"],
-            "session_duration": "24h",
-            "auto_redirect_to_identity": False,
-            "policies": [
+    body = {
+        "type": "self_hosted",
+        "name": APP_NAME,
+        "domain": DOMAIN,
+        "self_hosted_domains": [DOMAIN, f"*.{DOMAIN}"],
+        "session_duration": "24h",
+        "auto_redirect_to_identity": False,
+        "policies": [POLICY],
+    }
+
+    if existing:
+        app = existing[0]
+        app_id = app.get("id")
+        updated = api("PUT", f"/accounts/{ACCOUNT_ID}/access/apps/{app_id}", body)
+        result = updated.get("result") or {}
+        print(
+            json.dumps(
                 {
-                    "name": "Allow genon.ai",
-                    "decision": "allow",
-                    "include": [{"email_domain": {"domain": "genon.ai"}}],
-                }
-            ],
-        },
-    )
+                    "updated": True,
+                    "id": result.get("id") or app_id,
+                    "domain": result.get("domain") or DOMAIN,
+                    "self_hosted_domains": result.get("self_hosted_domains"),
+                },
+                ensure_ascii=False,
+            )
+        )
+        return
+
+    created = api("POST", f"/accounts/{ACCOUNT_ID}/access/apps", body)
     result = created.get("result") or {}
     print(
         json.dumps(

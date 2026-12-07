@@ -53,7 +53,10 @@ D1 + Functions까지 로컬로 확인하려면:
 ```bash
 npm run db:migrate:local
 npm run build:internal
-npm run dev:pages        # wrangler pages dev dist --d1=DB ...  → http://127.0.0.1:8788/
+# seed local D1 from data/notices.json (stop pages first if it is running)
+# from repo root:
+#   PYTHONPATH=collector python collector/scripts/sync_d1_local.py --open-only
+npm run dev:pages        # wrangler pages dev dist --persist-to=.wrangler/state → http://127.0.0.1:8788/
 ```
 
 ## 배포
@@ -114,3 +117,4 @@ python _setup_access.py
 ```
 
 `ai-agent-market-internal.pages.dev` (+ 프리뷰 `*.…pages.dev`)에 `@genon.ai` 메일만 Allow 정책을 만듭니다.
+API Token에는 **Access: Apps and Policies Edit**가 필요합니다(Pages/D1만으로는 403).

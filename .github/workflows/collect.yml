@@ -282,7 +282,6 @@ jobs:
 
       - name: Deploy internal site to Cloudflare Pages
         id: pages_internal
-        continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -291,9 +290,14 @@ jobs:
             echo "CLOUDFLARE_API_TOKEN unset — skip internal Pages deploy."
             exit 0
           fi
-          npx --prefix web wrangler pages deploy web/dist-internal \
+          # Deploy from web/ so wrangler picks up web/functions + wrangler.toml (D1).
+          # Paths are relative to working-directory: web (not repo root).
+          # Fail hard if copy/deploy breaks — silent skip used to leave /api as HTML.
+          rm -rf dist
+          cp -a dist-internal dist
+          npx wrangler pages deploy dist \
             --project-name=ai-agent-market-internal --commit-dirty=true
-        working-directory: .
+        working-directory: web
 
       # GitHub Pages (main/): rebuild with base /ai-agent-market/ then sync into repo root on commit.
       - name: Build GitHub Pages SPA
