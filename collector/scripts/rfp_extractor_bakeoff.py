@@ -528,8 +528,8 @@ def main() -> int:
         "",
         f"Real table-structure hits: {', '.join(f'{k}={v}' for k, v in ranked)}.",
         "",
-        "- **Primary for stage 1: kordoc** (pinned HTML tables for merged cells).",
-        "- **HWP fast path:** syhwp.",
+        "- **HWP gold path: syhwp** (both examples PASS req + points).",
+        "- **Primary for PDF / merged cells: kordoc@4.25.52** (HTML). DSU 배점 HTML 파싱은 Stage 1에서 보강.",
         "- Keep `rfp.py` for the summary pipeline until cutover.",
         "",
     ]
