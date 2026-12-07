@@ -94,6 +94,21 @@ export type RfpAnalysisBody = {
     sample_n?: number;
     basis?: string;
   };
+  company_strategy?: {
+    layer?: string;
+    profile_present?: boolean;
+    verdict?: FitVerdict | string | null;
+    score?: number | null;
+    evidence?: number | null;
+    gates?: { label?: string; status?: string; detail?: string }[];
+    stops?: string[];
+    reasons?: string[];
+    notes?: string[];
+    solution?: string | null;
+    solution_priority?: string | null;
+    engagement?: string | null;
+    focus?: string[];
+  };
   requirements?: RfpRequirement[];
   evaluation?: {
     items?: RfpEvalItem[];
@@ -113,6 +128,7 @@ export type RfpAnalysisBody = {
     incomplete_extraction?: boolean;
     truncated?: boolean;
     komeri_sim_ok?: boolean | null;
+    company_verdict?: string | null;
     api_cross?: { field: string; ok: boolean }[];
     body_metrics?: { req_count?: number; points_sum_est?: number };
     struct?: { req_count?: number; eval_count?: number; points_sum?: number };

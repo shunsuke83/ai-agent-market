@@ -495,6 +495,11 @@ def analyze_notice(
         if k_ok is False:
             status = "incomplete"
             analysis["checks"]["incomplete_extraction"] = True
+
+    # Stage 3 B-layer: COMPANY_PROFILE strategy (never in Gemini prompt).
+    from .rfp_strategy import attach_company_strategy
+
+    attach_company_strategy(analysis, n, repo_root)
     nid = _notice_id(n)
 
     record = {

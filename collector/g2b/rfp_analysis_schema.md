@@ -171,3 +171,9 @@ type RfpAnalysisV1 = {
 
 - 코드 enrich [`rfp_enrich.py`](rfp_enrich.py): `score_bar`, `score_simulation`(KOMERI 86/84/83), `outline_constraints`+쪽 배분, `market_context`(pricing ContextIndex).
 - 검산: `checks.komeri_sim_ok` (KOMERI만).
+
+## Stage 3 메모 (B층)
+
+- [`rfp_strategy.py`](rfp_strategy.py): `company_strategy` = `score_policy`(COMPANY_PROFILE) + 배점/요구 포커스.
+- **회사 프로필·원문은 Gemini에 넣지 않음.** 내부 D1/UI만.
+- Stage 4(실적 원장 형식)는 사람 확정 후.

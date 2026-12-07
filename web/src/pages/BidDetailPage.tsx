@@ -448,6 +448,20 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
           ) : null}
           {checks?.komeri_sim_ok === true ? <Badge tone="success">시뮬 86/84/83</Badge> : null}
           {checks?.komeri_sim_ok === false ? <Badge tone="danger">시뮬 불일치</Badge> : null}
+          {a.company_strategy?.verdict ? (
+            <Badge
+              tone={
+                a.company_strategy.verdict === "GO"
+                  ? "success"
+                  : a.company_strategy.verdict === "NO-GO"
+                    ? "danger"
+                    : "warning"
+              }
+            >
+              전략 {a.company_strategy.verdict}
+              {a.company_strategy.score != null ? ` ${a.company_strategy.score}` : ""}
+            </Badge>
+          ) : null}
         </div>
 
         {cardRows.length ? (
@@ -556,6 +570,67 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
               </Text>
             ) : null}
           </div>
+        ) : null}
+
+        {a.company_strategy?.profile_present ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              회사 전략 (B층)
+            </Text>
+            <DescriptionList
+              items={[
+                {
+                  label: "판정",
+                  value: `${a.company_strategy.verdict ?? "-"}${
+                    a.company_strategy.score != null ? ` · ${a.company_strategy.score}` : ""
+                  }`,
+                },
+                ...(a.company_strategy.solution
+                  ? [
+                      {
+                        label: "솔루션",
+                        value: `${a.company_strategy.solution}${
+                          a.company_strategy.solution_priority
+                            ? ` (${a.company_strategy.solution_priority})`
+                            : ""
+                        }`,
+                      },
+                    ]
+                  : []),
+                ...(a.company_strategy.engagement
+                  ? [{ label: "사업유형", value: a.company_strategy.engagement }]
+                  : []),
+              ]}
+            />
+            {a.company_strategy.focus?.length ? (
+              <ul style={{ margin: 0, paddingLeft: 18 }}>
+                {a.company_strategy.focus.map((f, i) => (
+                  <li key={i}>{f}</li>
+                ))}
+              </ul>
+            ) : null}
+            {a.company_strategy.stops?.length ? (
+              <Alert tone="danger" title="참여 저해">
+                <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
+                  {a.company_strategy.stops.map((s, i) => (
+                    <li key={i}>{s}</li>
+                  ))}
+                </ul>
+              </Alert>
+            ) : null}
+            {a.company_strategy.gates?.length ? (
+              <ul style={{ margin: 0, paddingLeft: 18 }}>
+                {a.company_strategy.gates.map((g, i) => (
+                  <li key={i}>
+                    [{g.status}] {g.label}: {g.detail}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
+            <Text variant="muted">회사 프로필은 모델 입력에 넣지 않습니다. 내부 D1 전용.</Text>
+          </div>
+        ) : a.company_strategy && a.company_strategy.profile_present === false ? (
+          <Text variant="muted">COMPANY_PROFILE 없음 — B층 전략 생략.</Text>
         ) : null}
 
         {reqs.length ? (
