@@ -459,6 +459,40 @@ def _merge_llm(
     return out
 
 
+def _extract_fingerprint(index: dict[str, Any] | None, docs: list[dict[str, Any]] | None = None) -> str | None:
+    digests: list[str] = []
+    for f in (index or {}).get("files") or []:
+        if f.get("sha256"):
+            digests.append(str(f["sha256"]))
+    if not digests and docs:
+        digests = [str(d.get("sha256")) for d in docs if d.get("sha256")]
+    if not digests:
+        return None
+    return "|".join(sorted(digests))
+
+
+def _should_skip_analyze(repo_root: Path, n: dict[str, Any], *, refresh: bool) -> bool:
+    """Skip when extract sha256 fingerprint matches a prior analysis (unless --refresh)."""
+    if refresh:
+        return False
+    nid = _notice_id(n)
+    existing = load_analysis(repo_root, n.get("bid_no") or "", n.get("bid_ord") or "000")
+    if not existing:
+        return False
+    prev = existing.get("extract_fingerprint") or (existing.get("analysis") or {}).get("extract_fingerprint")
+    if not prev:
+        return False
+    index_path = repo_root / DOCS_REL / nid / "index.json"
+    if not index_path.exists():
+        return False
+    try:
+        index = json.loads(index_path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError:
+        return False
+    cur = _extract_fingerprint(index)
+    return bool(cur and cur == prev)
+
+
 def analyze_notice(
     repo_root: Path,
     n: dict[str, Any],
@@ -467,7 +501,8 @@ def analyze_notice(
     refresh_extract: bool = False,
     no_llm: bool = False,
 ) -> dict[str, Any]:
-    body, docs, _index = _load_extract(repo_root, n, refresh=refresh_extract)
+    body, docs, index = _load_extract(repo_root, n, refresh=refresh_extract)
+    fp = _extract_fingerprint(index, docs)
     base = heuristic_analysis(n, body, docs)
     key = None if no_llm else (api_key if api_key is not None else os.environ.get("GEMINI_API_KEY"))
     if key:
@@ -496,10 +531,12 @@ def analyze_notice(
             status = "incomplete"
             analysis["checks"]["incomplete_extraction"] = True
 
-    # Stage 3 B-layer: COMPANY_PROFILE strategy (never in Gemini prompt).
+    # B-layer: COMPANY_PROFILE strategy + draft blocks (profile never in Gemini prompt).
     from .rfp_strategy import attach_company_strategy
 
     attach_company_strategy(analysis, n, repo_root)
+    if fp:
+        analysis["extract_fingerprint"] = fp
     nid = _notice_id(n)
 
     record = {
@@ -510,6 +547,7 @@ def analyze_notice(
         "checks": analysis.get("checks"),
         "model_id": (analysis.get("model") or {}).get("id"),
         "status": status,
+        "extract_fingerprint": fp,
         "updated_at": utc_now_iso(),
         "combined_chars": len(body),
     }
@@ -613,13 +651,22 @@ def run_analyze(
             if n:
                 targets.append(n)
     else:
-        targets = _select_analyze_targets(notices, limit=limit, repo_root=repo_root)
+        # Over-select so hash-skips can be replaced by the next GO/REVIEW.
+        pool = max(limit * 3, limit) if limit else 0
+        targets = _select_analyze_targets(notices, limit=pool, repo_root=repo_root)
 
     results = []
+    skipped = 0
     for n in targets:
+        if limit and len(results) >= limit:
+            break
+        if not bids and _should_skip_analyze(repo_root, n, refresh=refresh_extract):
+            skipped += 1
+            continue
         results.append(analyze_notice(repo_root, n, no_llm=no_llm, refresh_extract=refresh_extract))
     return {
         "analyzed": len(results),
+        "skipped": skipped,
         "results": [
             {
                 "id": f"{r['bid_no']}-{r['bid_ord']}",

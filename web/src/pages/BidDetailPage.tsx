@@ -437,7 +437,9 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
             RFP 분석
           </Text>
           {record.status ? (
-            <Badge tone={record.status === "ok" ? "success" : "warning"}>{record.status}</Badge>
+            <Badge tone={record.status === "ok" ? "success" : "warning"}>
+              {record.status === "ok" ? "추출 완료" : "추출 미완"}
+            </Badge>
           ) : null}
           {checkBadge(checks?.requirement_count_ok, "요구사항")}
           {checkBadge(checks?.points_sum_ok, "배점합")}
@@ -615,12 +617,36 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
               >
                 {a.company_strategy.track_record.summary}
                 {a.company_strategy.track_record.own_customer ? " · 기존 고객 기관" : ""}
-                {a.company_strategy.track_record.note ? (
-                  <Text as="p" variant="muted">
-                    {a.company_strategy.track_record.note}
-                  </Text>
-                ) : null}
               </Alert>
+            ) : null}
+            {a.company_strategy.draft ? (
+              <div style={{ display: "grid", gap: 10 }}>
+                {(
+                  [
+                    ["intent", "발주처 의도"],
+                    ["win_themes", "승부 테마"],
+                    ["risks", "리스크"],
+                    ["questions", "발주처 질의"],
+                    ["decisions", "결정 필요"],
+                    ["participation", "공동수급·하도급"],
+                  ] as const
+                ).map(([key, label]) => {
+                  const rows = a.company_strategy?.draft?.[key] ?? [];
+                  if (!rows.length) return null;
+                  return (
+                    <div key={key}>
+                      <Text as="h4" variant="heading">
+                        {label}
+                      </Text>
+                      <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
+                        {rows.map((line, i) => (
+                          <li key={i}>{line}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  );
+                })}
+              </div>
             ) : null}
             {a.company_strategy.focus?.length ? (
               <ul style={{ margin: 0, paddingLeft: 18 }}>
@@ -647,10 +673,41 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
                 ))}
               </ul>
             ) : null}
-            <Text variant="muted">회사 프로필은 모델 입력에 넣지 않습니다. 내부 D1 전용.</Text>
+            <Text variant="muted">회사 프로필·원장은 모델 입력에 넣지 않습니다. 내부 전용.</Text>
+          </div>
+        ) : a.company_strategy?.draft ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              전략 초안
+            </Text>
+            {(
+              [
+                ["intent", "발주처 의도"],
+                ["win_themes", "승부 테마"],
+                ["risks", "리스크"],
+                ["questions", "발주처 질의"],
+                ["decisions", "결정 필요"],
+                ["participation", "공동수급·하도급"],
+              ] as const
+            ).map(([key, label]) => {
+              const rows = a.company_strategy?.draft?.[key] ?? [];
+              if (!rows.length) return null;
+              return (
+                <div key={key}>
+                  <Text as="h4" variant="heading">
+                    {label}
+                  </Text>
+                  <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
+                    {rows.map((line, i) => (
+                      <li key={i}>{line}</li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
           </div>
         ) : a.company_strategy && a.company_strategy.profile_present === false ? (
-          <Text variant="muted">COMPANY_PROFILE 없음 — B층 전략 생략.</Text>
+          <Text variant="muted">회사 프로필 없음 — 적합도 판정 생략. 전략 초안만 구조화 결과로 작성.</Text>
         ) : null}
 
         {reqs.length ? (

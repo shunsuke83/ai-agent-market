@@ -164,6 +164,22 @@ def test_pack_body_for_llm_marks_truncation() -> None:
     assert "평가항목" in packed["text"]
 
 
+def test_pack_body_merges_overlap_and_keeps_eval() -> None:
+    from g2b.rfp_checks import pack_body_for_llm
+
+    # Many "요구사항" hits would previously duplicate the same window and drop the eval table.
+    head = "제안요청서 본문 " + ("요건설명 " * 5000)
+    req_spam = "".join(f"\n요구사항 {i} " + ("상세 " * 200) for i in range(40))
+    eval_table = "\n\n평가항목 및 배점\n| 항목 | 배점 |\n|---|---|\n| A | 30 |\n| B | 60 |\n"
+    body = head + req_spam + eval_table + ("부록 " * 8000)
+    packed = pack_body_for_llm(body, budget=40_000)
+    assert packed["truncated"] is True
+    assert "평가항목 및 배점" in packed["text"]
+    assert packed["text"].count("평가항목 및 배점") == 1
+    # Head / 제안요청서 retained
+    assert "제안요청서 본문" in packed["text"]
+
+
 def test_notice_meta_helpers_prefer_top_level() -> None:
     from g2b.rfp_checks import notice_award_method, notice_joint_method, notice_tech_price
 
@@ -267,9 +283,38 @@ def test_checks_quote_and_incomplete() -> None:
         "bid_ord": "000",
         "requirements": [{"id": "ASR-1", "text": "t", "cite": {"quote": "ASR-1", "source_file": "a.hwp"}}],
         "evaluation": {
-            "items": [{"id": "E1", "name": "n", "points": 10, "cite": {"quote": "10", "source_file": "a.hwp"}}]
+            "items": [{"id": "E1", "name": "n", "points": 10, "cite": {"quote": "10", "source_file": "a.hwp"}}],
+            "total_points": 10,
         },
         "business_card": {},
     }
     out = run_checks(analysis, body, {})
     assert out["checks"]["cite_found"][0]["ok"] is True
+    assert out["checks"]["points_sum_ok"] is True
+
+
+def test_non_gold_points_use_declared_total_not_paren() -> None:
+    from g2b.rfp_checks import run_checks
+
+    # Paren numbers (1)(2)(3) would sum to 6 under the old body regex path.
+    body = (
+        "| a | b |\n|---|---|\n| 1 | 2 |\n"
+        "평가항목 및 배점 (1) (2) (3)\n"
+        "요구사항 기능 20건 설명 " + ("항목 " * 50)
+    )
+    items = [
+        {"id": f"E{i}", "name": f"n{i}", "points": 4.5, "cite": {"quote": "평가항목", "source_file": "a"}}
+        for i in range(20)
+    ]
+    analysis = {
+        "bid_no": "Y",
+        "bid_ord": "000",
+        "requirements": [
+            {"id": f"R{i}", "text": "t", "cite": {"quote": "요구사항", "source_file": "a"}} for i in range(20)
+        ],
+        "evaluation": {"items": items, "total_points": 90},
+        "business_card": {},
+    }
+    out = run_checks(analysis, body, {"tech_rate": 90, "price_rate": 10})
+    assert out["checks"]["points_sum_ok"] is True
+    assert out["checks"]["struct"]["points_sum"] == 90

@@ -116,6 +116,16 @@ export type RfpAnalysisBody = {
       own_customer?: boolean;
       summary?: string;
       note?: string;
+      entries?: { id?: string; title?: string; status?: string; amount_eok?: number }[];
+    };
+    draft?: {
+      intent?: string[];
+      win_themes?: string[];
+      risks?: string[];
+      questions?: string[];
+      decisions?: string[];
+      participation?: string[];
+      source?: string;
     };
   };
   requirements?: RfpRequirement[];

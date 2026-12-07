@@ -13,6 +13,8 @@ def test_no_profile_marks_absent() -> None:
     analysis: dict = {"evaluation": {"items": [{"id": "E1", "name": "A", "points": 10}]}}
     attach_company_strategy(analysis, {"bid_no": "X", "bid_ord": "000"}, ROOT, profile=None)
     assert analysis["company_strategy"]["profile_present"] is False
+    draft = analysis["company_strategy"].get("draft") or {}
+    assert set(draft) >= {"intent", "win_themes", "risks", "questions", "decisions", "participation"}
 
 
 def test_profile_attaches_verdict_and_focus() -> None:
@@ -64,6 +66,9 @@ def test_profile_attaches_verdict_and_focus() -> None:
     assert strat["focus"]
     assert any("배점 상위" in f for f in strat["focus"])
     assert strat.get("track_record")
+    draft = strat.get("draft") or {}
+    assert draft.get("win_themes")
+    assert draft.get("participation")
     # Must not embed raw profile keys
     assert "todo_qualifications" not in str(strat)
     assert "scoring" not in str(strat)

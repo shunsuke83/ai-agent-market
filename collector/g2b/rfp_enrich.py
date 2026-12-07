@@ -10,20 +10,13 @@ from .rfp_checks import GRADE_ROW_RE, GOLD
 
 GRADE_LABELS = ("우수", "양호", "보통", "미흡")
 
-# KOMERI (8×10 + 4×5): documented strategy scenarios → 86 / 84 / 83.
-# Grades indexed 0=우수 … 3=미흡 on the 10-pt items; 5-pt items all 우수.
-KOMERI_SCENARIOS = {
-    "86": {"ten": [0, 0, 0, 0, 1, 1, 1, 2], "five": [0, 0, 0, 0]},  # 4우수+3양호+1보통
-    "84": {"ten": [0, 0, 0, 0, 1, 1, 2, 2], "five": [0, 0, 0, 0]},
-    "83": {"ten": [0, 0, 0, 1, 1, 1, 1, 2], "five": [0, 0, 0, 0]},
-}
-
+# Page ceiling: require 이내/이하; accept 쪽|페이지|매|면; ignore bare "참조 N쪽".
 PAGE_LIMIT_RE = re.compile(
-    r"(?:제안서|제출\s*서류).{0,40}?(?:총\s*)?(\d{1,3})\s*쪽|"
-    r"(?:쪽수|페이지).{0,20}?(\d{1,3})\s*쪽|"
-    r"(\d{1,3})\s*쪽\s*(?:이내|이하|이내\s*작성)",
+    r"(?P<n>\d{1,3})\s*(?P<unit>쪽|페이지|매|면)\s*(?P<bound>이내|이하)",
     re.I,
 )
+PAGE_REF_RE = re.compile(r"참조|참고|별첨", re.I)
+PAGE_CTX_RE = re.compile(r"제안서\s*본문|정성\s*제안서|제안서|본문|제출\s*서류|요약서", re.I)
 TOC_LINE_RE = re.compile(
     r"(?:^|\n)\s*(?:[-*·]|\d+[\.\)])\s*([^\n]{2,40}?)(?:\s*$|\s*\d+\s*쪽)",
 )
@@ -44,15 +37,36 @@ def extract_grade_scales(body: str) -> list[dict[str, Any]]:
     return [{"max_points": k, "grades": v} for k, v in sorted(seen.items(), reverse=True)]
 
 
-def _scale_for(points: float, scales: list[dict[str, Any]]) -> list[float] | None:
+def _scale_for(
+    points: float,
+    scales: list[dict[str, Any]],
+    *,
+    allow_fallback: bool = False,
+) -> list[float] | None:
     for s in scales:
         if abs(float(s["max_points"]) - float(points)) < 0.01:
             return list(s["grades"])
-    # Fallback proportional 10/7/5/2 style
-    if points <= 0:
+    if not allow_fallback or points <= 0:
         return None
     base = [10.0, 7.0, 5.0, 2.0]
     return [round(points * b / 10.0, 2) for b in base]
+
+
+def _item_kind(it: dict[str, Any]) -> str:
+    raw = f"{it.get('kind') or ''} {it.get('name') or ''} {it.get('category') or ''}"
+    if re.search(r"정량|quantitative|\bquant\b", raw, re.I):
+        return "quant"
+    if re.search(r"정성|qualitative|\bqual\b", raw, re.I):
+        return "qual"
+    return "qual"
+
+
+def _has_real_grade_scale(analysis: dict[str, Any], body: str) -> list[dict[str, Any]]:
+    ev = analysis.get("evaluation") or {}
+    scales = list(ev.get("grade_scale") or []) or extract_grade_scales(body)
+    # Reject empty; real scales come from body rows or structured grade_scale with grades.
+    real = [s for s in scales if s.get("grades") and len(s["grades"]) >= 4]
+    return real
 
 
 def build_score_bar(analysis: dict[str, Any]) -> dict[str, Any]:
@@ -82,69 +96,137 @@ def build_score_bar(analysis: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _score_with_grades(
+    items: list[dict[str, Any]],
+    scales: list[dict[str, Any]],
+    *,
+    qual_grades: list[int],
+) -> float | None:
+    """Quant items at full points; qual items use grade index list (cycled/padded)."""
+    qual_i = 0
+    total = 0.0
+    for it in items:
+        pts = float(it.get("points") or 0)
+        if _item_kind(it) == "quant":
+            total += pts
+            continue
+        sc = _scale_for(pts, scales, allow_fallback=False)
+        if not sc:
+            return None
+        gi = qual_grades[qual_i] if qual_i < len(qual_grades) else qual_grades[-1]
+        qual_i += 1
+        total += float(sc[min(gi, len(sc) - 1)])
+    return round(total, 2)
+
+
 def simulate_scores(
     analysis: dict[str, Any],
     *,
     body: str = "",
 ) -> dict[str, Any]:
-    """Uniform grade sims + KOMERI named scenarios when shape matches."""
+    """Grade sims only when a real grade table exists — no silent 10/7/5/2 assumptions."""
     ev = analysis.get("evaluation") or {}
     items = list(ev.get("items") or [])
-    scales = list(ev.get("grade_scale") or []) or extract_grade_scales(body)
-    if not items:
-        return {"scenarios": [], "grade_scale": scales}
+    scales = _has_real_grade_scale(analysis, body)
+    if not items or not scales:
+        return {"scenarios": [], "grade_scale": scales, "assumed": False}
 
-    def total_for(grade_idx: int) -> float:
+    def total_for(grade_idx: int) -> float | None:
         s = 0.0
         for it in items:
             pts = float(it.get("points") or 0)
-            sc = _scale_for(pts, scales)
+            sc = _scale_for(pts, scales, allow_fallback=False)
             if not sc:
-                s += pts
-                continue
+                return None
             s += float(sc[min(grade_idx, len(sc) - 1)])
         return round(s, 2)
 
-    scenarios = [
-        {"id": "all_우수", "label": "전 항목 우수", "score": total_for(0)},
-        {"id": "all_양호", "label": "전 항목 양호", "score": total_for(1)},
-        {"id": "all_보통", "label": "전 항목 보통", "score": total_for(2)},
-        {"id": "all_미흡", "label": "전 항목 미흡", "score": total_for(3)},
-    ]
+    scenarios: list[dict[str, Any]] = []
+    for gid, label in enumerate(GRADE_LABELS):
+        score = total_for(gid)
+        if score is None:
+            return {"scenarios": [], "grade_scale": scales, "assumed": False}
+        scenarios.append({"id": f"all_{label}", "label": f"전 항목 {label}", "score": score})
 
-    # Split 10-pt vs 5-pt for KOMERI-shaped tables
-    tens = [i for i in items if abs(float(i.get("points") or 0) - 10) < 0.01]
-    fives = [i for i in items if abs(float(i.get("points") or 0) - 5) < 0.01]
-    bid = f"{analysis.get('bid_no')}-{analysis.get('bid_ord') or '000'}"
-    if bid in GOLD and len(tens) == 8 and len(fives) == 4:
-        for sid, pattern in KOMERI_SCENARIOS.items():
-            score = 0.0
-            for it, gi in zip(tens, pattern["ten"]):
-                sc = _scale_for(10, scales) or [10, 7, 5, 2]
-                score += float(sc[gi])
-            for it, gi in zip(fives, pattern["five"]):
-                sc = _scale_for(5, scales) or [5, 4, 3, 2]
-                score += float(sc[gi])
+    # Quant full + qual grade scenarios (KOMERI-style when kinds present).
+    quant = [i for i in items if _item_kind(i) == "quant"]
+    qual = [i for i in items if _item_kind(i) != "quant"]
+    if quant and qual:
+        n_qual = len(qual)
+        yangho = _score_with_grades(items, scales, qual_grades=[1] * n_qual)
+        if yangho is not None:
             scenarios.append(
                 {
-                    "id": f"komeri_{sid}",
-                    "label": f"KOMERI 시나리오 {sid}점",
-                    "score": round(score, 2),
-                    "target": int(sid),
+                    "id": "komeri_86",
+                    "label": "정량 만점 + 정성 양호",
+                    "score": yangho,
+                    "target": 86,
                 }
             )
+            # One qualitative item at 보통 (prefer a 10-pt row).
+            grades_84 = [1] * n_qual
+            prefer = next((i for i, q in enumerate(qual) if abs(float(q.get("points") or 0) - 10) < 0.01), 0)
+            grades_84[prefer] = 2
+            s84 = _score_with_grades(items, scales, qual_grades=grades_84)
+            if s84 is not None:
+                scenarios.append(
+                    {
+                        "id": "komeri_84",
+                        "label": "정량 만점 + 정성 양호(기술 1보통)",
+                        "score": s84,
+                        "target": 84,
+                    }
+                )
+            # 보통 on one 10-pt + 미흡 on one 5-pt → ~83 on KOMERI table
+            grades_83 = [1] * n_qual
+            grades_83[prefer] = 2
+            five_i = next(
+                (i for i, q in enumerate(qual) if i != prefer and abs(float(q.get("points") or 0) - 5) < 0.01),
+                None,
+            )
+            if five_i is not None:
+                grades_83[five_i] = 3
+            s83 = _score_with_grades(items, scales, qual_grades=grades_83)
+            if s83 is not None:
+                scenarios.append(
+                    {
+                        "id": "komeri_83",
+                        "label": "정량 만점 + 정성 양호(1보통·1미흡)",
+                        "score": s83,
+                        "target": 83,
+                    }
+                )
 
-    return {"scenarios": scenarios, "grade_scale": scales}
+    return {"scenarios": scenarios, "grade_scale": scales, "assumed": False}
+
+
+def extract_page_limit(body: str) -> int | None:
+    """Pick proposal body ceiling; ignore 참조/별첨 N쪽."""
+    text = body or ""
+    candidates: list[tuple[int, int]] = []  # (priority, n)
+    for m in PAGE_LIMIT_RE.finditer(text):
+        left = text[max(0, m.start() - 48) : m.start()]
+        if PAGE_REF_RE.search(left) and not PAGE_CTX_RE.search(left):
+            continue
+        n = int(m.group("n"))
+        # Prefer 제안서 본문 / 정성제안서 / 본문 over 요약서.
+        if re.search(r"제안서\s*본문|정성\s*제안서|(?<![가-힣])본문", left):
+            pri = 0
+        elif re.search(r"제안서", left) and not re.search(r"요약", left):
+            pri = 1
+        elif re.search(r"요약", left):
+            pri = 3
+        else:
+            pri = 2
+        candidates.append((pri, n))
+    if not candidates:
+        return None
+    candidates.sort()
+    return candidates[0][1]
 
 
 def extract_outline_constraints(body: str, src: str = "combined.md") -> dict[str, Any]:
-    page_limit = None
-    m = PAGE_LIMIT_RE.search(body or "")
-    if m:
-        for g in m.groups():
-            if g:
-                page_limit = int(g)
-                break
+    page_limit = extract_page_limit(body)
 
     required_toc: list[str] = []
     sec = TOC_SECTION_RE.search(body or "")
@@ -153,11 +235,13 @@ def extract_outline_constraints(body: str, src: str = "combined.md") -> dict[str
         for line in TOC_LINE_RE.finditer(chunk):
             title = line.group(1).strip().rstrip(".")
             if 2 <= len(title) <= 40 and title not in required_toc:
+                # Drop contact lines that are not TOC.
+                if re.search(r"문의|연락|전화|담당", title):
+                    continue
                 required_toc.append(title)
             if len(required_toc) >= 20:
                 break
 
-    # Proportional allocation hint from eval points when we have a limit
     hint = None
     if page_limit and page_limit > 0:
         hint = f"총 {page_limit}쪽 이내. 평가 배점 비중으로 초안 배분 권장."
@@ -192,7 +276,6 @@ def allocate_pages(
 
     total_w = sum(w for _, _, w in weights) or 1.0
     raw = [(i, n, limit * w / total_w) for i, n, w in weights]
-    # Round to 0.5 pages, fix drift on last
     alloc = []
     used = 0.0
     for idx, (i, n, p) in enumerate(raw):
@@ -214,7 +297,6 @@ def build_market_context(repo_root: Path, notice: dict[str, Any]) -> dict[str, A
         return None
     if not ctx:
         return None
-    # Similar ids: same-org pool sample from index
     similar: list[str] = []
     try:
         idx = ContextIndex(load_notices(repo_root))
@@ -273,7 +355,6 @@ def enrich_analysis(
 
     outline = extract_outline_constraints(body, src=src)
     outline["page_allocation"] = allocate_pages(outline, score_bar)
-    # Check sum ≤ limit
     if outline.get("page_limit") and outline["page_allocation"]:
         s = sum(float(r["pages"]) for r in outline["page_allocation"])
         outline["allocation_sum"] = s
@@ -284,7 +365,6 @@ def enrich_analysis(
     if market:
         analysis["market_context"] = market
 
-    # Attach komeri gate into checks later via enrich_checks
     return analysis
 
 

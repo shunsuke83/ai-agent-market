@@ -99,6 +99,10 @@ def build_company_strategy(
     if track.get("summary"):
         focus = [f"실적 대조: {track['summary']}", *focus][:8]
 
+    from .rfp_strategy_draft import build_strategy_draft
+
+    draft = build_strategy_draft(notice, analysis, scored=scored, track=track)
+
     # Public-safe fields only — no raw profile YAML, no credit numbers beyond gate text.
     return {
         "layer": "B",
@@ -114,6 +118,7 @@ def build_company_strategy(
         "engagement": scored.get("engagement"),
         "focus": focus,
         "track_record": track,
+        "draft": draft,
         "profile_present": True,
     }
 
@@ -128,10 +133,16 @@ def attach_company_strategy(
     strat = build_company_strategy(repo_root, notice, analysis, profile=profile)
     if strat:
         analysis["company_strategy"] = strat
-        # Mirror verdict into checks for UI badge (does not change A-layer incomplete).
         checks = dict(analysis.get("checks") or {})
         checks["company_verdict"] = strat.get("verdict")
         analysis["checks"] = checks
     else:
-        analysis["company_strategy"] = {"layer": "B", "profile_present": False, "focus": []}
+        from .rfp_strategy_draft import build_strategy_draft
+
+        analysis["company_strategy"] = {
+            "layer": "B",
+            "profile_present": False,
+            "focus": [],
+            "draft": build_strategy_draft(notice, analysis),
+        }
     return analysis

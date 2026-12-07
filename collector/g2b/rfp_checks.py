@@ -251,8 +251,22 @@ def quote_in_body(quote: str | None, body: str) -> bool:
     return q in b
 
 
+def _merge_intervals(intervals: list[tuple[int, int]]) -> list[tuple[int, int]]:
+    if not intervals:
+        return []
+    intervals = sorted(intervals)
+    merged = [intervals[0]]
+    for start, end in intervals[1:]:
+        ps, pe = merged[-1]
+        if start <= pe:
+            merged[-1] = (ps, max(pe, end))
+        else:
+            merged.append((start, end))
+    return merged
+
+
 def pack_body_for_llm(body: str, budget: int = LLM_BODY_BUDGET) -> dict[str, Any]:
-    """Prefer 요구사항/평가 구간, then fill with head/tail. Never silent about truncation."""
+    """RFP head first, then merged 요구/평가 intervals. Never silent about truncation."""
     body = body or ""
     if len(body) <= budget:
         return {
@@ -262,44 +276,57 @@ def pack_body_for_llm(body: str, budget: int = LLM_BODY_BUDGET) -> dict[str, Any
             "truncated": False,
         }
 
-    sections: list[tuple[int, str]] = []
-    for pat in (
-        r"요구사항|총괄표|기능\s*요구",
-        r"평가항목\s*및\s*배점|제안서\s*평가항목|배점한도|기술\s*능력\s*평가",
-    ):
-        for m in re.finditer(pat, body):
-            start = max(0, m.start() - 500)
-            end = min(len(body), m.start() + 40_000)
-            sections.append((start, body[start:end]))
-
-    # Dedupe overlapping by start order
-    sections.sort(key=lambda x: x[0])
-    picked: list[str] = []
-    used = 0
     marker = "\n\n…[truncated]…\n\n"
-    for _, chunk in sections:
-        if used + len(chunk) + len(marker) > budget:
-            remain = budget - used - len(marker)
-            if remain > 2000:
-                picked.append(chunk[:remain])
-                used += remain
-            break
-        picked.append(chunk)
-        used += len(chunk)
+    eval_intervals: list[tuple[int, int]] = []
+    req_intervals: list[tuple[int, int]] = []
+    for m in re.finditer(
+        r"평가항목\s*및\s*배점|제안서\s*평가항목|배점한도|기술\s*능력\s*평가",
+        body,
+    ):
+        eval_intervals.append((max(0, m.start() - 500), min(len(body), m.start() + 40_000)))
+    for m in re.finditer(r"요구사항|총괄표|기능\s*요구", body):
+        req_intervals.append((max(0, m.start() - 500), min(len(body), m.start() + 40_000)))
+    eval_merged = _merge_intervals(eval_intervals)
+    req_merged = _merge_intervals(req_intervals)
+
+    # Prefer a contiguous head (제안요청서) so mid-doc "요구사항" spam cannot starve the budget.
+    primary_budget = min(max(int(budget * 0.55), budget - 70_000), budget - len(marker) - 8000)
+    primary_budget = max(primary_budget, min(30_000, budget // 2))
+    primary_end = min(primary_budget, len(body))
+    primary = body[:primary_end]
+
+    parts: list[str] = [primary]
+    used = len(primary)
+
+    def _append_intervals(intervals: list[tuple[int, int]]) -> None:
+        nonlocal used
+        for start, end in intervals:
+            if end <= primary_end:
+                continue
+            chunk_start = max(start, primary_end)
+            chunk = body[chunk_start:end]
+            if len(chunk) < 200:
+                continue
+            room = budget - used - len(marker)
+            if room < 2000:
+                return
+            take = chunk[:room]
+            parts.append(take)
+            used += len(take) + len(marker)
+
+    # Evaluation tables first (severity), then requirement windows.
+    _append_intervals(eval_merged)
+    _append_intervals(req_merged)
 
     leftover = budget - used
-    if leftover > 4000:
-        half = leftover // 2
-        head = body[:half]
-        tail = body[-half:]
-        if picked:
-            text = head + marker + marker.join(picked) + marker + tail
-        else:
-            text = head + marker + tail
-        if len(text) > budget:
-            text = text[:budget]
-    else:
-        text = marker.join(picked) if picked else body[:budget]
+    if leftover > 4000 and primary_end < len(body):
+        tail = body[max(primary_end, len(body) - leftover + len(marker)) :]
+        if len(tail) > 500:
+            parts.append(tail[: leftover - len(marker)])
+
+    text = marker.join(parts)
+    if len(text) > budget:
+        text = text[:budget]
 
     return {
         "text": text,
@@ -352,6 +379,11 @@ def run_checks(
     gold = GOLD.get(nid)
     table_ok = bool(metrics["has_table_structure"])
     body_gate = gold_gate(nid, metrics) if gold else None
+    ev_total = (analysis.get("evaluation") or {}).get("total_points")
+    try:
+        declared_f = float(ev_total) if ev_total is not None else None
+    except (TypeError, ValueError):
+        declared_f = None
 
     # Structured output vs gold (or vs body metrics when no gold).
     if gold:
@@ -366,30 +398,61 @@ def run_checks(
         if body_gate:
             table_ok = body_gate["table_ok"]
     else:
-        # Non-gold: compare structure to body heuristics when body has signal.
+        # Non-gold: compare structured items to model total_points / tech ratio — not body paren regex.
         if metrics["req_count"] > 0:
             requirement_count_ok = struct_req_n == metrics["req_count"]
         else:
             requirement_count_ok = struct_req_n > 0
-        if metrics["points_sum_est"] > 0:
-            points_sum_ok = struct_points_sum == metrics["points_sum_est"] and struct_eval_n > 0
+        if declared_f is not None and declared_f > 0 and struct_eval_n > 0:
+            points_sum_ok = abs(struct_points_sum - declared_f) < 0.51
         else:
             points_sum_ok = struct_eval_n > 0 and struct_points_sum > 0
+        tech, price = notice_tech_price(notice)
+        if points_sum_ok and tech is not None and struct_points_sum > 0:
+            try:
+                # Soft check: tech share of bar should be near notice tech_rate when both look like percents/points.
+                t = float(tech)
+                if t > 0 and t <= 100 and struct_points_sum <= 100:
+                    ratio_ok = abs(struct_points_sum - t) < 0.51 or abs(struct_points_sum - (t + float(price or 0))) < 0.51
+                    if not ratio_ok and price is not None:
+                        # Keep points_sum_ok on item↔total; record cross separately below.
+                        pass
+            except (TypeError, ValueError):
+                pass
         struct_req_ok = requirement_count_ok
         struct_points_ok = points_sum_ok
+
+    # Requirement ID set vs body (gold + when body has IDs).
+    struct_ids = {norm_req_id(str(r.get("id"))) for r in reqs if r.get("id")}
+    body_ids = set(metrics.get("req_ids") or set())
+    id_overlap = sorted(struct_ids & body_ids)
+    id_missing = sorted(body_ids - struct_ids)[:40]
+    id_extra = sorted(struct_ids - body_ids)[:40]
+    if gold:
+        req_id_ok = struct_req_n == gold["requirements"]
+    elif body_ids and struct_ids:
+        # Majority of body IDs must appear in structured output.
+        req_id_ok = len(id_overlap) >= max(1, int(0.7 * len(body_ids)))
+        if not req_id_ok:
+            requirement_count_ok = False
+            struct_req_ok = False
+    else:
+        req_id_ok = requirement_count_ok
 
     cite_found = []
     for i, r in enumerate(reqs[:200]):
         cite = r.get("cite") or {}
         ok = quote_in_body(cite.get("quote") or r.get("id"), body)
-        cite_found.append({"path": f"requirements[{i}].cite", "ok": ok})
+        cite_found.append({"path": f"requirements[{i}].cite", "ok": ok, "id": r.get("id")})
     for i, e in enumerate(eval_items[:50]):
         cite = e.get("cite") or {}
         q = cite.get("quote") or e.get("criteria_quote") or e.get("name")
         cite_found.append({"path": f"evaluation.items[{i}].cite", "ok": quote_in_body(q, body)})
 
     cite_fail = sum(1 for c in cite_found if not c["ok"])
-    cite_ok = True if not cite_found else (cite_fail / max(len(cite_found), 1)) <= 0.5
+    cite_fail_paths = [c["path"] for c in cite_found if not c["ok"]][:30]
+    # Stricter than half-ok: allow at most 25% missing cites.
+    cite_ok = True if not cite_found else (cite_fail / max(len(cite_found), 1)) <= 0.25
 
     api_cross = []
 
@@ -428,8 +491,12 @@ def run_checks(
         "api_cross": api_cross,
         "points_sum_ok": points_sum_ok,
         "requirement_count_ok": requirement_count_ok,
+        "req_id_ok": req_id_ok,
+        "req_id_missing": id_missing,
+        "req_id_extra": id_extra,
         "table_structure_ok": table_ok,
         "cite_found": cite_found,
+        "cite_fail_paths": cite_fail_paths,
         "cite_ok": cite_ok,
         "incomplete_extraction": incomplete,
         "truncated": truncated,
@@ -439,6 +506,7 @@ def run_checks(
             "points_sum": struct_points_sum,
             "req_ok": struct_req_ok,
             "points_ok": struct_points_ok,
+            "declared_total_points": declared_f if not gold else gold.get("points_sum"),
         },
         "body_metrics": {
             "req_count": metrics["req_count"],

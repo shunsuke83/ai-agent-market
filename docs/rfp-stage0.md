@@ -8,7 +8,7 @@
 | 항목 | 상태 | 메모 |
 |------|------|------|
 | 내부 `/api` 복구 | 반영 | `web/`에서 `dist-internal`→`dist` 배포. soft-fail + 끝 `/api/meta` JSON smoke |
-| 저녁 정기 collect (고친 yml 첫 실행) | 대기 | 12-07 15:00 기준 최신 Actions collect는 12-06. 배포본 `synced_at`도 12-06. **오늘 19시 이후 확인** |
+| 저녁 정기 collect (고친 yml 첫 실행) | 대기 | 원격 D1 `0003` 적용(12-07). **오늘 저녁 collect 후** `/api/meta`·예시 RFP 카드 확인 ([rfp-stages.md](rfp-stages.md)) |
 | 표 복원 정답 검사 | 통과 | syhwp가 예시 2건 모두 req·배점 합 일치. [`rfp-extractor-bakeoff.md`](rfp-extractor-bakeoff.md) |
 | 분석 스키마 v1 | 통과(초안) | extra_rows·평가 대분류/정량·요구 name·메타·source_files 보강 |
 | 토큰·모델 | 문서 고정 | heuristic 고정(`method` 반환). A층 Gemini. B층 미정 |

@@ -1,20 +1,29 @@
-# RFP 분석·수주 전략 — Stage 0–4
+# RFP 분석·수주 전략 — 단계 현황
 
-기준일: 2026-12-07.
+기준일: 2026-12-07. 검토 문서(손대희) 번호를 따른다. 저장소 Stage 번호와 어긋남에 주의.
 
-| Stage | 내용 | 상태 |
-|-------|------|------|
-| 0 | 추출기 bakeoff, 스키마, 내부 `/api`, soft deploy smoke | 완료 |
-| 1 | syhwp/kordoc 추출, Gemini 구조화, 검산, D1, RFP 탭 | 완료 |
-| 2 | 배점 시뮬·쪽 배분·시장 맥락 | 완료 |
-| 3 | B층 `company_strategy` (프로필→모델 금지) | 완료 |
-| 4 | 실적 원장 JSON + 요건 대조 | 완료(원장 파일은 로컬/secret) |
+| 플랜 | 저장소 표기 | 판정 | 메모 |
+|------|-------------|------|------|
+| 0 기반 | Stage 0 | 코드 완료 | 원격 D1 `0003` 적용됨. 저녁 collect 검증 대기 |
+| 1 구조화 추출 | Stage 1 | 동작·보완 | 본문 묶기·비-gold 배점 검산·해시 스킵 반영 |
+| 2 계산·시장 | Stage 2 | 보완 | 등급표 있을 때만 시뮬. 쪽수 `이내/이하`+단위 |
+| 3 회사 자료 | Stage 4 track_record | 보완 | eligibility·기간·분야·원장 건별. CI `TRACK_RECORD_LEDGER` |
+| 4 전략 초안 | Stage 3 `draft` | 초안 | 여섯 블록 코드 생성(프로필→모델 금지) |
+| 5 운영 | 없음 | 시작 전 | |
 
-## 실적 원장 (Stage 4)
+## 저녁 collect 확인 체크리스트
+
+1. Actions collect 성공 여부 (analyze soft-fail이어도 sync/deploy 확인)
+2. 내부 `/api/meta` → JSON, `synced_at`이 오늘
+3. 예시 상세 API에 `rfp_analysis` 존재, `model_id` ≠ `heuristic`(키 있을 때)
+4. KOMERI/DSU-AX 요구 17·88 · 평가 12·9 (1→2 관문)
+5. 한전KDN 등 장문 — `truncated` 표시와 평가표 누락 여부
+
+## 실적 원장
 
 1. 예시: [`collector/config/track_record_ledger.example.json`](../collector/config/track_record_ledger.example.json)
-2. 복사: `collector/config/track_record_ledger.local.json` (gitignore) 또는 env `TRACK_RECORD_LEDGER`
-3. 분석 시 원장 최대 실적 → 없으면 profile + contracts 폴백
+2. 로컬: `track_record_ledger.local.json` (gitignore)
+3. CI: GitHub secret `TRACK_RECORD_LEDGER` (JSON 텍스트)
 
 ## 로컬 스모크
 
@@ -22,8 +31,3 @@
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
 PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py -q
 ```
-
-## 남은 사람 결정
-
-- 예시 전략 페이지 공개 범위
-- 원장 담당자·갱신 주기 (파일은 준비됨)

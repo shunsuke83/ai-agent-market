@@ -27,8 +27,8 @@ from .render import KST
 
 SUMMARIES_REL = Path("data") / "rfp_summaries.json"
 GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
-# gemini-flash-latest (3.8) timed out even on one-word prompts on the free tier (2026-11); 2.5 is retired.
-GEMINI_MODELS = ("gemini-3.5-flash", "gemini-flash-lite-latest")
+# 3.5-flash is EOL (remaps); prefer 3.6 flash, then lite. Override with GEMINI_MODEL.
+GEMINI_MODELS = ("gemini-3.6-flash", "gemini-flash-lite-latest")
 GEMINI_TIMEOUT = 150
 MAX_DOWNLOAD = 25 * 1024 * 1024
 MAX_FILES = 3
