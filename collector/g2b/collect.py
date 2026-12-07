@@ -770,6 +770,7 @@ STAGES = (
     "firms",
     "d1",
     "pages",
+    "pages_internal",
 )
 
 
@@ -911,16 +912,50 @@ def cmd_summarize_rfp(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_extract_rfp(args: argparse.Namespace) -> int:
+    from .rfp_extract import run_extract
+
+    bids = [b for raw in args.bid or [] for b in raw.replace(",", " ").split()]
+    summary = run_extract(ROOT, bids=bids or None, limit=args.limit)
+    print(json.dumps(summary, ensure_ascii=False))
+    return 0
+
+
+def cmd_analyze_rfp(args: argparse.Namespace) -> int:
+    from .rfp_analyze import run_analyze
+
+    bids = [b for raw in args.bid or [] for b in raw.replace(",", " ").split()]
+    summary = run_analyze(
+        ROOT,
+        bids=bids or None,
+        limit=args.limit,
+        no_llm=args.no_llm,
+        refresh_extract=args.refresh,
+    )
+    print(json.dumps(summary, ensure_ascii=False))
+    return 0
+
+
 def cmd_sync_d1(args: argparse.Namespace) -> int:
-    from .sync_d1 import sync_notices_to_d1
+    from .sync_d1 import sync_notices_to_d1, sync_rfp_to_d1
 
     summary = sync_notices_to_d1(
         ROOT,
         limit=args.limit,
         dry_run=args.dry_run,
     )
-    print(json.dumps(summary, ensure_ascii=False))
+    rfp = sync_rfp_to_d1(ROOT, dry_run=args.dry_run)
+    out = {"notices": summary, "rfp": rfp}
+    print(json.dumps(out, ensure_ascii=False))
     # Missing Cloudflare secrets → skipped (exit 0) so collect.yml can continue-on-error cleanly.
+    return 0
+
+
+def cmd_sync_rfp_d1(args: argparse.Namespace) -> int:
+    from .sync_d1 import sync_rfp_to_d1
+
+    summary = sync_rfp_to_d1(ROOT, dry_run=args.dry_run)
+    print(json.dumps(summary, ensure_ascii=False))
     return 0
 
 
@@ -1141,13 +1176,38 @@ def build_parser() -> argparse.ArgumentParser:
                     help="Summarize these open 공고번호 first, beyond --limit (repeat or comma-separate)")
     sr.set_defaults(func=cmd_summarize_rfp)
 
+    er = sub.add_parser(
+        "extract-rfp",
+        help="Full-body extract (syhwp/kordoc) into data/rfp_docs (no FILE_CHARS trim)",
+    )
+    er.add_argument("--limit", type=int, default=2, help="Max notices when --bid omitted")
+    er.add_argument("--bid", action="append", help="공고번호 or id (repeat or comma-separate)")
+    er.set_defaults(func=cmd_extract_rfp)
+
+    ar = sub.add_parser(
+        "analyze-rfp",
+        help="Structured RFP analysis (schema v1) + checks → data/rfp_analysis/",
+    )
+    ar.add_argument("--limit", type=int, default=2, help="Max notices when --bid omitted (gold first)")
+    ar.add_argument("--no-llm", action="store_true", help="Heuristic only (no Gemini)")
+    ar.add_argument("--refresh", action="store_true", help="Re-run extract before analyze")
+    ar.add_argument("--bid", action="append", help="공고번호 or id (repeat or comma-separate)")
+    ar.set_defaults(func=cmd_analyze_rfp)
+
     sd = sub.add_parser(
         "sync-d1",
-        help="Upsert notices (+ fit scores) into Cloudflare D1 (CLOUDFLARE_* secrets)",
+        help="Upsert notices (+ fit scores) and rfp_* into Cloudflare D1 (CLOUDFLARE_* secrets)",
     )
     sd.add_argument("--limit", type=int, default=None, help="Max notices to upsert (debug)")
     sd.add_argument("--dry-run", action="store_true", help="Build rows only; no HTTP calls")
     sd.set_defaults(func=cmd_sync_d1)
+
+    sdr = sub.add_parser(
+        "sync-rfp-d1",
+        help="Upsert data/rfp_docs + data/rfp_analysis into Cloudflare D1 only",
+    )
+    sdr.add_argument("--dry-run", action="store_true", help="Count statements only")
+    sdr.set_defaults(func=cmd_sync_rfp_d1)
 
     sp = sub.add_parser(
         "stage-public",

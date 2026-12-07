@@ -74,7 +74,9 @@ def main() -> int:
     ]
 
     con = sqlite3.connect(str(db))
+    rfp_docs = rfp_analysis = 0
     try:
+        tables = {r[0] for r in con.execute("SELECT name FROM sqlite_master WHERE type='table'")}
         con.execute("DELETE FROM notices")
         for sql, params in rows:
             # _row SQL uses ? placeholders — sqlite3 accepts the same.
@@ -91,6 +93,79 @@ def main() -> int:
                 "ON CONFLICT(key) DO UPDATE SET value=excluded.value, updated_at=excluded.updated_at",
                 (key, value, updated_at),
             )
+
+        if "rfp_docs" in tables:
+            import re
+            from pathlib import Path as P
+
+            docs_root = ROOT / "data" / "rfp_docs"
+            con.execute("DELETE FROM rfp_docs")
+            if docs_root.is_dir():
+                for index_path in docs_root.glob("*/index.json"):
+                    index = json.loads(index_path.read_text(encoding="utf-8"))
+                    bid = index.get("bid_no") or ""
+                    ord_ = index.get("bid_ord") or "000"
+                    cache = index_path.parent
+                    seen: set[str] = set()
+                    for fmeta in index.get("files") or []:
+                        src = fmeta.get("source_file") or "x"
+                        if src in seen:
+                            continue
+                        seen.add(src)
+                        base = re.sub(r"[^\w.\uac00-\ud7a3\-]+", "_", src)[:120]
+                        jp = cache / f"{base}.json"
+                        if not jp.exists():
+                            jp = cache / f"{re.sub(r'[^\w.\uac00-\ud7a3\-]+', '_', P(src).stem)[:120]}.json"
+                        if not jp.exists():
+                            continue
+                        doc = json.loads(jp.read_text(encoding="utf-8"))
+                        con.execute(
+                            "INSERT INTO rfp_docs ("
+                            "bid_no, bid_ord, source_file, sha256, extractor, extractor_version, "
+                            "body_md, chars, updated_at"
+                            ") VALUES (?,?,?,?,?,?,?,?,?)",
+                            (
+                                bid,
+                                ord_,
+                                src,
+                                doc.get("sha256"),
+                                doc.get("extractor"),
+                                doc.get("extractor_version"),
+                                doc.get("body_md") or "",
+                                int(doc.get("chars") or 0),
+                                doc.get("updated_at") or updated_at,
+                            ),
+                        )
+                        rfp_docs += 1
+
+        if "rfp_analysis" in tables:
+            analysis_root = ROOT / "data" / "rfp_analysis"
+            con.execute("DELETE FROM rfp_analysis")
+            if analysis_root.is_dir():
+                for path in analysis_root.glob("*.json"):
+                    rec = json.loads(path.read_text(encoding="utf-8"))
+                    bid = rec.get("bid_no") or ""
+                    ord_ = rec.get("bid_ord") or "000"
+                    if not bid:
+                        continue
+                    con.execute(
+                        "INSERT INTO rfp_analysis ("
+                        "bid_no, bid_ord, schema_version, analysis_json, checks_json, "
+                        "model_id, status, updated_at"
+                        ") VALUES (?,?,?,?,?,?,?,?)",
+                        (
+                            bid,
+                            ord_,
+                            int(rec.get("schema_version") or 1),
+                            json.dumps(rec.get("analysis") or {}, ensure_ascii=False),
+                            json.dumps(rec.get("checks") or {}, ensure_ascii=False),
+                            rec.get("model_id"),
+                            rec.get("status") or "pending",
+                            rec.get("updated_at") or updated_at,
+                        ),
+                    )
+                    rfp_analysis += 1
+
         con.commit()
     finally:
         con.close()
@@ -100,6 +175,8 @@ def main() -> int:
             {
                 "db": str(db),
                 "upserted": len(rows),
+                "rfp_docs": rfp_docs,
+                "rfp_analysis": rfp_analysis,
                 "fit_enabled": bool(profile),
                 "synced_at": updated_at,
                 "open_only": args.open_only,

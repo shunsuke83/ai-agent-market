@@ -20,6 +20,7 @@ import {
   type FitVerdict,
   type NoticeBidder,
   type NoticeDetail,
+  type RfpAnalysisRecord,
   type RfpSummary,
 } from "../data/client";
 import { useAsync } from "../hooks/useAsync";
@@ -370,6 +371,129 @@ function RfpSummaryCard({ summary }: { summary: RfpSummary }) {
   );
 }
 
+function checkBadge(ok: boolean | null | undefined, label: string): ReactNode {
+  if (ok === true) return <Badge tone="success">{label} ✓</Badge>;
+  if (ok === false) return <Badge tone="danger">{label} ✗</Badge>;
+  return <Badge>{label}</Badge>;
+}
+
+function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
+  const a = record.analysis;
+  if (!a) return null;
+  const checks = record.checks ?? a.checks;
+  const card = a.business_card;
+  const reqs = a.requirements ?? [];
+  const evalItems = a.evaluation?.items ?? [];
+  const defects = a.defects ?? [];
+  const cardRows: { label: string; value: ReactNode }[] = [];
+  if (card?.org) cardRows.push({ label: "발주기관", value: card.org });
+  if (card?.budget_eok != null) cardRows.push({ label: "예산(억)", value: fmtEok(card.budget_eok) });
+  if (card?.contract_method) cardRows.push({ label: "계약방법", value: card.contract_method });
+  if (card?.period) cardRows.push({ label: "기간", value: card.period });
+  if (card?.consortium) cardRows.push({ label: "공동수급", value: card.consortium });
+  if (a.award_method) cardRows.push({ label: "낙찰방식", value: a.award_method });
+  if (a.close_at) cardRows.push({ label: "마감", value: a.close_at });
+  if (card?.extra_rows?.length) {
+    for (const row of card.extra_rows) {
+      if (row.label && row.value) cardRows.push({ label: row.label, value: row.value });
+    }
+  }
+
+  const reqCols: DataTableColumn<{ id?: string; name?: string; text?: string; category?: string }>[] = [
+    { key: "id", header: "ID", render: (r) => r.id ?? "-" },
+    { key: "name", header: "명칭", render: (r) => r.name || r.text || "-" },
+    { key: "category", header: "분류", render: (r) => r.category ?? "-" },
+  ];
+  const evalCols: DataTableColumn<{
+    id?: string;
+    name?: string;
+    points?: number;
+    kind?: string;
+    category?: string;
+  }>[] = [
+    { key: "id", header: "ID", render: (r) => r.id ?? "-" },
+    { key: "name", header: "항목", render: (r) => r.name ?? "-" },
+    {
+      key: "points",
+      header: "배점",
+      align: "right",
+      render: (r) => fmtNum(r.points ?? undefined),
+    },
+    { key: "kind", header: "유형", render: (r) => r.kind ?? r.category ?? "-" },
+  ];
+
+  return (
+    <Card>
+      <div style={{ padding: 16, display: "grid", gap: 16 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8, alignItems: "center" }}>
+          <Text as="h2" variant="heading">
+            RFP 분석
+          </Text>
+          {record.status ? (
+            <Badge tone={record.status === "ok" ? "success" : "warning"}>{record.status}</Badge>
+          ) : null}
+          {checkBadge(checks?.requirement_count_ok, "요구사항")}
+          {checkBadge(checks?.points_sum_ok, "배점합")}
+          {checks?.incomplete_extraction ? <Badge tone="danger">추출 미완</Badge> : null}
+        </div>
+
+        {cardRows.length ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              사업 카드
+            </Text>
+            <DescriptionList items={cardRows} />
+          </div>
+        ) : null}
+
+        {reqs.length ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              요구사항 ({reqs.length})
+            </Text>
+            <DataTable columns={reqCols} rows={reqs.slice(0, 120)} empty="요구사항 없음" />
+            {reqs.length > 120 ? (
+              <Text variant="muted">외 {reqs.length - 120}건</Text>
+            ) : null}
+          </div>
+        ) : null}
+
+        {evalItems.length ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              평가표
+              {a.evaluation?.total_points != null ? ` (합 ${a.evaluation.total_points})` : ""}
+            </Text>
+            <DataTable columns={evalCols} rows={evalItems} empty="평가항목 없음" />
+          </div>
+        ) : null}
+
+        {defects.length ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              결함·주의
+            </Text>
+            <ul style={{ margin: 0, paddingLeft: 18 }}>
+              {defects.map((d, i) => (
+                <li key={i}>
+                  {d.kind ? `[${d.kind}] ` : null}
+                  {d.summary}
+                </li>
+              ))}
+            </ul>
+          </div>
+        ) : null}
+
+        <Text variant="muted">
+          모델 {record.model_id ?? "-"}
+          {record.updated_at ? ` · ${(record.updated_at ?? "").slice(0, 10)}` : ""}. 검산 실패 시
+          `python -m g2b.collect analyze-rfp --bid …`로 재실행하세요.
+        </Text>
+      </div>
+    </Card>
+  );
+}
+
 export default function BidDetailPage() {
   const { id = "" } = useParams();
   const state = useAsync(() => dataClient.getNotice(id), [id]);
@@ -437,6 +561,7 @@ export default function BidDetailPage() {
               </div>
             </Card>
             {rfp ? <RfpSummaryCard summary={rfp} /> : null}
+            {n.rfp_analysis?.analysis ? <RfpAnalysisCard record={n.rfp_analysis} /> : null}
             <BidderTable notice={n} />
           </DetailPageLayout>
         );

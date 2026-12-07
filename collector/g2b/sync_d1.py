@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import urllib.error
 import urllib.request
 from datetime import datetime, timezone
@@ -206,3 +207,109 @@ def sync_notices_to_d1(
         "synced_at": updated_at,
         "database_id": database_id,
     }
+
+
+def sync_rfp_to_d1(
+    repo_root: Path,
+    *,
+    account_id: str | None = None,
+    database_id: str | None = None,
+    token: str | None = None,
+    dry_run: bool = False,
+) -> dict[str, Any]:
+    """Upsert data/rfp_docs + data/rfp_analysis into D1 (bound params for large JSON)."""
+    account_id = account_id or os.environ.get("CLOUDFLARE_ACCOUNT_ID") or ""
+    database_id = database_id or os.environ.get("CLOUDFLARE_D1_DATABASE_ID") or ""
+    token = token or os.environ.get("CLOUDFLARE_API_TOKEN") or ""
+    if not dry_run and (not account_id or not database_id or not token):
+        return {
+            "skipped": "missing CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_D1_DATABASE_ID / CLOUDFLARE_API_TOKEN",
+        }
+
+    docs_root = repo_root / "data" / "rfp_docs"
+    analysis_root = repo_root / "data" / "rfp_analysis"
+    statements: list[tuple[str, list[Any]]] = []
+
+    doc_sql = (
+        "INSERT INTO rfp_docs ("
+        "bid_no, bid_ord, source_file, sha256, extractor, extractor_version, body_md, chars, updated_at"
+        ") VALUES (?,?,?,?,?,?,?,?,?) ON CONFLICT(bid_no, bid_ord, source_file) DO UPDATE SET "
+        "sha256=excluded.sha256, extractor=excluded.extractor, "
+        "extractor_version=excluded.extractor_version, body_md=excluded.body_md, "
+        "chars=excluded.chars, updated_at=excluded.updated_at"
+    )
+    if docs_root.is_dir():
+        for index_path in docs_root.glob("*/index.json"):
+            index = json.loads(index_path.read_text(encoding="utf-8"))
+            bid = index.get("bid_no") or ""
+            ord_ = index.get("bid_ord") or "000"
+            cache = index_path.parent
+            seen_files: set[str] = set()
+            for fmeta in index.get("files") or []:
+                src = fmeta.get("source_file") or "x"
+                if src in seen_files:
+                    continue
+                seen_files.add(src)
+                base = re.sub(r"[^\w.\uac00-\ud7a3\-]+", "_", src)[:120]
+                jp = cache / f"{base}.json"
+                if not jp.exists():
+                    jp = cache / f"{re.sub(r'[^\w.\uac00-\ud7a3\-]+', '_', Path(src).stem)[:120]}.json"
+                if not jp.exists():
+                    continue
+                doc = json.loads(jp.read_text(encoding="utf-8"))
+                statements.append(
+                    (
+                        doc_sql,
+                        [
+                            bid,
+                            ord_,
+                            src,
+                            doc.get("sha256"),
+                            doc.get("extractor"),
+                            doc.get("extractor_version"),
+                            doc.get("body_md") or "",
+                            int(doc.get("chars") or 0),
+                            doc.get("updated_at") or _utc_now(),
+                        ],
+                    )
+                )
+
+    analysis_sql = (
+        "INSERT INTO rfp_analysis ("
+        "bid_no, bid_ord, schema_version, analysis_json, checks_json, model_id, status, updated_at"
+        ") VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(bid_no, bid_ord) DO UPDATE SET "
+        "schema_version=excluded.schema_version, analysis_json=excluded.analysis_json, "
+        "checks_json=excluded.checks_json, model_id=excluded.model_id, "
+        "status=excluded.status, updated_at=excluded.updated_at"
+    )
+    if analysis_root.is_dir():
+        for path in analysis_root.glob("*.json"):
+            rec = json.loads(path.read_text(encoding="utf-8"))
+            bid = rec.get("bid_no") or ""
+            ord_ = rec.get("bid_ord") or "000"
+            if not bid:
+                continue
+            statements.append(
+                (
+                    analysis_sql,
+                    [
+                        bid,
+                        ord_,
+                        int(rec.get("schema_version") or 1),
+                        json.dumps(rec.get("analysis") or {}, ensure_ascii=False),
+                        json.dumps(rec.get("checks") or {}, ensure_ascii=False),
+                        rec.get("model_id"),
+                        rec.get("status") or "pending",
+                        rec.get("updated_at") or _utc_now(),
+                    ],
+                )
+            )
+
+    if dry_run:
+        return {"dry_run": True, "statements": len(statements)}
+
+    upserted = 0
+    for sql, params in statements:
+        _d1_query(account_id, database_id, token, sql, params)
+        upserted += 1
+    return {"upserted": upserted, "database_id": database_id}

@@ -180,6 +180,14 @@ jobs:
         run: python -m g2b.collect sanitize-budgets
         working-directory: collector
 
+      # Node before RFP extract/analyze (npx kordoc) and before SPA build.
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
       # Only public attachment text goes to Gemini (free tier); the company profile never does.
       - name: Summarize RFP attachments (Gemini)
         continue-on-error: true
@@ -187,6 +195,17 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           RFP_BIDS: ${{ github.event.inputs.rfp_bids }}
         run: python -m g2b.collect summarize-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
+        working-directory: collector
+
+      # Stage 1 structured analysis (syhwp/kordoc + Gemini). Soft-fail so summary/D1 still ship.
+      - name: Analyze RFP (GO/REVIEW sample)
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          RFP_BIDS: ${{ github.event.inputs.rfp_bids }}
+        run: |
+          python -m g2b.collect extract-rfp --limit 2 ${RFP_BIDS:+--bid "$RFP_BIDS"}
+          python -m g2b.collect analyze-rfp --limit 2 --refresh ${RFP_BIDS:+--bid "$RFP_BIDS"}
         working-directory: collector
 
       # last_success_at only advances on success, so pages rendered from old data
@@ -237,13 +256,6 @@ jobs:
           CLOUDFLARE_D1_DATABASE_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
         run: python -m g2b.collect sync-d1
         working-directory: collector
-
-      - name: Setup Node
-        uses: actions/setup-node@v4
-        with:
-          node-version: "22"
-          cache: npm
-          cache-dependency-path: web/package-lock.json
 
       - name: Build React SPA (public + internal)
         env:
@@ -333,7 +345,8 @@ jobs:
           export RENDER_HTML="${RENDER_HTML:-0}"
           python -m g2b.collect mark-run \
             --d1 "${{ steps.d1.outcome }}" \
-            --pages "${{ steps.pages.outcome }}"
+            --pages "${{ steps.pages.outcome }}" \
+            --pages_internal "${{ steps.pages_internal.outcome }}"
           python -m g2b.collect render index
         working-directory: collector
 
@@ -429,6 +442,7 @@ jobs:
           exit 1
 
       # After data commit: prove internal Functions still serve JSON (not SPA HTML).
+      # Stale prior deploy can still return JSON — fail when this run's deploy failed.
       - name: Smoke internal /api JSON
         if: always() && steps.collect.outcome != 'failure'
         run: |
@@ -439,6 +453,10 @@ jobs:
           head -c 200 /tmp/internal-meta.json || true
           echo ""
           echo "http=$code content-sniff=$ctype pages_internal=${{ steps.pages_internal.outcome }}"
+          if [ "${{ steps.pages_internal.outcome }}" = "failure" ]; then
+            echo "::error::internal Pages deploy failed this run (stale /api JSON is not success)"
+            exit 1
+          fi
           if [ "$code" != "200" ]; then
             echo "::error::internal /api/meta HTTP $code (pages_internal=${{ steps.pages_internal.outcome }})"
             exit 1

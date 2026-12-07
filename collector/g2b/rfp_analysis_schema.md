@@ -162,6 +162,7 @@ type RfpAnalysisV1 = {
 
 ## Stage 1 메모
 
-- 추출기 1순위: **kordoc@4.25.52** HTML 표(병합 셀). HWP 보조 **syhwp**.
-- `rfp.py`는 요약 파이프라인 유지, 분석 경로와 분리.
+- **HWP/HWPX 정답 경로: `syhwp==0.0.8`** (요구 ID·배점·표 구조 관문).
+- **PDF·병합 셀 HTML: `kordoc@4.25.52`**. PDF 전용 RFP는 표 구조 게이트(`PDF_STRUCTURE_GOLD`).
+- `rfp.py`는 요약 파이프라인 전용. 분석 관문은 표 구조 없으면 실패(ID 개수·「100점」문구만으로는 통과 불가).
 - D1 본문은 바인딩 파라미터로 저장(SQL 100KB 한도).

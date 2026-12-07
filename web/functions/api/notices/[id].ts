@@ -36,6 +36,30 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     payload && typeof payload === "object" && "rfp_summary" in payload
       ? (payload as { rfp_summary?: unknown }).rfp_summary
       : undefined;
+
+  let rfp_analysis: unknown = null;
+  try {
+    const arow = await context.env.DB.prepare(
+      `SELECT schema_version, analysis_json, checks_json, model_id, status, updated_at
+       FROM rfp_analysis WHERE bid_no = ? AND bid_ord = ?`
+    )
+      .bind(bidNo, bidOrd)
+      .first();
+    if (arow) {
+      rfp_analysis = {
+        schema_version: arow.schema_version,
+        analysis: arow.analysis_json ? JSON.parse(String(arow.analysis_json)) : null,
+        checks: arow.checks_json ? JSON.parse(String(arow.checks_json)) : null,
+        model_id: arow.model_id,
+        status: arow.status,
+        updated_at: arow.updated_at,
+      };
+    }
+  } catch {
+    // Migration 0003 may not be applied yet on older local DBs.
+    rfp_analysis = null;
+  }
+
   return json({
     ...row,
     soft_excluded: !!row.soft_excluded,
@@ -43,6 +67,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     fit_reasons: row.fit_reasons_json ? JSON.parse(String(row.fit_reasons_json)) : [],
     payload,
     rfp_summary: rfp_summary ?? null,
+    rfp_analysis,
     id: `${row.bid_no}-${row.bid_ord}`,
   });
 };

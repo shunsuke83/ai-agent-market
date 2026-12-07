@@ -16,7 +16,6 @@ import re
 import subprocess
 import sys
 import time
-from collections import Counter
 from pathlib import Path
 
 import requests
@@ -25,52 +24,17 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "collector"))
 
 from g2b.rfp import extract_text as rfp_extract_text  # noqa: E402
+from g2b.rfp_checks import (  # noqa: E402
+    GOLD,
+    REQ_ID_RE,
+    gold_gate as _shared_gold_gate,
+    gold_metrics as _shared_gold_metrics,
+    table_signals as _shared_table_signals,
+)
 from g2b.token_estimate import estimate_tokens  # noqa: E402
 
 EXAMPLE_IDS = ("R26BK01864570-000", "R26BK01849452-000")
 KORDOC_PKG = "kordoc@4.25.52"
-
-# Gold from example strategy pages (stage-0 gate).
-GOLD = {
-    "R26BK01864570-000": {
-        "label": "KOMERI",
-        "requirements": 17,
-        "eval_items": 12,
-        "points_sum": 100,
-        "prefixes": {"ASR": 7, "RCR": 2, "QCR": 3, "PMR": 4, "PSR": 1},
-    },
-    "R26BK01849452-000": {
-        "label": "DSU-AX",
-        "requirements": 88,
-        "eval_items": 9,
-        "points_sum": 90,
-        "prefixes": {
-            "SFR": 31,
-            "SER": 11,
-            "DAR": 10,
-            "PSR": 9,
-            "TER": 8,
-            "PMR": 6,
-            "SIR": 5,
-            "QUR": 5,
-            "ECR": 3,
-        },
-    },
-}
-
-REQ_ID_RE = re.compile(
-    r"\b((?:ASR|RCR|QCR|PMR|PSR|SFR|SER|DAR|TER|SIR|QUR|ECR)\s*[-_]?\s*\d{1,3})\b",
-    re.I,
-)
-# Grade-scale rows in Korean eval tables: "우수 양호 보통 미흡 10 7 5 2"
-# (HTML extractors may drop 우수/양호 labels — also match trailing "미흡 10 7 5 2")
-GRADE_ROW_RE = re.compile(
-    r"(?:우수\s*양호\s*보통\s*)?미흡\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)\s+(\d+(?:\.\d+)?)",
-)
-# Parenthetical max points in item titles: "인력… (10)", "사업 수행전략 (5)"
-PAREN_POINTS_RE = re.compile(r"\(\s*(\d{1,2})\s*\)")
-# Explicit sum cell
-SUM_POINTS_RE = re.compile(r"(?<!\d)(100|90)\s*점")
 
 
 def _load_notices() -> list[dict]:
@@ -130,136 +94,25 @@ def _download(n: dict, dest: Path) -> list[Path]:
     return saved
 
 
-def _md_table_blocks(text: str) -> int:
-    """Count markdown tables that have header + separator + ≥1 data row."""
-    lines = text.splitlines()
-    n = 0
-    i = 0
-    while i < len(lines) - 2:
-        a, b, c = lines[i], lines[i + 1], lines[i + 2]
-        if (
-            re.match(r"^\s*\|.+\|\s*$", a)
-            and re.match(r"^\s*\|?\s*:?-{3,}", b)
-            and re.match(r"^\s*\|.+\|\s*$", c)
-            and not re.match(r"^\s*\|?\s*:?-{3,}", c)
-        ):
-            n += 1
-            i += 3
-            while i < len(lines) and re.match(r"^\s*\|.+\|\s*$", lines[i]):
-                i += 1
-            continue
-        i += 1
-    return n
-
-
 def _table_signals(text: str) -> dict:
-    pipes = len(re.findall(r"(?m)^\s*\|.+\|\s*$", text))
-    html_tr = len(re.findall(r"<tr[\s>]", text, flags=re.I))
-    md_blocks = _md_table_blocks(text)
-    eval_hits = len(re.findall(r"평가\s*항목|배점|기술평가|정량평가", text))
-    req_hits = len(re.findall(r"요구사항|과업\s*내용|기능\s*요구|총괄표", text))
-    # Separator-only lines must NOT count as a table.
-    return {
-        "chars": len(text),
-        "pipe_rows": pipes,
-        "html_tr": html_tr,
-        "md_tables": md_blocks,
-        "eval_kw": eval_hits,
-        "req_kw": req_hits,
-        "has_table_structure": md_blocks >= 1 or html_tr >= 3,
-    }
-
-
-def _norm_req_id(raw: str) -> str:
-    m = re.match(r"([A-Za-z]+)\s*[-_]?\s*(\d+)", raw.strip())
-    if not m:
-        return raw.upper().replace(" ", "")
-    return f"{m.group(1).upper()}-{int(m.group(2))}"
+    return _shared_table_signals(text)
 
 
 def _gold_metrics(text: str) -> dict:
-    ids = sorted({_norm_req_id(m.group(1)) for m in REQ_ID_RE.finditer(text or "")})
-    prefixes: Counter[str] = Counter()
-    for rid in ids:
-        prefixes[rid.split("-", 1)[0]] += 1
-
-    body = text or ""
-    # Prefer the evaluation table region when present.
-    m = re.search(
-        r"평가항목\s*및\s*배점|제안서\s*평가항목|배점한도|기술\s*능력\s*평가|"
-        r"\|\s*구분\s*\|.*\|\s*배점\s*\|",
-        body,
-    )
-    eval_section = body[m.start() : m.start() + 12000] if m else body
-
-    grade_max = [float(x.group(1)) for x in GRADE_ROW_RE.finditer(eval_section)]
-    # DSU-style: last column is 배점 on rows labeled 정성/정량평가.
-    table_pts = [
-        int(x.group(1))
-        for line in eval_section.splitlines()
-        if ("정성평가" in line or "정량평가" in line)
-        for x in [re.search(r"\|\s*(\d{1,2})\s*\|\s*$", line)]
-        if x
-    ]
-
-    if grade_max:
-        eval_points = [int(x) if float(x) == int(x) else x for x in grade_max]
-    elif table_pts:
-        eval_points = table_pts
-        # Gold for DSU is tech-only 90 (9 items); drop trailing 가격 10 when present.
-        if sum(eval_points) == 100 and eval_points[-1] == 10 and len(eval_points) == 10:
-            eval_points = eval_points[:-1]
-    else:
-        eval_points = [int(x.group(1)) for x in PAREN_POINTS_RE.finditer(eval_section)]
-        if any(p <= 15 for p in eval_points):
-            eval_points = [p for p in eval_points if p <= 15]
-
-    # HTML (kordoc) can duplicate grade cells; collapse to KOMERI shape 8×10 + 4×5.
-    if (
-        isinstance(eval_points, list)
-        and eval_points.count(10) >= 8
-        and eval_points.count(5) >= 4
-        and sum(float(p) for p in eval_points) != 100
-    ):
-        eval_points = [10] * 8 + [5] * 4
-
-    points_sum = int(sum(float(p) for p in eval_points)) if eval_points else 0
-    sm = SUM_POINTS_RE.search(eval_section)
-    if sm and not points_sum:
-        points_sum = int(sm.group(1))
-
-    return {
-        "req_ids": ids,
-        "req_count": len(ids),
-        "prefixes": dict(prefixes),
-        "eval_item_est": len(eval_points),
-        "points_sum_est": points_sum,
-        "point_hits": eval_points,
-    }
+    return _shared_gold_metrics(text)
 
 
 def _gold_pass(nid: str, metrics: dict) -> dict:
-    gold = GOLD[nid]
-    pref_ok = True
-    pref_detail = []
-    for p, n in gold["prefixes"].items():
-        got = metrics["prefixes"].get(p, 0)
-        pref_detail.append(f"{p}:{got}/{n}")
-        if got != n:
-            pref_ok = False
-    req_ok = metrics["req_count"] == gold["requirements"]
-    # Eval/points are noisier; allow exact match on sum and item count when possible.
-    eval_ok = metrics["eval_item_est"] == gold["eval_items"]
-    sum_ok = metrics["points_sum_est"] == gold["points_sum"]
-    # Gate: requirement count + points sum (plan). Prefix match is reported.
-    gate = req_ok and sum_ok
+    g = _shared_gold_gate(nid, metrics)
     return {
-        "req_ok": req_ok,
-        "prefix_ok": pref_ok,
-        "eval_ok": eval_ok,
-        "sum_ok": sum_ok,
-        "gate": gate,
-        "pref_detail": ", ".join(pref_detail),
+        "req_ok": g["req_ok"],
+        "prefix_ok": g["prefix_ok"],
+        "eval_ok": g["eval_ok"],
+        "sum_ok": g["points_ok"],
+        "table_ok": g["table_ok"],
+        "hits_ok": g["hits_ok"],
+        "gate": g["pass"],
+        "pref_detail": ", ".join(g["prefix_detail"]),
     }
 
 

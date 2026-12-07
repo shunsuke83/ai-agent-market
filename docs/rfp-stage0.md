@@ -32,18 +32,17 @@ npx wrangler pages deploy dist --project-name=ai-agent-market-internal --commit-
 
 ## 추출기 정답 검사
 
-- 표 판정: 헤더+구분선+데이터행 또는 HTML `<tr>`≥3. 구분선 단독(`----------`)은 제외.
-- kordoc 핀: `kordoc@4.25.52` (HTML 표 기본).
-- Gold: 요구사항 ID 개수·접두어, 평가 항목 수·배점 합.
+- 표 판정: 헤더+구분선+데이터행 또는 HTML `<tr>`≥3. 구분선 단독(`----------`)은 제외. **표 없으면 관문 실패**.
+- Gold(HWP): 요구 ID·접두어·평가 항목 수·배점 벡터·합 + 표 구조. 합/중복 grade 보정 없음. 「100점」문구 폴백 없음.
+- `syhwp==0.0.8` 핀. `kordoc@4.25.52` 핀.
+- PDF 전용 예시(한전KDN·K-Health): `PDF_STRUCTURE_GOLD` (표·분량·kordoc).
 
-| 예시 | syhwp | kordoc |
-|------|-------|--------|
-| KOMERI req 17 / 합 100 | PASS | PASS |
-| DSU-AX req 88 / 합 90 | PASS | req만 OK(배점 HTML 미파싱) |
+| 예시 | syhwp | kordoc | rfp.py |
+|------|-------|--------|--------|
+| KOMERI req 17 / 합 100 | PASS(표) | 표 OK·배점 중복 시 hits FAIL 가능 | FAIL(무표) |
+| DSU-AX req 88 / 합 90 | PASS(표) | 배점 HTML 약함 | FAIL |
 
-**Stage-1 ready (kordoc\|syhwp 중 하나가 양 예시 통과): YES** (syhwp).
-
-1단계: HWP는 syhwp 정답 경로, PDF·병합 셀은 kordoc — 병행.
+**Stage-1 ready: YES** — HWP=`syhwp==0.0.8`, PDF=`kordoc@4.25.52`.
 
 ## 토큰 (method=heuristic)
 
@@ -62,8 +61,8 @@ npx wrangler pages deploy dist --project-name=ai-agent-market-internal --commit-
 
 ## Stage 1 착수 시 고정값
 
-- kordoc 표: HTML(병합 셀). HWP 정답 보조: syhwp.
-- collect: Node setup을 summarize-rfp **앞**으로 이동 후 kordoc 핀 설치.
+- HWP: `syhwp==0.0.8`. PDF/병합 셀: `kordoc@4.25.52`.
+- collect: Node setup을 summarize-rfp **앞** + analyze-rfp. 내부 deploy soft-fail 시 smoke가 **이번 run 실패면 exit 1** (이전 배포 JSON으로 통과 불가).
 - D1 본문: 바인딩 파라미터(`sync_d1.py`와 동일).
 
 ## 재실행

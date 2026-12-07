@@ -28,6 +28,76 @@ export type RfpSummary = {
   files?: { name?: string; url?: string }[];
 };
 
+/** Stage 1 structured analysis (blocks 2·3·4·9) from D1 rfp_analysis. */
+export type RfpCite = {
+  quote?: string;
+  source_file?: string;
+  locator?: string;
+};
+
+export type RfpRequirement = {
+  id?: string;
+  name?: string;
+  text?: string;
+  category?: string;
+  cite?: RfpCite;
+};
+
+export type RfpEvalItem = {
+  id?: string;
+  name?: string;
+  points?: number;
+  category?: string;
+  kind?: string;
+  scoring_rule?: string;
+  criteria_quote?: string;
+  cite?: RfpCite;
+};
+
+export type RfpAnalysisBody = {
+  schema_version?: number;
+  business_card?: {
+    org?: string;
+    contract_method?: string;
+    budget_eok?: number | null;
+    period?: string;
+    eligibility?: string[];
+    proposal_format?: string;
+    evaluation_procedure?: string;
+    warranty?: string;
+    consortium?: string;
+    impact_notes?: string[];
+    extra_rows?: { label?: string; value?: string; impact?: string }[];
+  };
+  requirements?: RfpRequirement[];
+  evaluation?: {
+    items?: RfpEvalItem[];
+    total_points?: number | null;
+    pass_score?: number | null;
+    tech_price_ratio?: { tech?: number; price?: number } | null;
+  };
+  defects?: { kind?: string; summary?: string }[];
+  award_method?: string;
+  close_at?: string;
+  consortium_rule?: string;
+  checks?: {
+    points_sum_ok?: boolean | null;
+    requirement_count_ok?: boolean | null;
+    incomplete_extraction?: boolean;
+    api_cross?: { field: string; ok: boolean }[];
+    body_metrics?: { req_count?: number; points_sum_est?: number };
+  };
+};
+
+export type RfpAnalysisRecord = {
+  schema_version?: number;
+  analysis?: RfpAnalysisBody | null;
+  checks?: RfpAnalysisBody["checks"] | null;
+  model_id?: string | null;
+  status?: string | null;
+  updated_at?: string | null;
+};
+
 export type NoticePayload = {
   notice_files?: { name?: string; url?: string }[];
   price_rate?: number | null;
@@ -89,6 +159,7 @@ export type NoticeListItem = {
 export type NoticeDetail = NoticeListItem & {
   updated_at?: string | null;
   rfp_summary?: RfpSummary | null;
+  rfp_analysis?: RfpAnalysisRecord | null;
 };
 
 export type NoticeListQuery = {
