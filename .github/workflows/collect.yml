@@ -282,6 +282,7 @@ jobs:
 
       - name: Deploy internal site to Cloudflare Pages
         id: pages_internal
+        continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -292,7 +293,7 @@ jobs:
           fi
           # Deploy from web/ so wrangler picks up web/functions + wrangler.toml (D1).
           # Paths are relative to working-directory: web (not repo root).
-          # Fail hard if copy/deploy breaks — silent skip used to leave /api as HTML.
+          # Soft-fail so data commit / GH Pages still run; final smoke checks /api JSON.
           rm -rf dist
           cp -a dist-internal dist
           npx wrangler pages deploy dist \
@@ -426,3 +427,23 @@ jobs:
         run: |
           echo "::error::collect=${{ steps.collect.outcome }} bidders=${{ steps.bidders.outcome }}; pages show the last successful data date."
           exit 1
+
+      # After data commit: prove internal Functions still serve JSON (not SPA HTML).
+      - name: Smoke internal /api JSON
+        if: always() && steps.collect.outcome != 'failure'
+        run: |
+          set -e
+          code=$(curl -sS -o /tmp/internal-meta.json -w '%{http_code}' --max-time 45 \
+            'https://ai-agent-market-internal.pages.dev/api/meta' || echo '000')
+          ctype=$(file -b --mime-type /tmp/internal-meta.json 2>/dev/null || true)
+          head -c 200 /tmp/internal-meta.json || true
+          echo ""
+          echo "http=$code content-sniff=$ctype pages_internal=${{ steps.pages_internal.outcome }}"
+          if [ "$code" != "200" ]; then
+            echo "::error::internal /api/meta HTTP $code (pages_internal=${{ steps.pages_internal.outcome }})"
+            exit 1
+          fi
+          if ! grep -q '"meta"' /tmp/internal-meta.json; then
+            echo "::error::internal /api/meta body is not JSON meta (likely SPA HTML shell)"
+            exit 1
+          fi

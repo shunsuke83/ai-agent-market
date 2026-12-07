@@ -22,7 +22,7 @@ export default function Shell() {
           groups={NAV_GROUPS}
           open={open}
           onNavigate={() => setOpen(false)}
-          footer={IS_INTERNAL ? "내부 전용 · Cloudflare Access" : "공개 데이터 기반 분석"}
+          footer={IS_INTERNAL ? "내부 사이트" : "공개 데이터 기반 분석"}
         />
       }
       topbar={

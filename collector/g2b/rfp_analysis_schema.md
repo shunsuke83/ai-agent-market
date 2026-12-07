@@ -12,6 +12,18 @@ type Cite = {
   locator?: string;       // 쪽/표/절 등 사람이 찾을 위치
 };
 
+type ExtraRow = {
+  label: string;          // 납품장소, 구축 대상, 원천 연계, 운영 조건 등
+  value: string;
+  impact?: string;        // 제안에 미치는 영향
+  cite: Cite;
+};
+
+type DisqualifyRule = {
+  summary: string;
+  cite: Cite;
+};
+
 type RfpAnalysisV1 = {
   schema_version: 1;
   bid_no: string;
@@ -19,6 +31,22 @@ type RfpAnalysisV1 = {
   extracted_at: string;   // ISO
   extractor: { name: string; version?: string };
   model?: { id: string; params?: Record<string, string> };
+
+  /** 공고 메타 (입찰공고·API 교차) */
+  award_method?: string;
+  consortium_rule?: string;
+  close_at?: string;      // 마감 일시
+  disqualify_rules?: DisqualifyRule[];
+
+  /** 원본 첨부 */
+  source_files?: Array<{
+    name: string;
+    sha256?: string;
+    extractor?: string;
+  }>;
+
+  /** 총괄표에 적힌 요구사항 건수(문서 표기, 실제와 다를 수 있음 — DSU 84 vs 88) */
+  requirement_summary_count?: number | null;
 
   /** 블록 1 입력 — 배점 막대·핵심 수치 (계산 모듈이 채움) */
   score_bar?: {
@@ -39,7 +67,10 @@ type RfpAnalysisV1 = {
     proposal_format?: string;
     evaluation_procedure?: string;
     warranty?: string;
-    impact_notes?: string[];  // "제안에 미치는 영향"
+    consortium?: string;       // 공동수급 조건
+    impact_notes?: string[];   // "제안에 미치는 영향"
+    /** 사업마다 다른 행 (납품장소·구축 대상·원천 연계·운영 조건 등) */
+    extra_rows?: ExtraRow[];
     cites: Cite[];
   };
 
@@ -62,6 +93,7 @@ type RfpAnalysisV1 = {
   /** 블록 3 — 요구사항 목록 */
   requirements: Array<{
     id: string;             // 문서 ID 또는 생성 ID
+    name?: string;          // 명칭(총괄표 제목)
     text: string;
     category?: string;      // DSU 유형 등
     difficulty?: "low" | "mid" | "high";
@@ -76,8 +108,11 @@ type RfpAnalysisV1 = {
       id: string;
       name: string;
       points: number;
+      category?: string;                      // 대분류(병합 셀)
+      kind?: "qualitative" | "quantitative";  // 정성·정량
+      scoring_rule?: string;                  // 정량 채점 기준 원문/요약
       criteria_quote: string;
-      evidence_hint?: string; // 위원이 찾을 증거
+      evidence_hint?: string;                 // 위원이 찾을 증거
       cite: Cite;
     }>;
     total_points?: number;
@@ -127,5 +162,6 @@ type RfpAnalysisV1 = {
 
 ## Stage 1 메모
 
-- 추출기 1순위 후보: **kordoc**(HWP+PDF 표 신호), HWP 고속 보조 **syhwp** (hwp-hwpx-parser는 표 중복 append 없이).
-- 현재 `rfp.py`는 요약 파이프라인 유지, 분석 경로와 분리.
+- 추출기 1순위: **kordoc@4.25.52** HTML 표(병합 셀). HWP 보조 **syhwp**.
+- `rfp.py`는 요약 파이프라인 유지, 분석 경로와 분리.
+- D1 본문은 바인딩 파라미터로 저장(SQL 100KB 한도).

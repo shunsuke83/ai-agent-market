@@ -15,7 +15,7 @@ export default function AlertsPage() {
     <DetailPageLayout title="알림 구독" description="RSS·캘린더로 공고 변화를 받아보세요">
       {IS_INTERNAL ? (
         <Alert tone="info" title="내부 모드">
-          공개 피드와 동일한 경로를 제공합니다. Access 뒤에서만 열립니다.
+          공개 피드와 동일한 경로를 제공합니다.
         </Alert>
       ) : null}
       <Card>

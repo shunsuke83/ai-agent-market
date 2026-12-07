@@ -1,22 +1,36 @@
 """Estimate LLM tokens for RFP bodies (stage-0 measurement).
 
-Prefers tiktoken ``cl100k_base`` when installed; otherwise a CJK-aware heuristic
-(~1 token per CJK char, ~4 Latin chars per token).
+Primary method is a CJK-aware **heuristic** so docs/CI stay stable across machines.
+Optional ``cl100k`` via tiktoken is available for reference only.
 """
 
 from __future__ import annotations
 
 
-def estimate_tokens(text: str) -> int:
+def estimate_tokens(text: str, *, method: str = "heuristic") -> tuple[int, str]:
+    """Return ``(count, method_used)``.
+
+    Default ``method="heuristic"``. Pass ``method="cl100k"`` to prefer tiktoken;
+    if tiktoken is missing, falls back to heuristic and reports that.
+    """
     if not text:
-        return 0
+        return 0, method if method in ("heuristic", "cl100k") else "heuristic"
+    if method == "cl100k":
+        n = _cl100k_tokens(text)
+        if n is not None:
+            return n, "cl100k"
+        return _heuristic_tokens(text), "heuristic"
+    return _heuristic_tokens(text), "heuristic"
+
+
+def _cl100k_tokens(text: str) -> int | None:
     try:
         import tiktoken  # type: ignore
 
         enc = tiktoken.get_encoding("cl100k_base")
         return len(enc.encode(text))
     except Exception:  # noqa: BLE001
-        return _heuristic_tokens(text)
+        return None
 
 
 def _heuristic_tokens(text: str) -> int:
