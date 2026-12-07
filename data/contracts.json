@@ -1,7 +1,95 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T10:24:34Z",
+  "generated_at": "2026-12-07T11:38:21Z",
   "contracts": [
+    {
+      "contract_no": "R26TA02516411",
+      "title": "중소제조기업 피지컬 제조AI 확산을 위한 정책 및 사업기획 연구",
+      "org": "중소기업기술정보진흥원",
+      "contract_org": "조달청 대전지방조달청",
+      "signed_date": "2026-12-07",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 2.47,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 스마트컴퍼니",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4098640969"
+        }
+      ],
+      "bid_no": "R26BK01793097",
+      "registered_at": "2026-12-07 16:27",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02516411&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "ISP·전략"
+    },
+    {
+      "contract_no": "R26TA02508678",
+      "title": "첨단 AI 기반 디지털의료기기 신속제품화 지원사업(AX-Sprint 300) - 식약처 허가를 위한 개발 문서 및 디지털의료기기 GMP 컨설팅 용역",
+      "org": "주식회사 알에스리햅",
+      "contract_org": "주식회사 알에스리햅",
+      "signed_date": "2026-12-07",
+      "period_text": "금차 179일, 총차 179일",
+      "end_date": "2027-05-31",
+      "amount_eok": 3.135,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 지엠에스컨설팅",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1518700686"
+        }
+      ],
+      "bid_no": "R26BK01847703",
+      "registered_at": "2026-12-07 16:26",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02508678&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "의료·바이오 AI",
+        "AX·전략"
+      ],
+      "nature": "ISP·전략"
+    },
+    {
+      "contract_no": "R26TA02504906",
+      "title": "2027년~2029년 과천시 지능형교통시스템(ITS) 통합운영 및 유지관리 용역",
+      "org": "경기도 과천시",
+      "contract_org": "조달청 서울지방조달청",
+      "signed_date": "2026-12-07",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 11.0399,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "한국정보기술 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1298638418"
+        }
+      ],
+      "bid_no": "R26BK01789690",
+      "registered_at": "2026-12-04 16:48",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02504906&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
     {
       "contract_no": "R26TA02486616",
       "title": "생성형 AI 플랫폼 구축 및 AX 개발 사업",
@@ -740,6 +828,35 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R25TA00157488",
+      "title": "KAIST부설 AI BIO 영재학교(가칭) 신설 설계용역(전기)",
+      "org": "한국과학기술원",
+      "contract_org": "한국과학기술원",
+      "signed_date": "2026-12-02",
+      "period_text": "금차 360일, 총차 360일",
+      "end_date": "2027-02-12",
+      "amount_eok": 1.2959,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "율삼엔지니어링(주)",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "3148167592"
+        }
+      ],
+      "bid_no": "R25BK00623187",
+      "registered_at": "2026-12-07 15:18",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA00157488&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
     },
     {
       "contract_no": "R26TA02478542",
@@ -30145,35 +30262,6 @@
       "bid_no": "R26BK01312923",
       "registered_at": "2026-03-20 15:51",
       "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01641088&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": null
-    },
-    {
-      "contract_no": "R25TA00157488",
-      "title": "KAIST부설 AI BIO 영재학교(가칭) 신설 설계용역(전기)",
-      "org": "한국과학기술원",
-      "contract_org": "한국과학기술원",
-      "signed_date": "2026-03-19",
-      "period_text": "금차 360일, 총차 360일",
-      "end_date": "2026-12-04",
-      "amount_eok": 1.2959,
-      "long_term": "신규",
-      "method": "제한경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "율삼엔지니어링(주)",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "3148167592"
-        }
-      ],
-      "bid_no": "R25BK00623187",
-      "registered_at": "2026-03-19 09:35",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA00157488&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
       "scope": "AI SW 확대",
       "fields": [
         "AI 일반"
