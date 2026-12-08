@@ -232,8 +232,10 @@ jobs:
             ANALYZE_EXTRA+=(--force)
           fi
           python -m g2b.collect extract-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
-          # Default: unchanged extract sha256 skips re-analyze so the next GO/REVIEW fills the slot.
-          # rfp_refresh → re-extract inside analyze; rfp_force → re-analyze without re-extract; rfp_bids → always analyze those ids.
+          # Pool mode (no rfp_bids): skip when extract fingerprint matches local or D1 analysis.
+          # Runner has no committed rfp_analysis cache — D1 supplies prior fingerprints.
+          # rfp_bids / --bid: always re-analyze those ids (no hash skip).
+          # rfp_refresh → re-extract inside analyze; rfp_force → re-analyze without re-extract.
           python -m g2b.collect analyze-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"} "${ANALYZE_EXTRA[@]}"
         working-directory: collector
 

@@ -193,9 +193,13 @@ RFP/공고에 **문자로 있는 치명 신호**는 코드가 잡아 GO를 막�
 |------|------------|--------|-------------|
 | 정보통신공사업 0036 요구 | 요구=예 / 보유=아니오 | 본문·요약 신호 → 게이트 UNKNOWN(명시 확인만 PASS) + risk review | 나라장터 등록 여부 |
 | 지정·협약 대금 비중 | 예(추출·본문 금액) | 합/예산 ≥40% REVIEW, ≥60% stop→NO-GO | 실제 견적·마진 |
-| 적격선(pass_score) | 부분 | 시뮬 최고 < 적격 → stop; 시뮬 없음 → REVIEW | 채점 가정 |
-| 대금·선금 공백 | 부분 | 지급 문구 부재+예산≥3억 → REVIEW | 선금 협상 |
-| 원가·M/M·CONDITIONAL GO | 후속 Stage | 이번 스프린트 밖(가정 원장·역할 모드 필요) | 가정·승인 |
+| 적격선(pass_score) | 부분 | 시뮬 최고 < 적격 → stop; **시뮬 없음만으로는 GO 유지** | 채점 가정 |
+| 대금·선금 공백 | 부분 | **본문을 읽은 뒤** 지급 문구 부재+예산≥3억 → REVIEW | 선금 협상 |
+| 원가·M/M·CONDITIONAL GO | 예 | `default_v1` 가정 + MM 예산 scale; 0036 미확인×적격선은 **확인된 사실**일 때만 주관 NO-GO | 가정·승인 |
+
+요구사항 검산: `name`/`text`가 id와 같으면 `requirement_content_ok=false`(요구사항 ✓ 금지). 부분 추출 시 요구사항 재호출 1회. 접두어는 영문 2–4자+숫자. KOMERI 배점 강제 보정 없음.
+
+분석 지속성: analyze 스킵·fit 캡이 로컬 또는 **D1** fingerprint를 본다. 확정 API는 D1 초안의 `needs_confirm`을 검사하고 `analysis_updated_at`을 저장하며, 분석이 바뀌면 draft로 되돌린다(`0005_strategy_reviews_analysis_at.sql`).
 
 구현: `collector/g2b/rfp_risk_gates.py` → `rfp_strategy` / `sync_d1` / `spa_export` fit 캡. UI는 추출 미완·`verdict_capped` 시 초록 GO 배지 금지.
 

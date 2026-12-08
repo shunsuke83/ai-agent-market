@@ -68,7 +68,15 @@ def main() -> int:
         notices = notices[: args.limit]
 
     rows = [
-        _row(n, rules=rules, profile=profile, now=now, summaries=summaries, updated_at=updated_at)
+        _row(
+            n,
+            repo_root=ROOT,
+            rules=rules,
+            profile=profile,
+            now=now,
+            summaries=summaries,
+            updated_at=updated_at,
+        )
         for n in notices
         if n.get("bid_no")
     ]

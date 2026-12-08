@@ -93,7 +93,6 @@ export default function StrategyOpsPanel({ notice, analysis, review }: Props) {
         body: JSON.stringify({
           confirmer: name,
           notes: notes.trim() || null,
-          needs_confirm: needs,
           cleared_needs: [...cleared],
         }),
       });

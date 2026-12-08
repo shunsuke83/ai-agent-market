@@ -40,7 +40,12 @@ def build_strategy_draft(
         intent.append(f"발주처: {org}")
     budget = card.get("budget_eok") or notice.get("budget_eok")
     if budget is not None:
-        intent.append(f"예산 약 {budget}억")
+        try:
+            b = float(budget)
+            budget_s = f"{b:.2f}".rstrip("0").rstrip(".")
+        except (TypeError, ValueError):
+            budget_s = str(budget)
+        intent.append(f"예산 약 {budget_s}억")
 
     win_themes: list[str] = []
     if scored.get("solution"):

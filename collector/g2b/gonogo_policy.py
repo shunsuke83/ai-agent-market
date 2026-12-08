@@ -270,13 +270,19 @@ def judge_gates(
             or quals.get("정보통신공사업")
             or quals.get("info_comm_construction") is True
         )
+        handled_0036_group = False
         for codes, all_required in groups:
             needs_0036 = "0036" in codes
+            if needs_0036:
+                handled_0036_group = True
             if needs_0036 and not info_comm_confirmed:
-                found.append((UNKNOWN, "업종 0036(정보통신공사업) — 나라장터 등록 미확인"))
                 codes = set(codes) - {"0036"}
-                if not codes:
-                    continue
+                if all_required or not codes:
+                    # AND (or 0036-only OR): confirmation required → 미확인
+                    found.append((UNKNOWN, "업종 0036(정보통신공사업) — 나라장터 등록 미확인"))
+                    if not codes:
+                        continue
+                # OR with another code left: satisfy via that alternative; no 0036 UNKNOWN
             if not codes:
                 continue
             if not own_codes:
@@ -291,9 +297,12 @@ def judge_gates(
             shown = sorted(missing & licensed) if registrable else sorted(missing)
             label = "업종 " + "·".join(shown) + (" — 면허 보유, 나라장터 업종 등록 필요" if registrable else "")
             found.append((UNKNOWN if registrable else FAIL, label))
-        # Named 정보통신공사업 in summary/notice even without code-line groups
-        if re.search(r"정보통신\s*공사업|(?<!\d)0036(?!\d)", text) and not any(
-            "0036" in (lab or "") for _, lab in found
+        # Named 정보통신공사업 when no code-line group already covered 0036
+        # (exclude 정보통신공사업법 — statute cite, not a license requirement)
+        if (
+            not handled_0036_group
+            and re.search(r"정보통신\s*공사업(?!법)|(?<!\d)0036(?!\d)", text)
+            and not any("0036" in (lab or "") for _, lab in found)
         ):
             if info_comm_confirmed:
                 found.append((PASS, "정보통신공사업(0036) 확인"))

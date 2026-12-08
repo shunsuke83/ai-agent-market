@@ -23,7 +23,19 @@ _DOMAIN_RE = re.compile(
 )
 
 
-def _requirement_texts(notice: dict[str, Any], analysis: dict[str, Any]) -> list[str]:
+_CUMULATIVE_RE = re.compile(r"누적|합계|합산")
+_TRACK_SECTION_RE = re.compile(
+    r"(?:실적|유사\s*사업|수행\s*실적|계약\s*실적|참가\s*자격|입찰\s*참가)[^\n]{0,400}",
+    re.I,
+)
+
+
+def _requirement_texts(
+    notice: dict[str, Any],
+    analysis: dict[str, Any],
+    *,
+    body: str = "",
+) -> list[str]:
     texts: list[str] = []
     payload = notice.get("payload") or {}
     for key in ("record_limit",):
@@ -37,13 +49,21 @@ def _requirement_texts(notice: dict[str, Any], analysis: dict[str, Any]) -> list
     elif elig:
         texts.append(str(elig))
     for d in analysis.get("defects") or []:
-        if d.get("summary"):
+        if d.get("summary") and re.search(r"실적|유사", str(d.get("summary") or "")):
             texts.append(str(d["summary"]))
-    # Scan all requirements (실적 lines are sparse; 30-cap missed eligibility-only RFPs).
+    # Only requirement rows that look like track-record lines (avoid SW price noise).
     for r in analysis.get("requirements") or []:
-        texts.append(str(r.get("text") or r.get("name") or ""))
+        blob = f"{r.get('name') or ''} {r.get('text') or ''}"
+        if re.search(r"실적|유사\s*사업|수행\s*실적", blob):
+            texts.append(blob)
     for c in card.get("cites") or []:
-        texts.append(str(c.get("quote") or ""))
+        q = str(c.get("quote") or "")
+        if re.search(r"실적", q):
+            texts.append(q)
+    # Body: eligibility / 실적 windows only.
+    if body:
+        for m in _TRACK_SECTION_RE.finditer(body):
+            texts.append(m.group(0))
     return texts
 
 
@@ -51,9 +71,12 @@ def _parse_need(texts: list[str]) -> dict[str, Any]:
     amounts: list[float] = []
     years: int | None = None
     domains: list[str] = []
+    cumulative = False
     for t in texts:
         if not t:
             continue
+        if _CUMULATIVE_RE.search(t) and re.search(r"실적", t):
+            cumulative = True
         for a, b in _RECORD_RE.findall(t):
             amounts.append(float(a or b))
         if "실적" in t:
@@ -71,6 +94,7 @@ def _parse_need(texts: list[str]) -> dict[str, Any]:
         "need_eok": max(amounts) if amounts else None,
         "within_years": years,
         "domains": domains[:6],
+        "cumulative": cumulative,
     }
 
 
@@ -103,17 +127,26 @@ def _entry_in_window(e: dict[str, Any], within_years: int | None, *, now: dateti
     return False
 
 
+_AI_ALIASES = ("ai", "ax", "인공지능", "artificial intelligence", "머신러닝", "딥러닝", "llm")
+
+
 def _entry_domain_ok(e: dict[str, Any], domains: list[str]) -> bool:
     if not domains:
         return True
     tags = [str(t).lower() for t in (e.get("tags") or [])]
     blob = f"{e.get('title') or ''} {' '.join(tags)}".lower()
     for d in domains:
-        tokens = [t for t in re.split(r"\s+", d.lower()) if len(t) >= 2][:4]
+        dl = d.lower().strip()
+        tokens = [t for t in re.split(r"[\s,/]+", dl) if len(t) >= 2][:4]
         if tokens and all(t in blob for t in tokens[:2]):
             return True
-        if d.lower()[:2] in blob:
-            return True
+        # Short English tokens (ai) — word-ish match, not bare first-2-chars (AIDC≠AI).
+        for t in tokens or [dl]:
+            if t in _AI_ALIASES or t in ("ai", "ax"):
+                if any(a in blob for a in _AI_ALIASES) or re.search(r"(?<![a-z])ai(?![a-z])", blob):
+                    return True
+            elif len(t) >= 3 and t in blob:
+                return True
     return False
 
 
@@ -164,12 +197,17 @@ def _known_capacity_eok(
     ledger: dict[str, Any] | None = None,
     within_years: int | None = None,
     domains: list[str] | None = None,
+    cumulative: bool = False,
 ) -> tuple[float, list[dict[str, Any]], str]:
-    """Max known from qualifying ledger entries (preferred) + profile + contracts."""
+    """Capacity from qualifying ledger entries (preferred) + profile + contracts.
+
+    Single: max credited among qualifying rows. Cumulative: sum of those rows.
+    """
     ledger = ledger if ledger is not None else load_ledger(repo_root)
     domains = domains or []
     if ledger:
         best = 0.0
+        total = 0.0
         sources: list[dict[str, Any]] = []
         for e in ledger.get("entries") or []:
             if not isinstance(e, dict):
@@ -191,10 +229,11 @@ def _known_capacity_eok(
                 }
             )
             best = max(best, credited)
+            total += credited
         if ledger.get("entries"):
             # Ledger present: do not fall back to raw profile max for the verdict amount.
             sources.sort(key=lambda r: -float(r.get("amount_eok") or 0))
-            return best, sources[:8], "ledger"
+            return (total if cumulative else best), sources[:8], "ledger"
 
     known = 0.0
     sources = []
@@ -252,11 +291,14 @@ def build_track_record_check(
     analysis: dict[str, Any],
     profile: dict[str, Any],
     repo_root: Path,
+    *,
+    body: str = "",
 ) -> dict[str, Any]:
-    parsed = _parse_need(_requirement_texts(notice, analysis))
+    parsed = _parse_need(_requirement_texts(notice, analysis, body=body))
     need = parsed.get("need_eok")
     within_years = parsed.get("within_years")
     domains = list(parsed.get("domains") or [])
+    cumulative = bool(parsed.get("cumulative"))
     ledger = load_ledger(repo_root)
     known, sources, mode = _known_capacity_eok(
         profile,
@@ -264,6 +306,7 @@ def build_track_record_check(
         ledger=ledger,
         within_years=within_years,
         domains=domains,
+        cumulative=cumulative,
     )
     judgements = _ledger_entry_judgements(
         ledger, need_eok=need, within_years=within_years, domains=domains

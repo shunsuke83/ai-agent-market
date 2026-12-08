@@ -63,7 +63,8 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
   let strategy_review: unknown = null;
   try {
     const srow = await context.env.DB.prepare(
-      `SELECT status, confirmer, confirmed_at, cleared_needs_json, notes, updated_at
+      `SELECT status, confirmer, confirmed_at, cleared_needs_json, notes, updated_at,
+              analysis_updated_at
        FROM strategy_reviews WHERE bid_no = ? AND bid_ord = ?`
     )
       .bind(bidNo, bidOrd)
@@ -77,13 +78,32 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
       } catch {
         cleared = [];
       }
+      let status = srow.status;
+      const analysisAt = srow.analysis_updated_at
+        ? String(srow.analysis_updated_at)
+        : null;
+      const analysisUpdated =
+        rfp_analysis &&
+        typeof rfp_analysis === "object" &&
+        "updated_at" in rfp_analysis
+          ? String((rfp_analysis as { updated_at?: unknown }).updated_at || "")
+          : "";
+      if (
+        status === "confirmed" &&
+        analysisAt &&
+        analysisUpdated &&
+        analysisAt !== analysisUpdated
+      ) {
+        status = "draft";
+      }
       strategy_review = {
-        status: srow.status,
+        status,
         confirmer: srow.confirmer,
         confirmed_at: srow.confirmed_at,
         cleared_needs: cleared,
         notes: srow.notes,
         updated_at: srow.updated_at,
+        analysis_updated_at: analysisAt,
       };
     }
   } catch {

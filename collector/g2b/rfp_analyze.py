@@ -18,6 +18,8 @@ from .normalize import read_notices, utc_now_iso
 from .rfp import GEMINI_MODELS, GEMINI_TIMEOUT, GEMINI_URL, QuotaExceeded
 from .rfp_checks import (
     GOLD,
+    REQ_ID_RE,
+    _req_content_blank,
     gold_metrics,
     norm_req_id,
     notice_award_method,
@@ -201,9 +203,19 @@ ANALYSIS_SCHEMA: dict[str, Any] = {
 
 PROMPT = """당신은 나라장터 제안요청서 분석기입니다. 아래 본문에서 스키마 필드만 JSON으로 채우세요.
 회사 전략·점수 시뮬은 하지 마세요. 모든 cite.quote는 본문에 실제로 있는 짧은 구절이어야 합니다.
-요구사항 id는 문서의 ASR-1, SFR-01 형태를 그대로 쓰세요. 평가 항목의 points는 숫자만.
+요구사항은 본문에 나온 ID(예: ASR-1, SFR-01, PER-3)를 빠짐없이 나열하세요. id만 채우고 name/text를 비우거나 id와 같게 두지 마세요.
+각 요구사항에 본문 근거 name·text를 채우세요. 평가 항목의 points는 숫자만.
 제목: {title}
 기관: {org}
+공고번호: {bid_no}-{bid_ord}
+
+본문:
+{text}
+"""
+
+REQ_RETRY_PROMPT = """당신은 나라장터 제안요청서 분석기입니다. 아래는 요구사항 구간 본문입니다.
+requirements 배열만 JSON으로 채우세요. 본문의 모든 요구사항 ID를 빠짐없이 포함하고,
+각 항목에 id·name·text·cite.quote를 넣으세요. name/text는 id와 다르게 본문 내용을 쓰세요.
 공고번호: {bid_no}-{bid_ord}
 
 본문:
@@ -253,11 +265,7 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
     src = _primary_source(docs)
     # Preserve a body-literal spelling for cites (SFR-01 vs normalized SFR-1).
     raw_by_norm: dict[str, str] = {}
-    for m in re.finditer(
-        r"\b((?:ASR|RCR|QCR|PMR|PSR|SFR|SER|DAR|TER|SIR|QUR|ECR)\s*[-_]?\s*\d{1,3})\b",
-        body or "",
-        flags=re.I,
-    ):
+    for m in REQ_ID_RE.finditer(body or ""):
         raw = m.group(1)
         rid = norm_req_id(raw)
         raw_by_norm.setdefault(rid, raw)
@@ -419,36 +427,159 @@ def gemini_analysis(
     raise RuntimeError(last or "no gemini model")
 
 
+def _reqs_sparse_vs_body(reqs: list[dict[str, Any]], body: str) -> bool:
+    """True when structured reqs are far below body ID count or mostly id-only."""
+    metrics = gold_metrics(body)
+    body_n = int(metrics.get("req_count") or 0)
+    if body_n <= 0:
+        return False
+    filled = [r for r in reqs if r.get("id") and not _req_content_blank(r)]
+    threshold = max(10, int(0.7 * body_n))
+    if len(filled) < threshold:
+        return True
+    if len(reqs) < threshold:
+        return True
+    return False
+
+
+def _pack_requirements_body(body: str, budget: int = 120_000) -> str:
+    """Prefer 요구사항/총괄표 windows for a requirements-only retry."""
+    body = body or ""
+    if len(body) <= budget:
+        return body
+    intervals: list[tuple[int, int]] = []
+    for m in re.finditer(r"요구사항|총괄표|기능\s*요구", body):
+        intervals.append((max(0, m.start() - 400), min(len(body), m.start() + 50_000)))
+    if not intervals:
+        return body[:budget]
+    parts: list[str] = []
+    used = 0
+    marker = "\n\n…[truncated]…\n\n"
+    for start, end in sorted(intervals):
+        chunk = body[start:end]
+        room = budget - used - (len(marker) if parts else 0)
+        if room < 2000:
+            break
+        take = chunk[:room]
+        if parts:
+            parts.append(marker)
+            used += len(marker)
+        parts.append(take)
+        used += len(take)
+    return "".join(parts) if parts else body[:budget]
+
+
+def gemini_requirements_retry(
+    n: dict[str, Any],
+    body: str,
+    api_key: str,
+    *,
+    session: requests.Session | None = None,
+    model: str | None = None,
+) -> list[dict[str, Any]] | None:
+    """One-shot requirements-only re-ask. Returns list or None on failure."""
+    s = session or requests.Session()
+    text = _pack_requirements_body(body)
+    prompt = REQ_RETRY_PROMPT.format(
+        bid_no=n.get("bid_no") or "",
+        bid_ord=n.get("bid_ord") or "000",
+        text=text,
+    )
+    schema = {
+        "type": "object",
+        "properties": {
+            "requirements": ANALYSIS_SCHEMA["properties"]["requirements"],
+        },
+        "required": ["requirements"],
+    }
+    req_body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.1,
+            "responseMimeType": "application/json",
+            "responseSchema": schema,
+        },
+    }
+    models = (model,) if model else ((os.environ.get("GEMINI_MODEL"),) if os.environ.get("GEMINI_MODEL") else GEMINI_MODELS)
+    for mid in models:
+        if not mid:
+            continue
+        try:
+            r = s.post(
+                GEMINI_URL.format(model=mid),
+                json=req_body,
+                timeout=GEMINI_TIMEOUT,
+                headers={"x-goog-api-key": api_key},
+            )
+        except requests.Timeout:
+            continue
+        if r.status_code >= 400:
+            continue
+        cand = (r.json().get("candidates") or [{}])[0]
+        parts = (cand.get("content") or {}).get("parts") or []
+        raw = "".join(p.get("text", "") for p in parts)
+        if not raw:
+            continue
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            continue
+        reqs = data.get("requirements")
+        if isinstance(reqs, list) and reqs:
+            return reqs
+    return None
+
+
 def _overlay_requirements(
     base_reqs: list[dict[str, Any]],
     llm_reqs: list[dict[str, Any]],
     *,
     keep_extra: bool = True,
 ) -> list[dict[str, Any]]:
-    """Keep body-derived ID coverage; overlay LLM text/name when the same id exists."""
-    by_id = {str(r.get("id")): r for r in llm_reqs if r.get("id")}
+    """Keep body-derived ID coverage; overlay LLM text/name when the same id exists.
+
+    Match keys with norm_req_id so SFR-01 and SFR-1 collapse to one row.
+    Keep base canonical id spelling when present.
+    """
+    by_id: dict[str, dict[str, Any]] = {}
+    for r in llm_reqs:
+        if not r.get("id"):
+            continue
+        by_id[norm_req_id(str(r["id"]))] = r
     out: list[dict[str, Any]] = []
     seen: set[str] = set()
     for r in base_reqs:
-        rid = str(r.get("id") or "")
-        overlay = by_id.get(rid)
+        raw_id = str(r.get("id") or "")
+        rid = norm_req_id(raw_id) if raw_id else ""
+        overlay = by_id.get(rid) if rid else None
         if overlay:
             merged = dict(r)
+            if rid:
+                merged["id"] = rid
             for k in ("name", "text", "category"):
                 if overlay.get(k):
                     merged[k] = overlay[k]
             # Keep body-id cite by default; LLM quotes are often paraphrased and fail cite_ok.
             out.append(merged)
-            seen.add(rid)
-        else:
-            out.append(r)
             if rid:
                 seen.add(rid)
+        else:
+            row = dict(r)
+            if rid:
+                row["id"] = rid
+                seen.add(rid)
+            out.append(row)
     if keep_extra:
         for r in llm_reqs:
-            rid = str(r.get("id") or "")
-            if rid and rid not in seen:
-                out.append(r)
+            raw_id = str(r.get("id") or "")
+            if not raw_id:
+                continue
+            rid = norm_req_id(raw_id)
+            if rid not in seen:
+                row = dict(r)
+                row["id"] = rid
+                out.append(row)
+                seen.add(rid)
     return out
 
 
@@ -534,34 +665,23 @@ def _merge_llm(
     elif not out.get("requirements"):
         out["requirements"] = base_reqs
 
-    if gold:
-        # Gold: prefer body-derived point vector when it matches the known answer.
-        items = list((out.get("evaluation") or {}).get("items") or [])
-        base_items = list((base.get("evaluation") or {}).get("items") or [])
-        base_sum = int(sum(float(i.get("points") or 0) for i in base_items)) if base_items else 0
-        if len(base_items) == gold["eval_items"] and base_sum == gold["points_sum"]:
-            ev = dict(out.get("evaluation") or {})
-            if len(items) == len(base_items):
-                merged_items = []
-                for b, llm_it in zip(base_items, items):
-                    row = dict(b)
-                    if llm_it.get("name"):
-                        row["name"] = llm_it["name"]
-                    if llm_it.get("kind"):
-                        row["kind"] = llm_it["kind"]
-                    # Keep body cite (numeric/grade token) for cite_ok stability.
-                    merged_items.append(row)
-                ev["items"] = merged_items
-            else:
-                ev["items"] = base_items
-            ev["total_points"] = gold["points_sum"]
-            out["evaluation"] = ev
-        if len(base_reqs) == gold["requirements"]:
-            out["requirements"] = _overlay_requirements(base_reqs, llm_reqs, keep_extra=False)
+    if gold and len(base_reqs) == gold["requirements"]:
+        out["requirements"] = _overlay_requirements(base_reqs, llm_reqs, keep_extra=False)
 
     if not (out.get("evaluation") or {}).get("items"):
         out["evaluation"] = base.get("evaluation") or {"items": []}
-    out["requirement_summary_count"] = len(out.get("requirements") or [])
+    # Do not overwrite a model-declared document count with the merged array length.
+    declared = llm.get("requirement_summary_count") if isinstance(llm, dict) else None
+    if declared is None:
+        declared = base.get("requirement_summary_count")
+    try:
+        declared_n = int(declared) if declared is not None else None
+    except (TypeError, ValueError):
+        declared_n = None
+    if declared_n is not None and declared_n > 0:
+        out["requirement_summary_count"] = declared_n
+    else:
+        out["requirement_summary_count"] = len(out.get("requirements") or [])
     return out
 
 
@@ -578,11 +698,25 @@ def _extract_fingerprint(index: dict[str, Any] | None, docs: list[dict[str, Any]
 
 
 def _should_skip_analyze(repo_root: Path, n: dict[str, Any], *, refresh: bool) -> bool:
-    """Skip when extract sha256 fingerprint matches a prior analysis (unless --refresh)."""
+    """Skip when extract sha256 fingerprint matches a prior analysis (unless --refresh).
+
+    Looks at local data/rfp_analysis first, then D1 when Cloudflare creds are present.
+    """
     if refresh:
         return False
     nid = _notice_id(n)
-    existing = load_analysis(repo_root, n.get("bid_no") or "", n.get("bid_ord") or "000")
+    bid = n.get("bid_no") or ""
+    ord_ = n.get("bid_ord") or "000"
+    existing = load_analysis(repo_root, bid, ord_)
+    if not existing:
+        try:
+            from .sync_d1 import fetch_analysis_from_d1, pull_analysis_to_local
+
+            existing = fetch_analysis_from_d1(bid, ord_)
+            if existing:
+                pull_analysis_to_local(repo_root, bid, ord_)
+        except Exception:
+            existing = None
     if not existing:
         return False
     prev = existing.get("extract_fingerprint") or (existing.get("analysis") or {}).get("extract_fingerprint")
@@ -615,6 +749,18 @@ def analyze_notice(
         try:
             llm, model_id, packed = gemini_analysis(n, body, key)
             analysis = _merge_llm(base, llm, model_id, packed=packed)
+            # One requirements re-ask when the first pass is sparse vs body IDs.
+            if _reqs_sparse_vs_body(list(analysis.get("requirements") or []), body):
+                retry_reqs = gemini_requirements_retry(n, body, key, model=model_id)
+                if retry_reqs:
+                    analysis["requirements"] = _overlay_requirements(
+                        list(base.get("requirements") or []),
+                        retry_reqs,
+                        keep_extra=True,
+                    )
+                    analysis.setdefault("model", {})["requirements_retry"] = True
+                else:
+                    analysis.setdefault("model", {})["requirements_retry"] = "failed"
         except (QuotaExceeded, RuntimeError, json.JSONDecodeError) as e:
             analysis = base
             analysis["model"] = {"id": "heuristic", "error": str(e)[:200]}

@@ -204,6 +204,8 @@ export type RfpAnalysisBody = {
   checks?: {
     points_sum_ok?: boolean | null;
     requirement_count_ok?: boolean | null;
+    requirement_content_ok?: boolean | null;
+    requirement_content_missing?: string[] | null;
     table_structure_ok?: boolean | null;
     incomplete_extraction?: boolean;
     truncated?: boolean;
@@ -290,6 +292,7 @@ export type StrategyReview = {
   cleared_needs?: string[];
   notes?: string | null;
   updated_at?: string | null;
+  analysis_updated_at?: string | null;
 };
 
 export type NoticeDetail = NoticeListItem & {

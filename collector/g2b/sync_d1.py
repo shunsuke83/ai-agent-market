@@ -321,7 +321,87 @@ def sync_rfp_to_d1(
         return {"dry_run": True, "statements": len(statements)}
 
     upserted = 0
+    reset_drafts = 0
     for sql, params in statements:
         _d1_query(account_id, database_id, token, sql, params)
         upserted += 1
-    return {"upserted": upserted, "database_id": database_id}
+        # When analysis rows change, invalidate prior strategy confirmations.
+        if "INSERT INTO rfp_analysis" in sql and len(params) >= 8:
+            bid = params[0]
+            ord_ = params[1]
+            updated_at = params[7]
+            try:
+                _d1_query(
+                    account_id,
+                    database_id,
+                    token,
+                    "UPDATE strategy_reviews SET status = 'draft', updated_at = ? "
+                    "WHERE bid_no = ? AND bid_ord = ? AND status = 'confirmed' "
+                    "AND (analysis_updated_at IS NULL OR analysis_updated_at != ?)",
+                    [updated_at, bid, ord_, updated_at],
+                )
+                reset_drafts += 1
+            except RuntimeError:
+                # Column may be missing until migration 0005 is applied.
+                pass
+    return {"upserted": upserted, "database_id": database_id, "strategy_draft_resets": reset_drafts}
+
+
+def _d1_creds() -> tuple[str, str, str] | None:
+    account_id = os.environ.get("CLOUDFLARE_ACCOUNT_ID") or ""
+    database_id = os.environ.get("CLOUDFLARE_D1_DATABASE_ID") or ""
+    token = os.environ.get("CLOUDFLARE_API_TOKEN") or ""
+    if not account_id or not database_id or not token:
+        return None
+    return account_id, database_id, token
+
+
+def fetch_analysis_from_d1(bid_no: str, bid_ord: str = "000") -> dict[str, Any] | None:
+    """Read one rfp_analysis row from D1 (for skip / fit-cap across CI runs)."""
+    creds = _d1_creds()
+    if not creds or not bid_no:
+        return None
+    account_id, database_id, token = creds
+    try:
+        payload = _d1_query(
+            account_id,
+            database_id,
+            token,
+            "SELECT schema_version, analysis_json, checks_json, model_id, status, updated_at "
+            "FROM rfp_analysis WHERE bid_no = ? AND bid_ord = ?",
+            [bid_no, bid_ord or "000"],
+        )
+    except RuntimeError:
+        return None
+    results = ((payload.get("result") or [{}])[0] or {}).get("results") or []
+    if not results:
+        return None
+    row = results[0]
+    try:
+        analysis = json.loads(row["analysis_json"]) if row.get("analysis_json") else {}
+        checks = json.loads(row["checks_json"]) if row.get("checks_json") else {}
+    except (TypeError, json.JSONDecodeError):
+        return None
+    return {
+        "bid_no": bid_no,
+        "bid_ord": bid_ord or "000",
+        "schema_version": row.get("schema_version"),
+        "analysis": analysis,
+        "checks": checks,
+        "model_id": row.get("model_id"),
+        "status": row.get("status"),
+        "updated_at": row.get("updated_at"),
+        "extract_fingerprint": (analysis or {}).get("extract_fingerprint"),
+    }
+
+
+def pull_analysis_to_local(repo_root: Path, bid_no: str, bid_ord: str = "000") -> Path | None:
+    """Materialize a D1 analysis row under data/rfp_analysis for local skip/cap."""
+    rec = fetch_analysis_from_d1(bid_no, bid_ord)
+    if not rec:
+        return None
+    out_dir = Path(repo_root) / "data" / "rfp_analysis"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    path = out_dir / f"{bid_no}-{bid_ord or '000'}.json"
+    path.write_text(json.dumps(rec, ensure_ascii=False, indent=2), encoding="utf-8")
+    return path

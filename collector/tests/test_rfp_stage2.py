@@ -93,6 +93,8 @@ def test_page_limit_sentences() -> None:
     assert extract_page_limit("제안서 작성요령은 별첨 15쪽을 참조한다") is None
     assert extract_page_limit("제출 서류 목록은 본 제안요청서 37쪽 참조") is None
     assert extract_page_limit("요약서 10쪽 이내, 본문 80쪽 이내") == 80
+    # Limit in the following sentence after proposal context
+    assert extract_page_limit("제안서는 다음을 따른다. 본문은 50쪽 이내로 작성한다.") == 50
 
 
 def test_page_allocation_sums_to_limit() -> None:

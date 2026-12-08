@@ -294,7 +294,14 @@ def test_checks_quote_and_incomplete() -> None:
     analysis = {
         "bid_no": "X",
         "bid_ord": "000",
-        "requirements": [{"id": "ASR-1", "text": "t", "cite": {"quote": "ASR-1", "source_file": "a.hwp"}}],
+        "requirements": [
+            {
+                "id": "ASR-1",
+                "name": "접근통제",
+                "text": "인가된 사용자만 접근한다",
+                "cite": {"quote": "ASR-1", "source_file": "a.hwp"},
+            }
+        ],
         "evaluation": {
             "items": [{"id": "E1", "name": "n", "points": 10, "cite": {"quote": "10", "source_file": "a.hwp"}}],
             "total_points": 10,
@@ -304,6 +311,7 @@ def test_checks_quote_and_incomplete() -> None:
     out = run_checks(analysis, body, {})
     assert out["checks"]["cite_found"][0]["ok"] is True
     assert out["checks"]["points_sum_ok"] is True
+    assert out["checks"]["requirement_content_ok"] is True
 
 
 def test_merge_llm_recovers_sparse_requirements() -> None:
@@ -339,6 +347,50 @@ def test_merge_llm_recovers_sparse_requirements() -> None:
     assert sum(float(i.get("points") or 0) for i in items) == 90
 
 
+def test_overlay_norm_req_id_dedupes_padding() -> None:
+    from g2b.rfp_analyze import _overlay_requirements
+
+    base = [{"id": "SFR-1", "name": "SFR-1", "text": "SFR-1", "cite": {"quote": "SFR-1"}}]
+    llm = [{"id": "SFR-01", "name": "로그인 기능", "text": "사용자는 로그인할 수 있어야 한다"}]
+    out = _overlay_requirements(base, llm, keep_extra=True)
+    assert len(out) == 1
+    assert out[0]["id"] == "SFR-1"
+    assert out[0]["name"] == "로그인 기능"
+    assert "로그인" in out[0]["text"]
+
+
+def test_requirement_content_check_fails_id_only() -> None:
+    from g2b.rfp_checks import run_checks
+
+    body = "| a | b |\n|---|---|\n| 1 | 2 |\nASR-1 요구사항 본문 "
+    analysis = {
+        "bid_no": "X",
+        "bid_ord": "000",
+        "requirements": [
+            {"id": "ASR-1", "name": "ASR-1", "text": "ASR-1", "cite": {"quote": "ASR-1", "source_file": "a"}}
+        ],
+        "evaluation": {
+            "items": [{"id": "E1", "name": "n", "points": 10, "cite": {"quote": "10", "source_file": "a"}}],
+            "total_points": 10,
+        },
+        "business_card": {},
+    }
+    out = run_checks(analysis, body, {})
+    assert out["checks"]["requirement_content_ok"] is False
+    assert out["checks"]["incomplete_extraction"] is True
+
+    analysis["requirements"] = [
+        {
+            "id": "ASR-1",
+            "name": "시스템 접근",
+            "text": "사용자는 인증 후 접근한다",
+            "cite": {"quote": "ASR-1", "source_file": "a"},
+        }
+    ]
+    out2 = run_checks(analysis, body, {})
+    assert out2["checks"]["requirement_content_ok"] is True
+
+
 def test_non_gold_points_use_declared_total_not_paren() -> None:
     from g2b.rfp_checks import run_checks
 
@@ -356,7 +408,13 @@ def test_non_gold_points_use_declared_total_not_paren() -> None:
         "bid_no": "Y",
         "bid_ord": "000",
         "requirements": [
-            {"id": f"R{i}", "text": "t", "cite": {"quote": "요구사항", "source_file": "a"}} for i in range(20)
+            {
+                "id": f"RQ-{i}",
+                "name": f"기능 {i}",
+                "text": f"요구사항 기능 {i} 설명",
+                "cite": {"quote": "요구사항", "source_file": "a"},
+            }
+            for i in range(20)
         ],
         "evaluation": {"items": items, "total_points": 90},
         "business_card": {},
@@ -364,3 +422,15 @@ def test_non_gold_points_use_declared_total_not_paren() -> None:
     out = run_checks(analysis, body, {"tech_rate": 90, "price_rate": 10})
     assert out["checks"]["points_sum_ok"] is True
     assert out["checks"]["struct"]["points_sum"] == 90
+
+
+def test_reqs_sparse_triggers_retry_helper() -> None:
+    from g2b.rfp_analyze import _reqs_sparse_vs_body
+
+    body = " ".join(f"ASR-{i} " for i in range(1, 21)) + "| a | b |\n|---|---|\n| 1 | 2 |\n"
+    sparse = [{"id": f"ASR-{i}", "name": f"ASR-{i}", "text": f"ASR-{i}"} for i in range(1, 4)]
+    assert _reqs_sparse_vs_body(sparse, body) is True
+    filled = [
+        {"id": f"ASR-{i}", "name": f"기능 {i}", "text": f"설명 {i}"} for i in range(1, 16)
+    ]
+    assert _reqs_sparse_vs_body(filled, body) is False

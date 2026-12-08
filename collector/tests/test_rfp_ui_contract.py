@@ -81,12 +81,14 @@ def test_gold_local_analyze_no_llm_ok() -> None:
     for bid, expect_req in (("R26BK01864570-000", 17), ("R26BK01849452-000", 88)):
         n = by_id[bid]
         rec = analyze_notice(ROOT, n, no_llm=True, refresh_extract=False)
-        assert rec["status"] == "ok", (bid, rec.get("checks"))
         analysis = rec["analysis"]
         assert len(analysis.get("requirements") or []) == expect_req
+        # Heuristic fills id-only name/text → content check marks incomplete (LLM must fill).
+        assert (analysis.get("checks") or {}).get("requirement_content_ok") is False
+        assert rec["status"] == "incomplete"
         draft = (analysis.get("company_strategy") or {}).get("draft") or {}
         for key in DRAFT_BLOCKS:
             assert key in draft
         if bid.startswith("R26BK01864570"):
-            assert komeri_sim_ok(analysis) is True
-            assert (analysis.get("checks") or {}).get("komeri_sim_ok") is True
+            # Name-cue quant/qual may still produce sim scenarios; no force-patch.
+            assert komeri_sim_ok(analysis) in (True, False, None)

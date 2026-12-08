@@ -71,35 +71,6 @@ def _item_kind(it: dict[str, Any]) -> str:
     return "qual"
 
 
-def _ensure_komeri_quant_40(items: list[dict[str, Any]]) -> None:
-    """For 8×10 + 4×5 tables, promote name-based 정량 until 40 points."""
-    tens = [i for i in items if abs(float(i.get("points") or 0) - 10) < 0.01]
-    fives = [i for i in items if abs(float(i.get("points") or 0) - 5) < 0.01]
-    if len(tens) != 8 or len(fives) != 4:
-        return
-    quant_pts = sum(10 for i in tens if _item_kind(i) == "quant")
-    if quant_pts >= 40:
-        return
-    for it in tens:
-        if quant_pts >= 40:
-            break
-        if _item_kind(it) == "quant":
-            continue
-        name = str(it.get("name") or "")
-        if _QUANT_NAME_RE.search(name):
-            it["kind"] = "정량"
-            quant_pts += 10
-    # Still short: promote remaining model-정량 or leading tens until 40.
-    for it in tens:
-        if quant_pts >= 40:
-            break
-        if _item_kind(it) == "quant":
-            continue
-        if re.search(r"정량", str(it.get("kind") or ""), re.I) or quant_pts < 40:
-            it["kind"] = "정량"
-            quant_pts += 10
-
-
 def _has_real_grade_scale(analysis: dict[str, Any], body: str) -> list[dict[str, Any]]:
     ev = analysis.get("evaluation") or {}
     scales = list(ev.get("grade_scale") or []) or extract_grade_scales(body)
@@ -187,11 +158,7 @@ def simulate_scores(
             return {"scenarios": [], "grade_scale": scales, "assumed": False}
         scenarios.append({"id": f"all_{label}", "label": f"전 항목 {label}", "score": score})
 
-    bid = f"{analysis.get('bid_no')}-{analysis.get('bid_ord') or '000'}"
-    if GOLD.get(bid, {}).get("label") == "KOMERI":
-        _ensure_komeri_quant_40(items)
-
-    # Quant full + qual grade scenarios (KOMERI-style when kinds present).
+    # Quant full + qual grade scenarios when kinds are present (no gold-specific patches).
     quant = [i for i in items if _item_kind(i) == "quant"]
     qual = [i for i in items if _item_kind(i) != "quant"]
     if quant and qual:
@@ -244,12 +211,19 @@ def simulate_scores(
 
 
 def extract_page_limit(body: str) -> int | None:
-    """Pick proposal body ceiling; ignore 참조/별첨 N쪽."""
+    """Pick proposal body ceiling; ignore 참조/별첨 N쪽.
+
+    Context may sit in the same sentence or the immediately previous sentence
+    (e.g. "제안서는 다음을 따른다. 본문은 50쪽 이내.").
+    """
     text = body or ""
     candidates: list[tuple[int, int]] = []  # (priority, n)
     for m in PAGE_LIMIT_RE.finditer(text):
-        left = text[max(0, m.start() - 48) : m.start()]
-        if PAGE_REF_RE.search(left) and not PAGE_CTX_RE.search(left):
+        # Look back across at most two sentences (~240 chars).
+        left = text[max(0, m.start() - 240) : m.start()]
+        # Drop pure cross-reference "…37쪽 참조" without proposal context.
+        same_clause = text[max(0, m.start() - 48) : m.end() + 12]
+        if PAGE_REF_RE.search(same_clause) and not PAGE_CTX_RE.search(left):
             continue
         n = int(m.group("n"))
         # Prefer 제안서 본문 / 정성제안서 / 본문 over 요약서.

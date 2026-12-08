@@ -198,17 +198,19 @@ def evaluate_rfp_risk_gates(
         except (TypeError, ValueError):
             pass_f = None
         if pass_f is not None:
+            # Only act on confirmed sim failure — missing grade table alone must not block GO.
             if best_sim is not None and best_sim + 1e-9 < pass_f:
                 msg = f"점수 시뮬 최고 {best_sim:g} < 적격선 {pass_f:g} — 협상 적격 위험"
                 stops.append(msg)
                 flags.append({"id": "pass_wall", "severity": "stop", "detail": msg})
-            elif best_sim is None:
-                msg = f"적격선 {pass_f:g}점 — 등급 시뮬 불가, GO 보류"
-                reviews.append(msg)
-                flags.append({"id": "pass_wall", "severity": "review", "detail": msg})
 
-    # 4) Payment / advance terms missing
-    if budget_f is not None and budget_f >= PAYMENT_BUDGET_EOK_MIN and not _PAYMENT_RE.search(text):
+    # 4) Payment / advance terms missing — only when RFP body was actually read
+    if (
+        (body or "").strip()
+        and budget_f is not None
+        and budget_f >= PAYMENT_BUDGET_EOK_MIN
+        and not _PAYMENT_RE.search(text)
+    ):
         msg = "대금·선금·계약보증 조건 미기재 — 운전자금 위험"
         reviews.append(msg)
         flags.append({"id": "payment_blank", "severity": "review", "detail": msg})
@@ -304,11 +306,17 @@ def load_analysis_record(repo_root, notice: dict[str, Any]) -> dict[str, Any] | 
     bid = notice.get("bid_no") or ""
     ord_ = notice.get("bid_ord") or "000"
     path = Path(repo_root) / "data" / "rfp_analysis" / f"{bid}-{ord_}.json"
-    if not path.is_file():
-        return None
+    if path.is_file():
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            pass
+    # CI runners have no committed analysis cache — fall back to D1.
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
-    except (OSError, json.JSONDecodeError):
+        from .sync_d1 import fetch_analysis_from_d1
+
+        return fetch_analysis_from_d1(bid, ord_)
+    except Exception:
         return None
 
 

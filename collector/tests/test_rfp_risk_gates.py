@@ -40,7 +40,7 @@ def test_designated_spend_stop() -> None:
     assert risk.get("designated_eok", 0) >= 1.0
 
 
-def test_pass_wall_without_sim_is_review() -> None:
+def test_pass_wall_without_sim_does_not_block() -> None:
     notice = {"budget_eok": 8.0}
     analysis = {
         "evaluation": {"pass_score": 85, "total_points": 100, "items": []},
@@ -48,7 +48,19 @@ def test_pass_wall_without_sim_is_review() -> None:
         "defects": [],
     }
     risk = evaluate_rfp_risk_gates(notice, analysis, body="선금 지급 조건 명시")
-    assert any("적격선" in r for r in risk["reviews"])
+    assert not any("적격선" in r for r in risk["reviews"])
+    assert not any(f.get("id") == "pass_wall" for f in risk.get("flags") or [])
+
+
+def test_pass_wall_sim_below_is_stop() -> None:
+    notice = {"budget_eok": 8.0}
+    analysis = {
+        "evaluation": {"pass_score": 85, "total_points": 100, "items": []},
+        "score_simulation": {"scenarios": [{"id": "all_양호", "score": 70}]},
+        "defects": [],
+    }
+    risk = evaluate_rfp_risk_gates(notice, analysis, body="선금 지급 조건 명시")
+    assert any("적격선" in s for s in risk["stops"])
 
 
 def test_risk_stops_force_no_go() -> None:
@@ -74,7 +86,21 @@ def test_body_table_amounts_and_pass_pct() -> None:
 """
     risk = evaluate_rfp_risk_gates(notice, {"defects": [], "evaluation": {}, "score_simulation": {}}, body=body)
     assert risk["designated_eok"] >= 1.4  # ~1.51억
-    assert any("적격선" in r for r in risk["reviews"])
+    # Pass % text without a failing sim → no pass_wall review/stop
+    assert not any(f.get("id") == "pass_wall" for f in risk.get("flags") or [])
+
+
+def test_payment_blank_requires_body() -> None:
+    notice = {"budget_eok": 5.0, "title": "AI 플랫폼"}
+    # No body → do not invent payment-blank REVIEW (list fit must keep GO)
+    risk_empty = evaluate_rfp_risk_gates(notice, None, body="")
+    assert not any(f.get("id") == "payment_blank" for f in risk_empty.get("flags") or [])
+    # Body without payment terms → review
+    risk_body = evaluate_rfp_risk_gates(notice, None, body="사업 개요 및 과업 범위만 기술")
+    assert any(f.get("id") == "payment_blank" for f in risk_body.get("flags") or [])
+    # Body with payment terms → clear
+    risk_ok = evaluate_rfp_risk_gates(notice, None, body="선금 지급 조건 및 계약보증금")
+    assert not any(f.get("id") == "payment_blank" for f in risk_ok.get("flags") or [])
 
 
 def test_info_comm_codes_only_unknown() -> None:

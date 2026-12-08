@@ -66,7 +66,8 @@ def build_cost_table(
     fixed_rfp = _round1(designated_eok * 100.0 / vat) if designated_eok > 0 else 0.0
 
     rates = a["labor_rate_million_per_mm"]
-    mms = a["mm_bands"]
+    # Scale M/M with budget so small RFPs are not charged full 8억 기준 인력.
+    mms = {sc: _round1(_f(a["mm_bands"][sc]) * scale) for sc in SCENARIOS}
     hw = a["hw_million"]
     other = a["other_direct_million"]
     warranty = a["warranty_million"]
@@ -130,7 +131,7 @@ def build_cost_table(
             "label": "인력(인월×단가)",
             "nature": "assumption",
             "assumption": True,
-            "basis": "mm_bands × labor_rate (default_v1)",
+            "basis": f"mm_bands × labor_rate × scale={scale:.2f} (default_v1)",
             "mm": {sc: _f(mms[sc]) for sc in SCENARIOS},
             "rate": {sc: _f(rates[sc]) for sc in SCENARIOS},
             **labor,
@@ -192,6 +193,14 @@ def build_cost_table(
             }
         )
 
+    base = next((s for s in scenarios if s["id"] == "base"), None)
+    infeasible = bool(
+        base
+        and revenue > 0
+        and base.get("gross_million") is not None
+        and float(base["gross_million"]) < -0.5 * revenue
+    )
+
     return {
         "unit": "백만원",
         "vat": "excluded",
@@ -205,7 +214,13 @@ def build_cost_table(
         "line_items": line_defs,
         "scenarios": scenarios,
         "min_gross_margin_pct": _f(a.get("min_gross_margin_pct"), 0.1),
-        "mm_cap_for_reopen": _f(a.get("mm_cap_for_reopen"), 18.0),
+        "mm_cap_for_reopen": _round1(_f(a.get("mm_cap_for_reopen"), 18.0) * scale),
+        "assumption_infeasible": infeasible,
+        "assumption_note": (
+            "가정 원가가 예산의 150%를 넘어 음수 총이익이 큼 — 견적·MM 재산정 전제"
+            if infeasible
+            else None
+        ),
     }
 
 
@@ -239,14 +254,14 @@ def build_dual_participation(
         if risk.get("stops") or risk.get("reviews") or _gate_unknown_info_comm(scored, risk):
             prime_verdict = NO_GO if risk.get("stops") else REVIEW
 
-    # Escalate prime to NO-GO when designated stop or info-comm + heavy reviews
+    # Escalate prime to NO-GO only on confirmed facts (risk stops / high designated share).
     if risk.get("stops"):
         prime_verdict = NO_GO
     elif _gate_unknown_info_comm(scored, risk) and (
         _f(cost.get("designated_eok")) / max(_f(cost.get("budget_eok")), 1e-9) >= 0.15
-        or any("적격선" in str(r) for r in (risk.get("reviews") or []))
+        or any(f.get("id") == "pass_wall" and f.get("severity") == "stop" for f in (risk.get("flags") or []))
     ):
-        # Claude callbot: 0036 unknown + material designated / pass wall → NO-GO
+        # 0036 unknown + extracted designated share or confirmed sim fail → NO-GO
         prime_verdict = NO_GO
 
     base = next((s for s in cost.get("scenarios") or [] if s.get("id") == "base"), None)

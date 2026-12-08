@@ -95,7 +95,6 @@ def build_company_strategy(
     from .rfp_track_record import build_track_record_check
     from .rfp_risk_gates import cap_verdict, evaluate_rfp_risk_gates
 
-    track = build_track_record_check(notice, analysis, profile, repo_root)
     body = ""
     try:
         from pathlib import Path
@@ -106,6 +105,7 @@ def build_company_strategy(
             body = combined.read_text(encoding="utf-8", errors="replace")[:200_000]
     except OSError:
         body = ""
+    track = build_track_record_check(notice, analysis, profile, repo_root, body=body)
     risk = evaluate_rfp_risk_gates(notice, analysis, body=body)
     analysis_for_cap = dict(analysis)
     analysis_for_cap["_track"] = track

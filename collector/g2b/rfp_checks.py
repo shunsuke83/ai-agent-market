@@ -58,8 +58,9 @@ PDF_STRUCTURE_GOLD = {
     },
 }
 
+# Letter prefix 2–4 + digits; require hyphen/underscore (or optional) then digits to cut ISO17025 noise.
 REQ_ID_RE = re.compile(
-    r"\b((?:ASR|RCR|QCR|PMR|PSR|SFR|SER|DAR|TER|SIR|QUR|ECR)\s*[-_]?\s*\d{1,3})\b",
+    r"\b([A-Za-z]{2,4}\s*[-_]\s*\d{1,3}|[A-Za-z]{2,4}\s+\d{1,3})\b",
     re.I,
 )
 GRADE_ROW_RE = re.compile(
@@ -71,10 +72,33 @@ LLM_BODY_BUDGET = 180_000
 
 
 def norm_req_id(raw: str) -> str:
-    m = re.match(r"([A-Za-z]+)\s*[-_]?\s*(\d+)", raw.strip())
+    m = re.match(r"([A-Za-z]{2,4})\s*[-_]?\s*(\d+)", raw.strip())
     if not m:
         return raw.upper().replace(" ", "")
     return f"{m.group(1).upper()}-{int(m.group(2))}"
+
+
+def _req_content_blank(r: dict[str, Any]) -> bool:
+    """True when name/text is empty or only repeats the requirement id."""
+    rid = norm_req_id(str(r.get("id") or ""))
+    if not rid:
+        return True
+    name = str(r.get("name") or "").strip()
+    text = str(r.get("text") or "").strip()
+    if not name or not text:
+        return True
+    if norm_req_id(name) == rid and len(name) <= len(rid) + 2:
+        return True
+    if norm_req_id(text) == rid and len(text) <= len(rid) + 2:
+        return True
+    # Exact equality ignoring case/spaces
+    if name.replace(" ", "").upper() == rid.replace("-", "").replace("_", ""):
+        return True
+    if text.replace(" ", "").upper() == rid.replace("-", "").replace("_", ""):
+        return True
+    if name.upper() == rid or text.upper() == rid:
+        return True
+    return False
 
 
 def md_table_blocks(text: str) -> int:
@@ -142,6 +166,15 @@ def gold_metrics(text: str) -> dict[str, Any]:
         if x:
             table_pts.append(int(x.group(1)))
 
+    # Two-line tech/price bars (e.g. 기술능력평가 90 / 입찰가격평가 10 → 100).
+    tech_price_pts: list[int] = []
+    tech_m = re.search(r"기술(?:능력)?평가[^\n]{0,40}?(\d{2,3})", eval_section)
+    price_m = re.search(r"(?:입찰)?가격(?:평가)?[^\n]{0,40}?(\d{1,3})", eval_section)
+    if tech_m and price_m:
+        tech_price_pts = [int(tech_m.group(1)), int(price_m.group(1))]
+        if sum(tech_price_pts) not in (100, 90, 80):
+            tech_price_pts = []
+
     points_source = "none"
     if grade_max:
         eval_points: list[float | int] = [int(x) if float(x) == int(x) else x for x in grade_max]
@@ -149,6 +182,9 @@ def gold_metrics(text: str) -> dict[str, Any]:
     elif table_pts:
         eval_points = table_pts
         points_source = "eval_table"
+    elif tech_price_pts:
+        eval_points = tech_price_pts
+        points_source = "tech_price_lines"
     else:
         eval_points = [int(x.group(1)) for x in PAREN_POINTS_RE.finditer(eval_section)]
         if any(p <= 15 for p in eval_points):
@@ -458,6 +494,17 @@ def run_checks(
     else:
         req_id_ok = requirement_count_ok
 
+    # Content quality: name/text must not be empty or only the id.
+    content_missing = [
+        norm_req_id(str(r.get("id") or "")) or f"idx{i}"
+        for i, r in enumerate(reqs)
+        if _req_content_blank(r)
+    ]
+    requirement_content_ok = len(content_missing) == 0 if reqs else False
+    if not requirement_content_ok:
+        requirement_count_ok = False
+        struct_req_ok = False
+
     cite_found = []
     for i, r in enumerate(reqs[:200]):
         cite = r.get("cite") or {}
@@ -475,12 +522,20 @@ def run_checks(
 
     api_cross = []
 
+    def _norm_cross(s: str) -> str:
+        t = re.sub(r"[\s\-_/·.,]+", "", str(s).strip().lower())
+        # Collapse common contract-method phrasing noise
+        t = t.replace("낙찰자결정", "").replace("낙찰자선정", "")
+        return t
+
     def cross(field: str, extracted: Any, api: Any) -> None:
         if extracted in (None, "") and api in (None, ""):
             return
         ok = True
         if extracted not in (None, "") and api not in (None, ""):
-            ok = str(extracted).strip()[:40] in str(api) or str(api).strip()[:40] in str(extracted)
+            a = str(extracted).strip()
+            b = str(api).strip()
+            ok = a[:40] in b or b[:40] in a or _norm_cross(a) in _norm_cross(b) or _norm_cross(b) in _norm_cross(a)
         api_cross.append(
             {"field": field, "extracted": str(extracted or ""), "api": str(api or ""), "ok": ok}
         )
@@ -491,6 +546,8 @@ def run_checks(
     cross("budget_eok", budget, notice.get("budget_eok"))
     joint = (analysis.get("business_card") or {}).get("consortium") or analysis.get("consortium_rule")
     cross("joint_method", joint, notice_joint_method(notice))
+    card_cm = (analysis.get("business_card") or {}).get("contract_method")
+    cross("contract_method", card_cm, notice.get("contract_method"))
 
     trunc = (analysis.get("model") or {}).get("truncation") or {}
     truncated = bool(trunc.get("truncated"))
@@ -502,6 +559,7 @@ def run_checks(
         or points_sum_ok is False
         or not table_ok
         or not cite_ok
+        or not requirement_content_ok
     )
     if gold and body_gate and not body_gate["pass"]:
         incomplete = True
@@ -510,6 +568,8 @@ def run_checks(
         "api_cross": api_cross,
         "points_sum_ok": points_sum_ok,
         "requirement_count_ok": requirement_count_ok,
+        "requirement_content_ok": requirement_content_ok,
+        "requirement_content_missing": content_missing[:40],
         "req_id_ok": req_id_ok,
         "req_id_missing": id_missing,
         "req_id_extra": id_extra,
