@@ -125,6 +125,7 @@ export type RfpAnalysisBody = {
       questions?: string[];
       decisions?: string[];
       participation?: string[];
+      needs_confirm?: string[];
       source?: string;
     };
   };
@@ -137,6 +138,7 @@ export type RfpAnalysisBody = {
     grade_scale?: { max_points?: number; grades?: number[] }[];
   };
   defects?: { kind?: string; summary?: string }[];
+  disqualify_rules?: { summary?: string; cite?: RfpCite }[];
   award_method?: string;
   close_at?: string;
   consortium_rule?: string;
@@ -222,10 +224,20 @@ export type NoticeListItem = {
   payload?: NoticePayload | null;
 };
 
+export type StrategyReview = {
+  status?: "draft" | "confirmed" | string;
+  confirmer?: string | null;
+  confirmed_at?: string | null;
+  cleared_needs?: string[];
+  notes?: string | null;
+  updated_at?: string | null;
+};
+
 export type NoticeDetail = NoticeListItem & {
   updated_at?: string | null;
   rfp_summary?: RfpSummary | null;
   rfp_analysis?: RfpAnalysisRecord | null;
+  strategy_review?: StrategyReview | null;
 };
 
 export type NoticeListQuery = {

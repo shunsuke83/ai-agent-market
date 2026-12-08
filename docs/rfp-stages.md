@@ -8,8 +8,8 @@
 | 1 구조화 추출 | Stage 1 | 관문 통과 | 수동 재분석 후 KOMERI/DSU 배포 `status=ok` |
 | 2 계산·시장 | Stage 2 | 보완 | KOMERI `komeri_sim_ok=true`(정량 이름 보정). DSU 배점 90 |
 | 3 회사 자료 | Stage 4 track_record | 보완 | eligibility·기간·분야. CI `TRACK_RECORD_LEDGER` 미설정 |
-| 4 전략 초안 | Stage 3 `draft` | 초안 | 여섯 블록+`source` 코드 생성(프로필→모델 금지) |
-| 5 운영 | 없음 | 시작 전 | |
+| 4 전략 초안 | Stage 3 `draft` | 초안 | 여섯 블록+`needs_confirm`+`source`(프로필→모델 금지) |
+| 5 운영 | D1 decisions·strategy_reviews | 1차 | 확정 UI·JSON/인쇄·사후검증 API. 정정 재분석·비용은 체크리스트 |
 
 ## 저녁 collect 확인 (2026-12-07 schedule)
 
@@ -57,6 +57,20 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47953815256 (`he
 **1→2 관문: 통과** — 구조(요구·평가·배점)와 `status=ok`가 예시 2건 모두 배포 API에서 확인됨.
 
 로컬 `--no-llm`·UI 계약: `collector/tests/test_rfp_ui_contract.py` (추출 완료/미완, draft 6블록, 골드 스모크). CI secret `TRACK_RECORD_LEDGER`는 여전히 비어 있음(사람 설정).
+
+## Stage 5 운영 체크리스트 (2026-12-08)
+
+| 항목 | 상태 | 메모 |
+|------|------|------|
+| 전략 검토·확정 UI | 반영 | `StrategyOpsPanel` — 확인 필요 잔여 시 확정 409 |
+| JSON·인쇄(PDF) 내보내기 | 반영 | 내부 상세. PDF는 브라우저 인쇄 |
+| D1 `strategy_reviews` | 반영 | migration `0004` + `/api/strategy-reviews/<id>` |
+| D1 `decisions` 연결 | 반영 | `/api/decisions` GET/POST · 내부 사후검증 폼 |
+| 실격·무효 체크리스트+인용 | 반영 | `disqualify_rules` 표시(인용 없으면 경고) |
+| 정정 공고·발주처 답변 재분석 | 미완 | 운영 절차: `--refresh` 또는 `rfp_bids` 수동 collect |
+| 비용 점검 | 미완 | 토큰·모델 변경 시 기준 세트 재실행 기록 |
+| `TRACK_RECORD_LEDGER` secret | 사람 | 값 채팅 금지 |
+| 예시 페이지 공개 범위 | 사람 | |
 
 ## 실적 원장
 

@@ -106,6 +106,22 @@ def build_strategy_draft(
     if scored.get("engagement"):
         participation.append(f"사업유형 분류: {scored['engagement']}")
 
+    # Human gates (plan stage 5): cannot confirm while any remain unchecked.
+    needs_confirm: list[str] = list(decisions)
+    if track.get("status") != "pass":
+        needs_confirm.append("실적증명서·원장 금액·기간·분야 사람 확인")
+    if any("특허" in str(x) for x in (card.get("eligibility") or [])):
+        needs_confirm.append("특허 건수·등록번호 사람 확인")
+    needs_confirm.append("신용등급·유효기간 사람 확인")
+    # de-dupe preserve order
+    seen: set[str] = set()
+    needs_uniq: list[str] = []
+    for n in needs_confirm:
+        if n in seen:
+            continue
+        seen.add(n)
+        needs_uniq.append(n)
+
     return {
         "intent": intent[:8],
         "win_themes": win_themes[:8],
@@ -113,5 +129,6 @@ def build_strategy_draft(
         "questions": questions[:14],
         "decisions": decisions[:8],
         "participation": participation[:6],
+        "needs_confirm": needs_uniq[:12],
         "source": "code",  # structured RFP only; profile never sent to a model here
     }

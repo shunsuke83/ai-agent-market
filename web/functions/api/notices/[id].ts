@@ -60,6 +60,36 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     rfp_analysis = null;
   }
 
+  let strategy_review: unknown = null;
+  try {
+    const srow = await context.env.DB.prepare(
+      `SELECT status, confirmer, confirmed_at, cleared_needs_json, notes, updated_at
+       FROM strategy_reviews WHERE bid_no = ? AND bid_ord = ?`
+    )
+      .bind(bidNo, bidOrd)
+      .first();
+    if (srow) {
+      let cleared: unknown[] = [];
+      try {
+        cleared = srow.cleared_needs_json
+          ? (JSON.parse(String(srow.cleared_needs_json)) as unknown[])
+          : [];
+      } catch {
+        cleared = [];
+      }
+      strategy_review = {
+        status: srow.status,
+        confirmer: srow.confirmer,
+        confirmed_at: srow.confirmed_at,
+        cleared_needs: cleared,
+        notes: srow.notes,
+        updated_at: srow.updated_at,
+      };
+    }
+  } catch {
+    strategy_review = null;
+  }
+
   return json({
     ...row,
     soft_excluded: !!row.soft_excluded,
@@ -68,6 +98,7 @@ export const onRequestGet: PagesFunction<Env> = async (context) => {
     payload,
     rfp_summary: rfp_summary ?? null,
     rfp_analysis,
+    strategy_review,
     id: `${row.bid_no}-${row.bid_ord}`,
   });
 };

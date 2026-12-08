@@ -15,6 +15,7 @@ import {
 } from "@genonai/admin-design-system";
 import AsyncView from "../components/AsyncView";
 import FitBadge, { fitLabel } from "../components/FitBadge";
+import StrategyOpsPanel from "../components/StrategyOpsPanel";
 import {
   dataClient,
   type FitVerdict,
@@ -377,10 +378,17 @@ function checkBadge(ok: boolean | null | undefined, label: string): ReactNode {
   return <Badge>{label}</Badge>;
 }
 
-function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
+function RfpAnalysisCard({
+  record,
+  notice,
+}: {
+  record: RfpAnalysisRecord;
+  notice: NoticeDetail;
+}) {
   const a = record.analysis;
   if (!a) return null;
   const checks = record.checks ?? a.checks;
+  const disqualify = a.disqualify_rules ?? [];
   const card = a.business_card;
   const reqs = a.requirements ?? [];
   const evalItems = a.evaluation?.items ?? [];
@@ -620,33 +628,11 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
               </Alert>
             ) : null}
             {a.company_strategy.draft ? (
-              <div style={{ display: "grid", gap: 10 }}>
-                {(
-                  [
-                    ["intent", "발주처 의도"],
-                    ["win_themes", "승부 테마"],
-                    ["risks", "리스크"],
-                    ["questions", "발주처 질의"],
-                    ["decisions", "결정 필요"],
-                    ["participation", "공동수급·하도급"],
-                  ] as const
-                ).map(([key, label]) => {
-                  const rows = a.company_strategy?.draft?.[key] ?? [];
-                  if (!rows.length) return null;
-                  return (
-                    <div key={key}>
-                      <Text as="h4" variant="heading">
-                        {label}
-                      </Text>
-                      <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
-                        {rows.map((line, i) => (
-                          <li key={i}>{line}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  );
-                })}
-              </div>
+              <StrategyOpsPanel
+                notice={notice}
+                analysis={a}
+                review={notice.strategy_review}
+              />
             ) : null}
             {a.company_strategy.focus?.length ? (
               <ul style={{ margin: 0, paddingLeft: 18 }}>
@@ -676,38 +662,34 @@ function RfpAnalysisCard({ record }: { record: RfpAnalysisRecord }) {
             <Text variant="muted">회사 프로필·원장은 모델 입력에 넣지 않습니다. 내부 전용.</Text>
           </div>
         ) : a.company_strategy?.draft ? (
-          <div style={{ display: "grid", gap: 8 }}>
-            <Text as="h3" variant="heading">
-              전략 초안
-            </Text>
-            {(
-              [
-                ["intent", "발주처 의도"],
-                ["win_themes", "승부 테마"],
-                ["risks", "리스크"],
-                ["questions", "발주처 질의"],
-                ["decisions", "결정 필요"],
-                ["participation", "공동수급·하도급"],
-              ] as const
-            ).map(([key, label]) => {
-              const rows = a.company_strategy?.draft?.[key] ?? [];
-              if (!rows.length) return null;
-              return (
-                <div key={key}>
-                  <Text as="h4" variant="heading">
-                    {label}
-                  </Text>
-                  <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
-                    {rows.map((line, i) => (
-                      <li key={i}>{line}</li>
-                    ))}
-                  </ul>
-                </div>
-              );
-            })}
-          </div>
+          <StrategyOpsPanel notice={notice} analysis={a} review={notice.strategy_review} />
         ) : a.company_strategy && a.company_strategy.profile_present === false ? (
           <Text variant="muted">회사 프로필 없음 — 적합도 판정 생략. 전략 초안만 구조화 결과로 작성.</Text>
+        ) : null}
+
+        {disqualify.length ? (
+          <div style={{ display: "grid", gap: 8 }}>
+            <Text as="h3" variant="heading">
+              실격·무효 체크리스트
+            </Text>
+            <ul style={{ margin: 0, paddingLeft: 18 }}>
+              {disqualify.map((d, i) => (
+                <li key={i}>
+                  {d.summary}
+                  {d.cite?.quote ? (
+                    <Text as="div" variant="muted">
+                      인용: {d.cite.quote}
+                      {d.cite.source_file ? ` (${d.cite.source_file})` : ""}
+                    </Text>
+                  ) : (
+                    <Text as="div" variant="muted">
+                      원문 인용 없음 — 확정 전 원문 확인
+                    </Text>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
         ) : null}
 
         {reqs.length ? (
@@ -825,7 +807,9 @@ export default function BidDetailPage() {
               </div>
             </Card>
             {rfp ? <RfpSummaryCard summary={rfp} /> : null}
-            {n.rfp_analysis?.analysis ? <RfpAnalysisCard record={n.rfp_analysis} /> : null}
+            {n.rfp_analysis?.analysis ? (
+              <RfpAnalysisCard record={n.rfp_analysis} notice={n} />
+            ) : null}
             <BidderTable notice={n} />
           </DetailPageLayout>
         );

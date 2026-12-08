@@ -25,9 +25,18 @@ def test_status_label_contract() -> None:
     assert rfp_status_label("incomplete") == "추출 미완"
     page = (ROOT / "web/src/pages/BidDetailPage.tsx").read_text(encoding="utf-8")
     assert 'record.status === "ok" ? "추출 완료" : "추출 미완"' in page
-    assert "발주처 의도" in page
-    assert "승부 테마" in page
-    assert "공동수급·하도급" in page
+    assert "StrategyOpsPanel" in page
+    assert "실격·무효 체크리스트" in page
+    ops = (ROOT / "web/src/components/StrategyOpsPanel.tsx").read_text(encoding="utf-8")
+    assert "발주처 의도" in ops
+    assert "승부 테마" in ops
+    assert "공동수급·하도급" in ops
+    assert "JSON 내보내기" in ops
+    assert "확인 필요" in ops
+    assert "전략 확정" in ops
+    assert "needs_confirm_remaining" in (
+        ROOT / "web/functions/api/strategy-reviews/[id].ts"
+    ).read_text(encoding="utf-8")
 
 
 def test_draft_six_blocks_always_present() -> None:
@@ -41,9 +50,13 @@ def test_draft_six_blocks_always_present() -> None:
     draft = build_strategy_draft(notice, analysis)
     for key in DRAFT_BLOCKS:
         assert key in draft
+    assert "needs_confirm" in draft
+    assert draft["needs_confirm"]
+    assert any("신용등급" in x for x in draft["needs_confirm"])
     attach_company_strategy(analysis, notice, ROOT, profile=None)
     for key in DRAFT_BLOCKS:
         assert key in (analysis["company_strategy"].get("draft") or {})
+    assert (analysis["company_strategy"].get("draft") or {}).get("needs_confirm")
 
 
 @pytest.mark.skipif(

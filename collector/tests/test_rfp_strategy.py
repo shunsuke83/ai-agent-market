@@ -14,7 +14,15 @@ def test_no_profile_marks_absent() -> None:
     attach_company_strategy(analysis, {"bid_no": "X", "bid_ord": "000"}, ROOT, profile=None)
     assert analysis["company_strategy"]["profile_present"] is False
     draft = analysis["company_strategy"].get("draft") or {}
-    assert set(draft) >= {"intent", "win_themes", "risks", "questions", "decisions", "participation"}
+    assert set(draft) >= {
+        "intent",
+        "win_themes",
+        "risks",
+        "questions",
+        "decisions",
+        "participation",
+        "needs_confirm",
+    }
 
 
 def test_profile_attaches_verdict_and_focus() -> None:

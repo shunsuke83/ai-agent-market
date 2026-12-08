@@ -1,5 +1,6 @@
 import type {
   DataClient,
+  DecisionsPayload,
   NoticeDetail,
   NoticeListItem,
   NoticeListQuery,
@@ -83,6 +84,12 @@ export const internalClient: DataClient = {
   getBidders: async () => null,
   getAgencies: async () => null as null,
   getConsortium: async () => null,
-  getDecisions: async () => null,
+  async getDecisions(): Promise<DecisionsPayload | null> {
+    try {
+      return await api<DecisionsPayload>("/api/decisions");
+    } catch {
+      return null;
+    }
+  },
   getReports: async () => null,
 };
