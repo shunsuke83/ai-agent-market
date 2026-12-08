@@ -1223,7 +1223,12 @@ def build_parser() -> argparse.ArgumentParser:
         "analyze-rfp",
         help="Structured RFP analysis (schema v1) + checks → data/rfp_analysis/",
     )
-    ar.add_argument("--limit", type=int, default=8, help="Max notices when --bid omitted (gold then GO)")
+    ar.add_argument(
+        "--limit",
+        type=int,
+        default=8,
+        help="Max notices when --bid omitted (GOLD→GO→REVIEW≥80; NO-GO skipped)",
+    )
     ar.add_argument("--no-llm", action="store_true", help="Heuristic only (no Gemini)")
     ar.add_argument(
         "--refresh",

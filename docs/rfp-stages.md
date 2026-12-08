@@ -171,6 +171,20 @@ Get-Content -Raw collector/config/track_record_ledger.local.json | gh secret set
 - `COMPANY_PROFILE`과 원장 혼재
 - 예시 `ex-001`을 실데이터인 척 secret에 넣기
 
+## RFP 분석 on/off (2026-12-08)
+
+저녁 `analyze-rfp`가 **돌릴지 말지**의 기준. `--limit`은 그 후보 중 당일 건수일 뿐.
+
+| 적합도 | RFP 분석 |
+|--------|----------|
+| **GO** (참여) | 함 (열린 공고·첨부 있으면 전원 후보) |
+| **REVIEW** (검토) | **score ≥ 80** 이면 함 |
+| **NO-GO** | 안 함 (`rfp_bids` / `--bid`만 예외) |
+
+채움 순서: GOLD → GO(점수↓) → REVIEW≥80(점수↓). 상수 `ANALYZE_REVIEW_MIN_SCORE` in `rfp_analyze.py`.
+
+분석이 **끝난** 공고 상세는 DSU-AX처럼 요구·평가·체크 배지·`company_strategy.draft`가 보인다. 미분석 건은 요약·적합도만.
+
 ## False GO 차단 · RFP 직접 판정 (2026-12-08)
 
 RFP/공고에 **문자로 있는 치명 신호**는 코드가 잡아 GO를 막는다. 회사 보유·견적·가정 원가는 미확인으로 남긴다.

@@ -670,17 +670,29 @@ def _has_attachments(n: dict[str, Any]) -> bool:
     return bool(payload.get("notice_files") or n.get("notice_files"))
 
 
+# RFP analysis on/off: GO = always candidate; REVIEW only if score >= this; NO-GO = never (unless --bid).
+ANALYZE_REVIEW_MIN_SCORE = 80
+
+
 def _select_analyze_targets(
     notices: list[dict[str, Any]],
     *,
     limit: int,
     repo_root: Path,
 ) -> list[dict[str, Any]]:
+    """Pick notices for analyze-rfp.
+
+    On/off policy (not the nightly --limit itself):
+    - GO: yes (all open + attachments)
+    - REVIEW: yes only when score >= ANALYZE_REVIEW_MIN_SCORE (80)
+    - NO-GO: no
+    Fill order within limit: GOLD → GO (score desc) → REVIEW≥80 (score desc) → OPEN (no profile).
+    """
     from datetime import datetime
 
     from .classify import load_keywords
     from .gonogo import load_profile
-    from .gonogo_policy import score_policy
+    from .gonogo_policy import GO, NO_GO, REVIEW, score_policy
     from .render import KST
     from .rfp import load_summaries
 
@@ -688,19 +700,18 @@ def _select_analyze_targets(
     targets: list[dict[str, Any]] = []
     seen: set[str] = set()
 
-    def add(n: dict[str, Any]) -> None:
+    def add(n: dict[str, Any]) -> bool:
+        """Return True if limit reached after add."""
         nid = _notice_id(n)
         if nid in seen:
-            return
+            return bool(limit and len(targets) >= limit)
         seen.add(nid)
         targets.append(n)
+        return bool(limit and len(targets) >= limit)
 
     for eid in GOLD:
-        if eid in by_id:
-            add(by_id[eid])
-
-    if limit and len(targets) >= limit:
-        return targets[:limit]
+        if eid in by_id and add(by_id[eid]):
+            return targets[:limit]
 
     rules = load_keywords()
     profile = load_profile()
@@ -708,7 +719,10 @@ def _select_analyze_targets(
     now = datetime.now(KST)
     now_s = now.strftime("%Y-%m-%d %H:%M")
 
-    scored: list[tuple[str, float, dict[str, Any]]] = []
+    go_rows: list[tuple[float, dict[str, Any]]] = []
+    review_rows: list[tuple[float, dict[str, Any]]] = []
+    open_rows: list[tuple[float, dict[str, Any]]] = []
+
     for n in notices:
         if not n.get("bid_no") or not _has_attachments(n):
             continue
@@ -723,15 +737,29 @@ def _select_analyze_targets(
             score = float(s.get("score") or 0)
         else:
             verdict, score = "OPEN", 0.0
-        if verdict in ("GO", "REVIEW", "OPEN"):
-            scored.append((verdict, score, n))
+        if verdict == NO_GO:
+            continue
+        if verdict == GO:
+            go_rows.append((score, n))
+        elif verdict == REVIEW and score >= ANALYZE_REVIEW_MIN_SCORE:
+            review_rows.append((score, n))
+        elif verdict == "OPEN":
+            open_rows.append((score, n))
+        # REVIEW below threshold: skip (analysis off)
 
-    order = {"GO": 0, "REVIEW": 1, "OPEN": 2}
-    scored.sort(key=lambda t: (order.get(t[0], 9), -t[1]))
-    for _, _, n in scored:
-        add(n)
-        if limit and len(targets) >= limit:
-            break
+    go_rows.sort(key=lambda t: -t[0])
+    review_rows.sort(key=lambda t: -t[0])
+    open_rows.sort(key=lambda t: -t[0])
+
+    for _, n in go_rows:
+        if add(n):
+            return targets[:limit]
+    for _, n in review_rows:
+        if add(n):
+            return targets[:limit]
+    for _, n in open_rows:
+        if add(n):
+            return targets[:limit]
     return targets[:limit] if limit else targets
 
 

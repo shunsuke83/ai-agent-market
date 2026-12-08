@@ -836,7 +836,12 @@ export default function BidDetailPage() {
                   const rec = IS_INTERNAL ? n.rfp_analysis : publicRfpRecord(n.rfp_analysis);
                   return rec?.analysis ? <RfpAnalysisCard record={rec} notice={n} /> : null;
                 })()
-              : null}
+              : rfp && IS_INTERNAL ? (
+                  <Text variant="muted">
+                    RFP 구조화 분석 없음 — 참여(GO) 또는 검토(REVIEW) 80점 이상이면 저녁 collect에서
+                    분석됩니다. 수동은 Actions `rfp_bids`.
+                  </Text>
+                ) : null}
             <BidderTable notice={n} />
           </DetailPageLayout>
         );
