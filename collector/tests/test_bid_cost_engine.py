@@ -41,17 +41,35 @@ def test_cost_table_three_scenarios() -> None:
     assert cost["designated_million_ex_vat"] > 0
     ids = {s["id"] for s in cost["scenarios"]}
     assert ids == {"optimistic", "base", "pessimistic"}
+    residual = next(x for x in cost["line_items"] if x["id"] == "assumed_sw_residual")
+    assert "파트너" in residual["label"]
 
 
-def test_dual_supplier_conditional_unmet() -> None:
+def test_cost_residual_label_without_designated() -> None:
+    notice = {"budget_eok": 8.0, "title": "AX", "org": "DSU"}
+    cost = build_cost_table(notice, {"evaluation": {}, "defects": []}, body="직접생산 1468")
+    residual = next(x for x in cost["line_items"] if x["id"] == "assumed_sw_residual")
+    assert residual["label"] == "가정 외주·SW(미분해)"
+    assert "파트너" not in residual["label"]
+
+
+def test_dual_callbot_includes_0036_and_partner() -> None:
     scored = {
         "verdict": GO,
         "reasons": ["솔루션"],
         "gates": [("자격", "미확인", "업종 0036(정보통신공사업) — 나라장터 등록 미확인")],
+        "solution": "GenOS",
     }
     risk = {
         "stops": [],
-        "reviews": ["정보통신공사업(0036) 등록 요구 — 미확인 시 입찰 불가", "적격선 85점 — 등급 시뮬 불가, GO 보류"],
+        "reviews": [
+            "정보통신공사업(0036) 등록 요구 — 미확인 시 입찰 불가",
+            "적격선 85점 — 등급 시뮬 불가, GO 보류",
+        ],
+        "flags": [
+            {"id": "info_comm_0036", "severity": "review", "detail": "0036"},
+            {"id": "designated_spend", "severity": "review", "detail": "지정 15%"},
+        ],
         "designated_eok": 1.5,
     }
     cost = {
@@ -59,26 +77,100 @@ def test_dual_supplier_conditional_unmet() -> None:
         "designated_eok": 1.5,
         "min_gross_margin_pct": 0.1,
         "mm_cap_for_reopen": 18.0,
-        "scenarios": [{"id": "base", "gross_million": -10.0}],
+        "revenue_million_at_budget": 728.0,
+        "assumption_infeasible": False,
+        "scenarios": [{"id": "base", "gross_million": -10.0, "revenue_million_at_budget": 728.0}],
     }
-    dual = build_dual_participation(scored, risk, cost)
+    dual = build_dual_participation(
+        scored,
+        risk,
+        cost,
+        notice={"budget_eok": 8.01, "title": "AI 콜봇"},
+        analysis={"evaluation": {"pass_score": 85}},
+        body="콜봇 LLM 응답시간",
+    )
     assert dual["prime"]["verdict"] == NO_GO
     assert dual["supplier"]["verdict"] == CONDITIONAL_GO
-    assert len(dual["supplier"]["conditions"]) >= 5
+    ids = {c["id"] for c in dual["prime"]["conditions"]}
+    assert "info_comm_0036" in ids or any("0036" in c["label"] for c in dual["prime"]["conditions"])
+    assert "partner_quotes" in ids
+    assert "pass_wall" in ids
+    assert "staffing_cap" in ids
     assert all(c["status"] == "unmet" for c in dual["supplier"]["conditions"])
-    assert len(dual["prime"]["conditions"]) >= 5
+    perf = next(c for c in dual["supplier"]["conditions"] if c["id"] == "perf_evidence")
+    assert "콜봇" in perf["label"] or "LLM" in perf["label"]
+
+
+def test_dual_dsu_no_sample_0036() -> None:
+    scored = {
+        "verdict": REVIEW,
+        "reasons": ["솔루션 GenOS"],
+        "gates": [
+            ("자격", "미확인", "직접생산확인(정보시스템개발서비스), 업종 1468"),
+            ("실적 금액", "통과", "예산 이하"),
+        ],
+        "solution": "GenOS",
+    }
+    risk = {
+        "stops": [],
+        "reviews": [],
+        "flags": [],
+        "designated_eok": 0.0,
+    }
+    cost = {
+        "budget_eok": 8.0,
+        "designated_eok": 0.0,
+        "min_gross_margin_pct": 0.1,
+        "mm_cap_for_reopen": 18.0,
+        "revenue_million_at_budget": 727.0,
+        "scenarios": [{"id": "base", "gross_million": 50.0, "revenue_million_at_budget": 727.0}],
+    }
+    dual = build_dual_participation(
+        scored,
+        risk,
+        cost,
+        notice={"budget_eok": 8.0, "tech_rate": 90, "price_rate": 10, "title": "DSU-AX"},
+        analysis={
+            "evaluation": {"pass_score": None, "tech_price_ratio": {"tech": 90, "price": 10}},
+            "business_card": {"period": "12개월", "eligibility": ["직접생산", "1468"]},
+        },
+        track={"status": "pass", "summary": "요건 충족"},
+        body="RAG LLM 온톨로지 기반 AX",
+    )
+    ids = {c["id"] for c in dual["prime"]["conditions"]}
+    labels = " ".join(c["label"] for c in dual["prime"]["conditions"])
+    assert "info_comm_0036" not in ids
+    assert "0036" not in labels
+    assert "partner_quotes" not in ids
+    assert any("1468" in c["label"] or "직접생산" in c["label"] for c in dual["prime"]["conditions"])
+    assert "staffing_cap" in ids
+    assert "period_scope" in ids
+    perf = next(c for c in dual["supplier"]["conditions"] if c["id"] == "perf_evidence")
+    assert any(k in perf["label"] for k in ("RAG", "LLM", "온톨로지"))
 
 
 def test_review_report_banner() -> None:
     report = build_review_report(
-        {"budget_eok": 8.0, "title": "X", "org": "Y"},
-        {"evaluation": {}, "score_simulation": {}},
+        {"budget_eok": 8.0, "title": "X", "org": "Y", "tech_rate": 90, "price_rate": 10},
+        {
+            "evaluation": {"tech_price_ratio": {"tech": 90, "price": 10}},
+            "score_simulation": {},
+            "business_card": {"eligibility": ["업종 1468"]},
+        },
         body="선금 지급",
-        scored={"verdict": REVIEW, "reasons": [], "gates": []},
+        scored={
+            "verdict": REVIEW,
+            "reasons": [],
+            "gates": [("자격", "통과", "업종 1468")],
+        },
     )
     assert "견적 0" in (report.get("banner") or "")
     assert report["assumption_source"] == "default_v1"
+    assert report["condition_source"] == "rfp_signals"
     assert report["participation"]["supplier"]["verdict"] == CONDITIONAL_GO
+    assert any("공고 요약" in x for x in report["executive_summary"])
+    ids = {c["id"] for c in report["participation"]["prime"]["conditions"]}
+    assert "info_comm_0036" not in ids
 
 
 def test_golden_callbot_no_human_inputs() -> None:
@@ -165,7 +257,15 @@ def test_golden_callbot_no_human_inputs() -> None:
         assert strat.get("participation", {}).get("supplier", {}).get("verdict") == CONDITIONAL_GO
 
     assert report["assumption_source"] == "default_v1"
+    assert report["condition_source"] == "rfp_signals"
     assert report["quotes_received"] == 0
     assert len(report["cost"]["scenarios"]) == 3
     assert len(report["participation"]["supplier"]["conditions"]) >= 5
     assert report["participation"]["prime"]["verdict"] != GO
+    prime_ids = {c["id"] for c in report["participation"]["prime"]["conditions"]}
+    # Callbot-like body/gates should surface 0036 or partner when designated extracted
+    assert (
+        "info_comm_0036" in prime_ids
+        or any("0036" in c["label"] for c in report["participation"]["prime"]["conditions"])
+        or "partner_quotes" in prime_ids
+    )

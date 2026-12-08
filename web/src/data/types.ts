@@ -155,6 +155,7 @@ export type RfpAnalysisBody = {
       banner?: string;
       assumption_source?: string;
       quotes_received?: number;
+      condition_source?: string;
       executive_summary?: string[];
       cost?: {
         unit?: string;

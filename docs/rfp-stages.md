@@ -209,7 +209,9 @@ RFP/공고에 **문자로 있는 치명 신호**는 코드가 잡아 GO를 막�
 
 RFP + `default_v1` 임시 가정으로 원가 3시나리오·주관/공급사 이중 판정을 만든다. 견적·자격 secret 불필요. 출력: `company_strategy.review_report` / `participation`. 공급사는 `CONDITIONAL-GO` + 조건 전부 `unmet` 초안.
 
-- 코드: [`bid_cost_assumptions.py`](../collector/g2b/bid_cost_assumptions.py), [`bid_cost_engine.py`](../collector/g2b/bid_cost_engine.py)
+**조건·확인 목록은 콜봇 등 샘플 고정 체크리스트를 붙이지 않는다.** 자격·0036·지정대금·적격선·선금·실적·기간 등은 해당 공고의 게이트·리스크·분석 신호가 있을 때만 넣고, `condition_source: "rfp_signals"`로 표시한다. 원가 숫자는 가정, 조건 문구는 공고 근거.
+
+- 코드: [`bid_cost_assumptions.py`](../collector/g2b/bid_cost_assumptions.py), [`bid_cost_engine.py`](../collector/g2b/bid_cost_engine.py), [`rfp_strategy_draft.py`](../collector/g2b/rfp_strategy_draft.py)
 - 회귀: `collector/tests/test_bid_cost_engine.py`
 
 ## 로컬 스모크

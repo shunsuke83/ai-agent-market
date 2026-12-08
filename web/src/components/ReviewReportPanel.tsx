@@ -33,6 +33,9 @@ export default function ReviewReportPanel({ analysis }: Props) {
         {report.assumption_source ? (
           <Badge>{report.assumption_source}</Badge>
         ) : null}
+        {report.condition_source === "rfp_signals" ? (
+          <Badge>공고 근거 조건</Badge>
+        ) : null}
       </div>
 
       <Alert tone="warning" title="확정 원가 아님">
@@ -146,7 +149,7 @@ export default function ReviewReportPanel({ analysis }: Props) {
       {prime?.conditions?.length ? (
         <div>
           <Text as="h4" variant="heading">
-            주관 재판정 조건 (초안·미충족)
+            주관 재판정 조건 (공고 근거·미충족)
           </Text>
           <ol style={{ margin: "4px 0 0", paddingLeft: 22 }}>
             {prime.conditions.map((c) => (
@@ -162,7 +165,7 @@ export default function ReviewReportPanel({ analysis }: Props) {
       {supplier?.conditions?.length ? (
         <div>
           <Text as="h4" variant="heading">
-            공급사 CONDITIONAL 조건 (초안·미충족)
+            공급사 CONDITIONAL 조건 (공고 근거·미충족)
           </Text>
           <ol style={{ margin: "4px 0 0", paddingLeft: 22 }}>
             {supplier.conditions.map((c) => (

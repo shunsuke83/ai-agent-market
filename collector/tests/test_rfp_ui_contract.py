@@ -57,11 +57,45 @@ def test_draft_six_blocks_always_present() -> None:
         assert key in draft
     assert "needs_confirm" in draft
     assert draft["needs_confirm"]
-    assert any("신용등급" in x for x in draft["needs_confirm"])
+    # Credit confirm only when RFP signals credit — absent here.
+    assert not any("신용등급" in x for x in draft["needs_confirm"])
     attach_company_strategy(analysis, notice, ROOT, profile=None)
     for key in DRAFT_BLOCKS:
         assert key in (analysis["company_strategy"].get("draft") or {})
     assert (analysis["company_strategy"].get("draft") or {}).get("needs_confirm")
+
+
+def test_draft_needs_confirm_from_rfp_signals() -> None:
+    notice = {
+        "bid_no": "Y",
+        "bid_ord": "000",
+        "title": "신용평가 포함",
+        "org": "기관",
+        "tech_rate": 90,
+        "price_rate": 10,
+    }
+    analysis = {
+        "evaluation": {"pass_score": 85, "tech_price_ratio": {"tech": 90, "price": 10}},
+        "business_card": {
+            "eligibility": ["신용평가등급 BBB 이상", "특허 3건"],
+            "period": "10개월",
+        },
+        "requirements": [],
+        "defects": [],
+        "checks": {},
+    }
+    scored = {
+        "gates": [("자격", "미확인", "직접생산확인, 업종 1468")],
+        "engagement": "build",
+    }
+    draft = build_strategy_draft(notice, analysis, scored=scored, track={"status": "unknown", "summary": "미검증"})
+    assert any("신용등급" in x for x in draft["needs_confirm"])
+    assert any("특허" in x for x in draft["needs_confirm"])
+    assert any("1468" in x or "직접생산" in x for x in draft["needs_confirm"])
+    assert any("기술:가격" in x for x in draft["intent"])
+    assert any("적격선" in x for x in draft["intent"])
+    assert any("사업기간" in x for x in draft["intent"])
+    assert not any("0036" in x for x in draft["needs_confirm"])
 
 
 @pytest.mark.skipif(

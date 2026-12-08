@@ -136,7 +136,7 @@ def build_company_strategy(
     from .bid_cost_engine import build_review_report
 
     review_report = build_review_report(
-        notice, analysis, body=body, scored=scored, risk=risk
+        notice, analysis, body=body, scored=scored, risk=risk, track=track
     )
     prime = (review_report.get("participation") or {}).get("prime") or {}
     # List/detail verdict follows prime (주관) path from dual participation.
