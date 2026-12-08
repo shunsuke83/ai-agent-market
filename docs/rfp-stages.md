@@ -187,11 +187,18 @@ RFP/공고에 **문자로 있는 치명 신호**는 코드가 잡아 GO를 막�
 
 회귀: `collector/tests/test_rfp_risk_gates.py`. 장학콜봇 `R26BK01878193-000` 재분석 시 strategy verdict ≠ GO.
 
+## 클로드급 검토 초안 (사람 선행 입력 없음)
+
+RFP + `default_v1` 임시 가정으로 원가 3시나리오·주관/공급사 이중 판정을 만든다. 견적·자격 secret 불필요. 출력: `company_strategy.review_report` / `participation`. 공급사는 `CONDITIONAL-GO` + 조건 전부 `unmet` 초안.
+
+- 코드: [`bid_cost_assumptions.py`](../collector/g2b/bid_cost_assumptions.py), [`bid_cost_engine.py`](../collector/g2b/bid_cost_engine.py)
+- 회귀: `collector/tests/test_bid_cost_engine.py`
+
 ## 로컬 스모크
 
 ```bash
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
 PYTHONPATH=collector python -m g2b.collect rfp-cost-check --write
 PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
-PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py collector/tests/test_rfp_risk_gates.py -q
+PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py collector/tests/test_rfp_risk_gates.py collector/tests/test_bid_cost_engine.py -q
 ```

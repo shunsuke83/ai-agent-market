@@ -15,6 +15,7 @@ import {
 } from "@genonai/admin-design-system";
 import AsyncView from "../components/AsyncView";
 import FitBadge, { fitLabel } from "../components/FitBadge";
+import ReviewReportPanel from "../components/ReviewReportPanel";
 import StrategyOpsPanel from "../components/StrategyOpsPanel";
 import { IS_INTERNAL } from "../config";
 import {
@@ -636,6 +637,7 @@ function RfpAnalysisCard({
                   {a.company_strategy.track_record.own_customer ? " · 기존 고객 기관" : ""}
                 </Alert>
               ) : null}
+              {a.company_strategy.review_report ? <ReviewReportPanel analysis={a} /> : null}
               {a.company_strategy.draft ? (
                 <StrategyOpsPanel
                   notice={notice}
@@ -670,8 +672,16 @@ function RfpAnalysisCard({
               ) : null}
               <Text variant="muted">회사 프로필·원장은 모델 입력에 넣지 않습니다. 내부 전용.</Text>
             </div>
-          ) : a.company_strategy?.draft ? (
-            <StrategyOpsPanel notice={notice} analysis={a} review={notice.strategy_review} />
+          ) : a.company_strategy?.review_report || a.company_strategy?.draft ? (
+            <div style={{ display: "grid", gap: 8 }}>
+              {a.company_strategy.review_report ? <ReviewReportPanel analysis={a} /> : null}
+              {a.company_strategy.draft ? (
+                <StrategyOpsPanel notice={notice} analysis={a} review={notice.strategy_review} />
+              ) : null}
+              {a.company_strategy.profile_present === false ? (
+                <Text variant="muted">회사 프로필 없음 — 적합도 판정 생략. 검토 초안·전략은 구조화 결과로 작성.</Text>
+              ) : null}
+            </div>
           ) : a.company_strategy && a.company_strategy.profile_present === false ? (
             <Text variant="muted">회사 프로필 없음 — 적합도 판정 생략. 전략 초안만 구조화 결과로 작성.</Text>
           ) : null

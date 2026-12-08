@@ -133,6 +133,24 @@ def build_company_strategy(
                 merged.append(line)
         draft["risks"] = merged[:12]
 
+    from .bid_cost_engine import build_review_report
+
+    review_report = build_review_report(
+        notice, analysis, body=body, scored=scored, risk=risk
+    )
+    prime = (review_report.get("participation") or {}).get("prime") or {}
+    # List/detail verdict follows prime (주관) path from dual participation.
+    prime_verdict = prime.get("verdict") or scored.get("verdict")
+    if prime_verdict != scored.get("verdict"):
+        scored = dict(scored)
+        scored["verdict"] = prime_verdict
+        scored["verdict_capped"] = True
+        reasons = list(scored.get("reasons") or [])
+        for r in prime.get("reasons") or []:
+            if r not in reasons:
+                reasons.insert(0, r)
+        scored["reasons"] = reasons[:12]
+
     # Public-safe fields only — no raw profile YAML, no credit numbers beyond gate text.
     return {
         "layer": "B",
@@ -156,6 +174,8 @@ def build_company_strategy(
             "reviews": risk.get("reviews") or [],
             "flags": risk.get("flags") or [],
         },
+        "review_report": review_report,
+        "participation": review_report.get("participation"),
     }
 
 
@@ -174,11 +194,32 @@ def attach_company_strategy(
         analysis["checks"] = checks
     else:
         from .rfp_strategy_draft import build_strategy_draft
+        from .bid_cost_engine import build_review_report
+        from .rfp_risk_gates import evaluate_rfp_risk_gates
+        from pathlib import Path
 
+        body = ""
+        try:
+            nid = f"{notice.get('bid_no')}-{notice.get('bid_ord') or '000'}"
+            combined = Path(repo_root) / "data" / "rfp_docs" / nid / "combined.md"
+            if combined.is_file():
+                body = combined.read_text(encoding="utf-8", errors="replace")[:200_000]
+        except OSError:
+            body = ""
+        risk = evaluate_rfp_risk_gates(notice, analysis, body=body)
+        review_report = build_review_report(notice, analysis, body=body, scored=None, risk=risk)
         analysis["company_strategy"] = {
             "layer": "B",
             "profile_present": False,
             "focus": [],
             "draft": build_strategy_draft(notice, analysis),
+            "verdict": (review_report.get("participation") or {}).get("prime", {}).get("verdict"),
+            "review_report": review_report,
+            "participation": review_report.get("participation"),
+            "rfp_risk_gates": {
+                "stops": risk.get("stops") or [],
+                "reviews": risk.get("reviews") or [],
+                "flags": risk.get("flags") or [],
+            },
         }
     return analysis

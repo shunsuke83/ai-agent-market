@@ -134,6 +134,59 @@ export type RfpAnalysisBody = {
       reviews?: string[];
       flags?: { id?: string; severity?: string; detail?: string }[];
     };
+    participation?: {
+      prime?: {
+        verdict?: string;
+        label?: string;
+        reasons?: string[];
+        reopen_note?: string;
+        conditions?: { id?: string; label?: string; status?: string }[];
+        gross_note?: string | null;
+      };
+      supplier?: {
+        verdict?: string;
+        label?: string;
+        reasons?: string[];
+        conditions?: { id?: string; label?: string; status?: string }[];
+        note?: string;
+      };
+    };
+    review_report?: {
+      banner?: string;
+      assumption_source?: string;
+      quotes_received?: number;
+      executive_summary?: string[];
+      cost?: {
+        unit?: string;
+        vat?: string;
+        quotes_received?: number;
+        assumption_source?: string;
+        revenue_million_at_budget?: number;
+        designated_million_ex_vat?: number;
+        line_items?: {
+          id?: string;
+          label?: string;
+          nature?: string;
+          assumption?: boolean;
+          basis?: string;
+          optimistic?: number;
+          base?: number;
+          pessimistic?: number;
+        }[];
+        scenarios?: {
+          id?: string;
+          label?: string;
+          cost_million?: number;
+          revenue_million_at_budget?: number;
+          gross_million?: number | null;
+          gross_margin?: number | null;
+          mm?: number;
+          labor_rate?: number;
+        }[];
+      };
+      risks?: string[];
+      source?: string;
+    };
   };
   requirements?: RfpRequirement[];
   evaluation?: {
