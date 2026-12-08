@@ -7,9 +7,9 @@
 | 0 기반 | Stage 0 | 코드 완료 | 원격 D1 `0003` 적용. 저녁 collect `0a95076f` 성공 |
 | 1 구조화 추출 | Stage 1 | 관문 통과 | 수동 재분석 후 KOMERI/DSU 배포 `status=ok` |
 | 2 계산·시장 | Stage 2 | 보완 | KOMERI `komeri_sim_ok=true`(정량 이름 보정). DSU 배점 90 |
-| 3 회사 자료 | Stage 4 track_record | 보완 | eligibility·기간·분야. CI `TRACK_RECORD_LEDGER` 미설정 |
+| 3 회사 자료 | Stage 4 track_record | 보완 | eligibility·기간·분야. CI `rfp-ledger-check` 경고 |
 | 4 전략 초안 | Stage 3 `draft` | 초안 | 여섯 블록+`needs_confirm`+`source`(프로필→모델 금지) |
-| 5 운영 | D1 decisions·strategy_reviews | 2차 | 확정 UI·재분석 입력(`rfp_refresh`/`rfp_force`)·비용 기준선 |
+| 5 운영 | D1 decisions·strategy_reviews | 3차 | 공개범위 기본정책·원장 점검·재분석/비용 |
 
 ## 저녁 collect 확인 (2026-12-07 schedule)
 
@@ -56,7 +56,7 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47953815256 (`he
 
 **1→2 관문: 통과** — 구조(요구·평가·배점)와 `status=ok`가 예시 2건 모두 배포 API에서 확인됨.
 
-로컬 `--no-llm`·UI 계약: `collector/tests/test_rfp_ui_contract.py` (추출 완료/미완, draft 6블록, 골드 스모크). CI secret `TRACK_RECORD_LEDGER`는 여전히 비어 있음(사람 설정).
+로컬 `--no-llm`·UI 계약: `collector/tests/test_rfp_ui_contract.py` (추출 완료/미완, draft 6블록, 골드 스모크). 원장 secret은 사람이 등록(값 채팅 금지); CI는 `rfp-ledger-check`로 부재·스키마만 경고.
 
 ## Stage 5 운영 체크리스트 (2026-12-08)
 
@@ -69,8 +69,18 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47953815256 (`he
 | 실격·무효 체크리스트+인용 | 반영 | `disqualify_rules` 표시(인용 없으면 경고) |
 | 정정 공고·발주처 답변 재분석 | 반영 | 아래 운영 절차 · workflow `rfp_bids`/`rfp_refresh`/`rfp_force` |
 | 비용 점검 | 반영 | [`rfp-cost-baseline.md`](rfp-cost-baseline.md) · `rfp-cost-check` |
-| `TRACK_RECORD_LEDGER` secret | 사람 | 값 채팅 금지 |
-| 예시 페이지 공개 범위 | 사람 | |
+| `TRACK_RECORD_LEDGER` secret | 점검 반영 | `rfp-ledger-check` + collect 경고. **값 등록은 사람**(채팅 금지) |
+| 예시 페이지 공개 범위 | 기본 확정 | 공개=RFP 구조화만 · 전략/실적/확정=내부 (`rfpPublicScope`) |
+
+## 공개 범위 기본 정책
+
+| 구분 | 공개 사이트 | 내부 사이트 |
+|------|-------------|-------------|
+| 요구·평가·실격·사업카드 | 표시 가능 | 표시 |
+| `company_strategy` / 실적 / 확정·내보내기 | 숨김(`stripCompanyFields`) | 표시 |
+| D1 `/api/*` · decisions | 없음 | 전용 |
+
+Access 로그인(`setup-access.yml`)은 Stage 0에서 제외 — 내부 URL 보호는 별도.
 
 ## 정정·답변 재분석 절차
 
@@ -95,12 +105,19 @@ PYTHONPATH=collector python -m g2b.collect rfp-cost-check --check
 
 1. 예시: [`collector/config/track_record_ledger.example.json`](../collector/config/track_record_ledger.example.json)
 2. 로컬: `track_record_ledger.local.json` (gitignore)
-3. CI: GitHub secret `TRACK_RECORD_LEDGER` (JSON 텍스트)
+3. CI: GitHub secret `TRACK_RECORD_LEDGER` (JSON 텍스트). 등록 예(로컬에서, 값 출력 금지):
+
+```bash
+# Windows PowerShell 예: 로컬 파일을 secret으로 올림
+gh secret set TRACK_RECORD_LEDGER < collector/config/track_record_ledger.local.json
+PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
+```
 
 ## 로컬 스모크
 
 ```bash
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
 PYTHONPATH=collector python -m g2b.collect rfp-cost-check --write
-PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py -q
+PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
+PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py -q
 ```

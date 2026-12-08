@@ -242,6 +242,13 @@ jobs:
         run: python -m g2b.collect rfp-cost-check
         working-directory: collector
 
+      - name: Track-record ledger check
+        continue-on-error: true
+        env:
+          TRACK_RECORD_LEDGER: ${{ secrets.TRACK_RECORD_LEDGER }}
+        run: python -m g2b.collect rfp-ledger-check
+        working-directory: collector
+
       # last_success_at only advances on success, so pages rendered from old data
       # say so instead of showing today's date.
       - name: Record stage outcomes

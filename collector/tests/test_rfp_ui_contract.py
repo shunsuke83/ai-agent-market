@@ -27,6 +27,11 @@ def test_status_label_contract() -> None:
     assert 'record.status === "ok" ? "추출 완료" : "추출 미완"' in page
     assert "StrategyOpsPanel" in page
     assert "실격·무효 체크리스트" in page
+    assert "IS_INTERNAL" in page
+    assert "내부 사이트 전용" in page
+    assert "publicRfpRecord" in page
+    scope = (ROOT / "web/src/lib/rfpPublicScope.ts").read_text(encoding="utf-8")
+    assert "stripCompanyFields" in scope
     ops = (ROOT / "web/src/components/StrategyOpsPanel.tsx").read_text(encoding="utf-8")
     assert "발주처 의도" in ops
     assert "승부 테마" in ops

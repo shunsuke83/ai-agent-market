@@ -952,6 +952,25 @@ def cmd_rfp_cost_check(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_rfp_ledger_check(args: argparse.Namespace) -> int:
+    from .track_record_ledger import check_ledger_status
+
+    status = check_ledger_status(ROOT)
+    # Never print ledger entry payloads — source/owner/counts only.
+    print(json.dumps(status, ensure_ascii=False))
+    if status.get("source") == "none":
+        print(
+            "::warning::TRACK_RECORD_LEDGER unset — track_record falls back to profile. "
+            "Set repo secret TRACK_RECORD_LEDGER (JSON text) or local "
+            "collector/config/track_record_ledger.local.json"
+        )
+    elif not status.get("ok"):
+        print("::warning::TRACK_RECORD_LEDGER present but invalid: " + "; ".join(status.get("errors") or []))
+    if args.check and not status.get("ok"):
+        return 1
+    return 0
+
+
 def cmd_sync_d1(args: argparse.Namespace) -> int:
     from .sync_d1 import sync_notices_to_d1, sync_rfp_to_d1
 
@@ -1231,6 +1250,13 @@ def build_parser() -> argparse.ArgumentParser:
     )
     rc.add_argument("--max-ratio", type=float, default=1.25, help="Token growth cap vs baseline")
     rc.set_defaults(func=cmd_rfp_cost_check)
+
+    rl = sub.add_parser(
+        "rfp-ledger-check",
+        help="Validate TRACK_RECORD_LEDGER / local ledger (prints source only, never entries)",
+    )
+    rl.add_argument("--check", action="store_true", help="Exit 1 if missing or invalid")
+    rl.set_defaults(func=cmd_rfp_ledger_check)
 
     sd = sub.add_parser(
         "sync-d1",

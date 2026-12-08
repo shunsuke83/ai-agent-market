@@ -16,6 +16,7 @@ import {
 import AsyncView from "../components/AsyncView";
 import FitBadge, { fitLabel } from "../components/FitBadge";
 import StrategyOpsPanel from "../components/StrategyOpsPanel";
+import { IS_INTERNAL } from "../config";
 import {
   dataClient,
   type FitVerdict,
@@ -26,6 +27,7 @@ import {
 } from "../data/client";
 import { useAsync } from "../hooks/useAsync";
 import { fmtDateTime, fmtEok, fmtNum, fmtWinRate, g2bUrl } from "../lib/format";
+import { publicRfpRecord } from "../lib/rfpPublicScope";
 
 const FIT_ALERT: Record<FitVerdict, AlertTone> = { GO: "success", REVIEW: "warning", "NO-GO": "danger" };
 const RATE_MIN = 50;
@@ -458,7 +460,7 @@ function RfpAnalysisCard({
           ) : null}
           {checks?.komeri_sim_ok === true ? <Badge tone="success">시뮬 86/84/83</Badge> : null}
           {checks?.komeri_sim_ok === false ? <Badge tone="danger">시뮬 불일치</Badge> : null}
-          {a.company_strategy?.verdict ? (
+          {IS_INTERNAL && a.company_strategy?.verdict ? (
             <Badge
               tone={
                 a.company_strategy.verdict === "GO"
@@ -582,89 +584,95 @@ function RfpAnalysisCard({
           </div>
         ) : null}
 
-        {a.company_strategy?.profile_present ? (
-          <div style={{ display: "grid", gap: 8 }}>
-            <Text as="h3" variant="heading">
-              회사 전략 (B층)
-            </Text>
-            <DescriptionList
-              items={[
-                {
-                  label: "판정",
-                  value: `${a.company_strategy.verdict ?? "-"}${
-                    a.company_strategy.score != null ? ` · ${a.company_strategy.score}` : ""
-                  }`,
-                },
-                ...(a.company_strategy.solution
-                  ? [
-                      {
-                        label: "솔루션",
-                        value: `${a.company_strategy.solution}${
-                          a.company_strategy.solution_priority
-                            ? ` (${a.company_strategy.solution_priority})`
-                            : ""
-                        }`,
-                      },
-                    ]
-                  : []),
-                ...(a.company_strategy.engagement
-                  ? [{ label: "사업유형", value: a.company_strategy.engagement }]
-                  : []),
-              ]}
-            />
-            {a.company_strategy.track_record?.summary ? (
-              <Alert
-                tone={
-                  a.company_strategy.track_record.status === "pass"
-                    ? "success"
-                    : a.company_strategy.track_record.status === "fail"
-                      ? "danger"
-                      : "warning"
-                }
-                title="실적 대조"
-              >
-                {a.company_strategy.track_record.summary}
-                {a.company_strategy.track_record.own_customer ? " · 기존 고객 기관" : ""}
-              </Alert>
-            ) : null}
-            {a.company_strategy.draft ? (
-              <StrategyOpsPanel
-                notice={notice}
-                analysis={a}
-                review={notice.strategy_review}
+        {IS_INTERNAL ? (
+          a.company_strategy?.profile_present ? (
+            <div style={{ display: "grid", gap: 8 }}>
+              <Text as="h3" variant="heading">
+                회사 전략 (B층)
+              </Text>
+              <DescriptionList
+                items={[
+                  {
+                    label: "판정",
+                    value: `${a.company_strategy.verdict ?? "-"}${
+                      a.company_strategy.score != null ? ` · ${a.company_strategy.score}` : ""
+                    }`,
+                  },
+                  ...(a.company_strategy.solution
+                    ? [
+                        {
+                          label: "솔루션",
+                          value: `${a.company_strategy.solution}${
+                            a.company_strategy.solution_priority
+                              ? ` (${a.company_strategy.solution_priority})`
+                              : ""
+                          }`,
+                        },
+                      ]
+                    : []),
+                  ...(a.company_strategy.engagement
+                    ? [{ label: "사업유형", value: a.company_strategy.engagement }]
+                    : []),
+                ]}
               />
-            ) : null}
-            {a.company_strategy.focus?.length ? (
-              <ul style={{ margin: 0, paddingLeft: 18 }}>
-                {a.company_strategy.focus.map((f, i) => (
-                  <li key={i}>{f}</li>
-                ))}
-              </ul>
-            ) : null}
-            {a.company_strategy.stops?.length ? (
-              <Alert tone="danger" title="참여 저해">
-                <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
-                  {a.company_strategy.stops.map((s, i) => (
-                    <li key={i}>{s}</li>
+              {a.company_strategy.track_record?.summary ? (
+                <Alert
+                  tone={
+                    a.company_strategy.track_record.status === "pass"
+                      ? "success"
+                      : a.company_strategy.track_record.status === "fail"
+                        ? "danger"
+                        : "warning"
+                  }
+                  title="실적 대조"
+                >
+                  {a.company_strategy.track_record.summary}
+                  {a.company_strategy.track_record.own_customer ? " · 기존 고객 기관" : ""}
+                </Alert>
+              ) : null}
+              {a.company_strategy.draft ? (
+                <StrategyOpsPanel
+                  notice={notice}
+                  analysis={a}
+                  review={notice.strategy_review}
+                />
+              ) : null}
+              {a.company_strategy.focus?.length ? (
+                <ul style={{ margin: 0, paddingLeft: 18 }}>
+                  {a.company_strategy.focus.map((f, i) => (
+                    <li key={i}>{f}</li>
                   ))}
                 </ul>
-              </Alert>
-            ) : null}
-            {a.company_strategy.gates?.length ? (
-              <ul style={{ margin: 0, paddingLeft: 18 }}>
-                {a.company_strategy.gates.map((g, i) => (
-                  <li key={i}>
-                    [{g.status}] {g.label}: {g.detail}
-                  </li>
-                ))}
-              </ul>
-            ) : null}
-            <Text variant="muted">회사 프로필·원장은 모델 입력에 넣지 않습니다. 내부 전용.</Text>
-          </div>
-        ) : a.company_strategy?.draft ? (
-          <StrategyOpsPanel notice={notice} analysis={a} review={notice.strategy_review} />
-        ) : a.company_strategy && a.company_strategy.profile_present === false ? (
-          <Text variant="muted">회사 프로필 없음 — 적합도 판정 생략. 전략 초안만 구조화 결과로 작성.</Text>
+              ) : null}
+              {a.company_strategy.stops?.length ? (
+                <Alert tone="danger" title="참여 저해">
+                  <ul style={{ margin: "4px 0 0", paddingLeft: 18 }}>
+                    {a.company_strategy.stops.map((s, i) => (
+                      <li key={i}>{s}</li>
+                    ))}
+                  </ul>
+                </Alert>
+              ) : null}
+              {a.company_strategy.gates?.length ? (
+                <ul style={{ margin: 0, paddingLeft: 18 }}>
+                  {a.company_strategy.gates.map((g, i) => (
+                    <li key={i}>
+                      [{g.status}] {g.label}: {g.detail}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              <Text variant="muted">회사 프로필·원장은 모델 입력에 넣지 않습니다. 내부 전용.</Text>
+            </div>
+          ) : a.company_strategy?.draft ? (
+            <StrategyOpsPanel notice={notice} analysis={a} review={notice.strategy_review} />
+          ) : a.company_strategy && a.company_strategy.profile_present === false ? (
+            <Text variant="muted">회사 프로필 없음 — 적합도 판정 생략. 전략 초안만 구조화 결과로 작성.</Text>
+          ) : null
+        ) : a.company_strategy ? (
+          <Text variant="muted">
+            회사 전략·실적·확정은 내부 사이트 전용입니다. 공개 화면은 RFP 구조화(요구·평가·실격)만 표시합니다.
+          </Text>
         ) : null}
 
         {disqualify.length ? (
@@ -807,9 +815,12 @@ export default function BidDetailPage() {
               </div>
             </Card>
             {rfp ? <RfpSummaryCard summary={rfp} /> : null}
-            {n.rfp_analysis?.analysis ? (
-              <RfpAnalysisCard record={n.rfp_analysis} notice={n} />
-            ) : null}
+            {n.rfp_analysis?.analysis
+              ? (() => {
+                  const rec = IS_INTERNAL ? n.rfp_analysis : publicRfpRecord(n.rfp_analysis);
+                  return rec?.analysis ? <RfpAnalysisCard record={rec} notice={n} /> : null;
+                })()
+              : null}
             <BidderTable notice={n} />
           </DetailPageLayout>
         );
