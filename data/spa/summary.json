@@ -1,14 +1,14 @@
 {
-  "generated_at": "데이터 기준 2026-12-08 09:44 KST · D1 동기화 · CF 미러 동기화",
-  "generated_at_iso": "2026-12-08T09:54:31.322818+09:00",
+  "generated_at": "데이터 기준 2026-12-08 10:52 KST · D1 동기화 · CF 미러 동기화",
+  "generated_at_iso": "2026-12-08T11:02:04.270742+09:00",
   "has_fit": true,
-  "total_notices": 1038,
-  "open_notices": 123,
-  "new_notices": 67,
-  "go_count": 5,
-  "review_count": 18,
-  "closing_soon": 102,
-  "band_count": 17,
+  "total_notices": 1042,
+  "open_notices": 113,
+  "new_notices": 71,
+  "go_count": 0,
+  "review_count": 23,
+  "closing_soon": 95,
+  "band_count": 16,
   "new": [
     {
       "id": "R26BK01876024-000",
@@ -43,6 +43,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 50,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 미매칭",
         "사업유형 구축·개발",
         "자격 미확인 (업종 제한 — 공고서 확인)",
@@ -106,6 +107,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 36,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 미매칭",
         "운영·용역 — 구축·제품 비중 불명확",
         "자격 미확인 (업종 제한 — 공고서 확인)",
@@ -175,6 +177,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 76,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 LLM Ops(S) · MLOps, AI 가드레일, 가드레일, AI 거버넌스",
         "사업유형 구축·개발",
         "회피: GPU·서버 등 HW 구매가 예산의 중심인 사업",
@@ -303,6 +306,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 51,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 Physical AI(B) · Physical AI, 피지컬 AI",
         "사업유형 구축·개발",
         "자격 미충족 (직접생산확인 없음(공정제어실험장치))",
@@ -421,6 +425,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 56,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 미매칭",
         "사업유형 구축·개발",
         "GenON S/A 솔루션 신호 없음",
@@ -490,6 +495,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 34,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 미매칭",
         "자격 미충족 (직접생산확인 없음(정보시스템유지관리서비스))",
         "운영·단순 용역(구축·제품 비중 없음)",
@@ -599,6 +605,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 54,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · AI 허브",
         "사업유형 기타",
         "일정 미충족 (마감까지 영업일 4일)",
@@ -724,11 +731,16 @@
       "hw_included": true,
       "soft_excluded": false,
       "exclude_reason": null,
-      "fit_verdict": "GO",
-      "fit_score": 100,
+      "fit_verdict": "REVIEW",
+      "fit_score": 92,
       "fit_reasons": [
+        "RFP 추출 미완 — GO 불가",
+        "정보통신공사업(0036) 등록 요구 — 미확인 시 입찰 불가",
+        "적격선 85점 — 등급 시뮬 불가, GO 보류",
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · 생성형, LLM, sLLM, SLLM",
         "사업유형 구축·개발",
+        "자격 미확인 (업종 0036(정보통신공사업) — 나라장터 등록 미확인)",
         "기존 고객 기관",
         "예산 8.0억 주력 (공공 낙찰 실적 구간)"
       ],
@@ -765,38 +777,37 @@
       "rfp_summary": {
         "status": "ok",
         "source": "notice",
-        "updated_at": "2026-12-04T03:14:39Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 한국장학재단의 대고객 서비스 혁신 및 상담집중기 대응력 강화를 위해 기존 시나리오 기반 AI 콜봇을 생성형 AI 기술 기반으로 고도화하는 사업입니다. 국가장학금, 학자금대출 등 다빈도 상위 4개 상담 영역으로 콜봇 응대 범위를 확대하고, RAG 및 sLLM을 적용한 하이브리드 상담체계를 구축합니다. 또한 콜봇 채널 증설 및 이중화 구성을 통해 24시간 365일 고가용성 지능형 상담 인프라를 조성합니다.",
+        "updated_at": "2026-12-08T01:48:25Z",
+        "model": "gemini-3.6-flash",
+        "overview": "한국장학재단의 대고객 상담 서비스 강화를 위해 sLLM 및 RAG 기반의 생성형 AI 콜봇 고도화 시스템을 구축하는 사업입니다. 콜봇 35채널 증설 및 이중화 구성을 통해 24시간 365일 응대 체계를 확보하고, 국가장학금 및 학자금대출 등 다빈도 상담 업무 전반으로 안내 범위를 확대합니다.",
         "tasks": [
-          "AI 콜봇 35채널 증설 및 이중화 구성",
-          "KMS 연계 RAG 기반 지식저장소 구축",
-          "sLLM 대화 엔진 구축 및 파인튜닝",
-          "다빈도 4개 상담업무 콜봇 서비스 확대",
-          "시나리오 및 생성형 결합 하이브리드 대화체계 구축",
-          "통합 콜봇 관리시스템 및 실시간 대시보드 구축"
+          "콜봇 35채널 증설 및 서버 이중화 구성",
+          "RAG 및 sLLM 기반 생성형 AI 대화엔진 구축",
+          "시나리오 및 생성형 결합 하이브리드 콜봇 구현",
+          "지식관리시스템(KMS) 및 기간계 시스템 연동",
+          "통합 콜봇 관리시스템 및 대시보드 구축",
+          "TTS 및 STT 연동을 통한 발화 품질 개선"
         ],
         "tech": [
           "sLLM",
-          "RAG",
+          "RAG (벡터DB)",
+          "GPU 서버",
           "NLU/NLP",
           "STT/TTS",
-          "GPU 서버 (NVIDIA L40S)",
-          "온프레미스 (On-Premise)"
+          "CTI/IVR"
         ],
         "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 면허 보유 업체",
+          "소프트웨어사업자(컴퓨터관련서비스사업, 코드 1468) 등록 업체",
+          "정보통신공사업(코드 0036) 등록 업체",
           "중소 소프트웨어 사업자(대기업 및 중견기업 참여 불가)",
-          "사업관리자(PM)는 주관사 소속 전문 인력으로 사업기간 상주 필수",
-          "국가계약법 시행령 제12조 및 동법 시행규칙 제14조 자격 충족 업체",
-          "조세포탈 등으로 유죄판결 확정 후 2년 미경과자 입찰 참여 불가"
+          "국가계약법상 경쟁입찰 참가자격 충족 및 부정당업자 미제재 업체"
         ],
-        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산 종합평가하며, 기술평가 배점한도의 85% 이상인 적격자 중 고득점순으로 협상하여 낙찰자를 결정합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약 방식으로, 기술평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
         "cautions": [
-          "공동수급(공동이행방식 5인 이하, 구성원 최소 지분율 10% 이상) 허용되며 대기업 참여는 제한됨",
-          "하도급 시 사전 승인이 필요하며 사업금액의 50% 초과 금지 및 하도급지킴이 이용 필수",
-          "국가·공공기관 AI 보안 가이드북 및 국가정보보안 기본지침 등 엄격한 보안 요건 준수",
-          "제안서 및 입찰 관련 서류는 지정된 기한 내 직접 방문 제출(우편/이메일 불가)"
+          "공동수급(공동이행방식, 5인 이하, 최소 지분율 10% 이상) 허용",
+          "하도급 사전 승인 필요 및 하도급지킴이 시스템 이용 필수",
+          "모든 시스템 및 데이터는 재단 내부망(온프레미스) 내 구축 및 운영 필수",
+          "국가·공공기관 AI 보안 가이드북 등 공공 보안 규정 준수 및 보안서약 제출"
         ],
         "period": "계약체결일로부터 6.5개월(구축 5.5개월, 안정화·검수 1개월)",
         "condition_flags": [
@@ -848,6 +859,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 56,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 미매칭",
         "사업유형 구축·개발",
         "GenON S/A 솔루션 신호 없음",
@@ -925,6 +937,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 57,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 LLM Ops(S) · MLOps",
         "자격 미충족 (직접생산확인 없음(정보시스템유지관리서비스))",
         "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
@@ -1045,6 +1058,7 @@
       "fit_verdict": "NO-GO",
       "fit_score": 45,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 미매칭",
         "사업유형 구축·개발",
         "자격 미충족 (직접생산확인 없음(공정제어실험장치))",
@@ -1173,6 +1187,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 64,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · AX",
         "사업유형 기타",
         "자격 미확인 (업종 제한 — 공고서 확인)",
@@ -1219,127 +1234,6 @@
   ],
   "fit": [
     {
-      "id": "R26BK01878193-000",
-      "bid_no": "R26BK01878193",
-      "bid_ord": "000",
-      "title": "AI 콜봇 고도화 사업",
-      "org": "한국장학재단",
-      "scope": "생성형·Agent",
-      "nature": "시스템 구축·고도화",
-      "fields": [
-        "음성·언어·문서"
-      ],
-      "budget_eok": 8.01,
-      "notice_date": "2026-12-03",
-      "close_at": "2027-01-13 11:00",
-      "open_date": "2027-01-13",
-      "open_at": "2027-01-13 12:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878193&bidPbancOrd=000",
-      "hw_included": true,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "GO",
-      "fit_score": 100,
-      "fit_reasons": [
-        "솔루션 GenOS(S) · 생성형, LLM, sLLM, SLLM",
-        "사업유형 구축·개발",
-        "기존 고객 기관",
-        "예산 8.0억 주력 (공공 낙찰 실적 구간)"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "입찰공고문(안).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문(안).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00307108",
-        "plan_no": "R26DD20559083",
-        "biz": "servc",
-        "asign_budget_eok": 8.01,
-        "presmpt_eok": 7.2818,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice",
-        "updated_at": "2026-12-04T03:14:39Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 한국장학재단의 대고객 서비스 혁신 및 상담집중기 대응력 강화를 위해 기존 시나리오 기반 AI 콜봇을 생성형 AI 기술 기반으로 고도화하는 사업입니다. 국가장학금, 학자금대출 등 다빈도 상위 4개 상담 영역으로 콜봇 응대 범위를 확대하고, RAG 및 sLLM을 적용한 하이브리드 상담체계를 구축합니다. 또한 콜봇 채널 증설 및 이중화 구성을 통해 24시간 365일 고가용성 지능형 상담 인프라를 조성합니다.",
-        "tasks": [
-          "AI 콜봇 35채널 증설 및 이중화 구성",
-          "KMS 연계 RAG 기반 지식저장소 구축",
-          "sLLM 대화 엔진 구축 및 파인튜닝",
-          "다빈도 4개 상담업무 콜봇 서비스 확대",
-          "시나리오 및 생성형 결합 하이브리드 대화체계 구축",
-          "통합 콜봇 관리시스템 및 실시간 대시보드 구축"
-        ],
-        "tech": [
-          "sLLM",
-          "RAG",
-          "NLU/NLP",
-          "STT/TTS",
-          "GPU 서버 (NVIDIA L40S)",
-          "온프레미스 (On-Premise)"
-        ],
-        "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 면허 보유 업체",
-          "중소 소프트웨어 사업자(대기업 및 중견기업 참여 불가)",
-          "사업관리자(PM)는 주관사 소속 전문 인력으로 사업기간 상주 필수",
-          "국가계약법 시행령 제12조 및 동법 시행규칙 제14조 자격 충족 업체",
-          "조세포탈 등으로 유죄판결 확정 후 2년 미경과자 입찰 참여 불가"
-        ],
-        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산 종합평가하며, 기술평가 배점한도의 85% 이상인 적격자 중 고득점순으로 협상하여 낙찰자를 결정합니다.",
-        "cautions": [
-          "공동수급(공동이행방식 5인 이하, 구성원 최소 지분율 10% 이상) 허용되며 대기업 참여는 제한됨",
-          "하도급 시 사전 승인이 필요하며 사업금액의 50% 초과 금지 및 하도급지킴이 이용 필수",
-          "국가·공공기관 AI 보안 가이드북 및 국가정보보안 기본지침 등 엄격한 보안 요건 준수",
-          "제안서 및 입찰 관련 서류는 지정된 기한 내 직접 방문 제출(우편/이메일 불가)"
-        ],
-        "period": "계약체결일로부터 6.5개월(구축 5.5개월, 안정화·검수 1개월)",
-        "condition_flags": [
-          "중소기업 제한 언급",
-          "제안 발표 있음"
-        ],
-        "files": [
-          {
-            "name": "제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문(안).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          }
-        ]
-      }
-    },
-    {
       "id": "R26BK01856322-000",
       "bid_no": "R26BK01856322",
       "bid_ord": "000",
@@ -1369,9 +1263,10 @@
       "hw_included": false,
       "soft_excluded": false,
       "exclude_reason": null,
-      "fit_verdict": "GO",
+      "fit_verdict": "REVIEW",
       "fit_score": 96,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenMate(S) · 챗봇",
         "사업유형 구축·개발",
         "실적 업종(금융)",
@@ -1465,6 +1360,254 @@
       }
     },
     {
+      "id": "R26BK01878193-000",
+      "bid_no": "R26BK01878193",
+      "bid_ord": "000",
+      "title": "AI 콜봇 고도화 사업",
+      "org": "한국장학재단",
+      "scope": "생성형·Agent",
+      "nature": "시스템 구축·고도화",
+      "fields": [
+        "음성·언어·문서"
+      ],
+      "budget_eok": 8.01,
+      "notice_date": "2026-12-03",
+      "close_at": "2027-01-13 11:00",
+      "open_date": "2027-01-13",
+      "open_at": "2027-01-13 12:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878193&bidPbancOrd=000",
+      "hw_included": true,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "REVIEW",
+      "fit_score": 92,
+      "fit_reasons": [
+        "RFP 추출 미완 — GO 불가",
+        "정보통신공사업(0036) 등록 요구 — 미확인 시 입찰 불가",
+        "적격선 85점 — 등급 시뮬 불가, GO 보류",
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
+        "솔루션 GenOS(S) · 생성형, LLM, sLLM, SLLM",
+        "사업유형 구축·개발",
+        "자격 미확인 (업종 0036(정보통신공사업) — 나라장터 등록 미확인)",
+        "기존 고객 기관",
+        "예산 8.0억 주력 (공공 낙찰 실적 구간)"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "입찰공고문(안).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "입찰공고문(안).pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "제안요청서.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+        "industry_limit": true,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(전자)공동이행",
+        "prespec_no": "R26BD00307108",
+        "plan_no": "R26DD20559083",
+        "biz": "servc",
+        "asign_budget_eok": 8.01,
+        "presmpt_eok": 7.2818,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "rfp_summary": {
+        "status": "ok",
+        "source": "notice",
+        "updated_at": "2026-12-08T01:48:25Z",
+        "model": "gemini-3.6-flash",
+        "overview": "한국장학재단의 대고객 상담 서비스 강화를 위해 sLLM 및 RAG 기반의 생성형 AI 콜봇 고도화 시스템을 구축하는 사업입니다. 콜봇 35채널 증설 및 이중화 구성을 통해 24시간 365일 응대 체계를 확보하고, 국가장학금 및 학자금대출 등 다빈도 상담 업무 전반으로 안내 범위를 확대합니다.",
+        "tasks": [
+          "콜봇 35채널 증설 및 서버 이중화 구성",
+          "RAG 및 sLLM 기반 생성형 AI 대화엔진 구축",
+          "시나리오 및 생성형 결합 하이브리드 콜봇 구현",
+          "지식관리시스템(KMS) 및 기간계 시스템 연동",
+          "통합 콜봇 관리시스템 및 대시보드 구축",
+          "TTS 및 STT 연동을 통한 발화 품질 개선"
+        ],
+        "tech": [
+          "sLLM",
+          "RAG (벡터DB)",
+          "GPU 서버",
+          "NLU/NLP",
+          "STT/TTS",
+          "CTI/IVR"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 코드 1468) 등록 업체",
+          "정보통신공사업(코드 0036) 등록 업체",
+          "중소 소프트웨어 사업자(대기업 및 중견기업 참여 불가)",
+          "국가계약법상 경쟁입찰 참가자격 충족 및 부정당업자 미제재 업체"
+        ],
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약 방식으로, 기술평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
+        "cautions": [
+          "공동수급(공동이행방식, 5인 이하, 최소 지분율 10% 이상) 허용",
+          "하도급 사전 승인 필요 및 하도급지킴이 시스템 이용 필수",
+          "모든 시스템 및 데이터는 재단 내부망(온프레미스) 내 구축 및 운영 필수",
+          "국가·공공기관 AI 보안 가이드북 등 공공 보안 규정 준수 및 보안서약 제출"
+        ],
+        "period": "계약체결일로부터 6.5개월(구축 5.5개월, 안정화·검수 1개월)",
+        "condition_flags": [
+          "중소기업 제한 언급",
+          "제안 발표 있음"
+        ],
+        "files": [
+          {
+            "name": "제안요청서.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          },
+          {
+            "name": "입찰공고문(안).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R26BK01821717-000",
+      "bid_no": "R26BK01821717",
+      "bid_ord": "000",
+      "title": "AI 기반 생육지원 데이터센터 구축 ISMP 수립",
+      "org": "농림수산식품교육문화정보원",
+      "scope": "AI SW 확대",
+      "nature": "ISP·전략",
+      "fields": [
+        "AX·전략"
+      ],
+      "budget_eok": 9.8,
+      "notice_date": "2026-11-10",
+      "close_at": "2026-12-21 11:00",
+      "open_date": "2026-12-21",
+      "open_at": "2026-12-21 12:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01821717&bidPbancOrd=000",
+      "hw_included": true,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "REVIEW",
+      "fit_score": 92,
+      "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
+        "솔루션 GenOS(S) · AX",
+        "사업유형 구축·개발",
+        "ISP: RFP에 ISP 수행사의 후속 본사업 참여 제한 조항이 있는지 / 후속 본사업 예산·시기 근거가 있는지 (발주계획·사전규격·중기 예산)",
+        "실적 업종(해양·물류)",
+        "예산 9.8억 주력 (공공 낙찰 실적 구간)"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "1. 입찰공고문.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "2. 제안요청서.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "1. 입찰공고문.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+        "industry_limit": true,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(전자)공동이행",
+        "prespec_no": "R26BD00294498",
+        "plan_no": "R26DD20916679",
+        "biz": "servc",
+        "asign_budget_eok": 9.8,
+        "presmpt_eok": 8.9091,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "rfp_summary": {
+        "status": "ok",
+        "source": "notice",
+        "updated_at": "2026-11-10T12:42:30Z",
+        "model": "gemini-3.5-flash",
+        "overview": "본 사업은 디지털 농업 확산에 따라 분산된 농업 데이터를 통합하고 고품질 AI-Ready 데이터 및 학습·분석 인프라를 마련하기 위해 추진됩니다. AI 기반 생육지원 데이터센터 구축을 위한 정보화전략계획(ISP) 수립과 목표시스템 상세설계(ISMP)를 수행합니다. 이를 통해 첨단 기술 검증(PoC) 지원, 센터 운영체계 정립 및 중장기 본사업 발주 이행계획을 마련하는 것을 목적으로 합니다.",
+        "tasks": [
+          "농업 AX 혁신 데이터센터 구축 전략(ISP) 수립",
+          "AI·데이터 중심 목표시스템 상세설계(ISMP)",
+          "AI-Ready 데이터 가공 및 품질 평가 파이프라인 설계",
+          "고성능 GPU 클라우드 및 MLOps 분석 플랫폼 설계",
+          "사전 기술 검증(PoC) RFP 작성 및 이행 관리(Tech-PMO)",
+          "중장기 이행계획 수립 및 본사업 RFP 작성 지원"
+        ],
+        "tech": [
+          "GPU 클라우드 인프라",
+          "파운데이션 모델 / 비전 모델",
+          "온톨로지",
+          "MLOps",
+          "3D 가상 작물 모델 (합성데이터)",
+          "멀티모달 데이터 파이프라인"
+        ],
+        "requirements": [
+          "소프트웨어사업자(업종코드: 1468) 등록 업체",
+          "직접생산확인증명서(정보시스템개발서비스: 8111159901) 보유 업체",
+          "대기업 소프트웨어 사업자 참여 제한 (중소 SW사업자 참여 지원 지침 적용)",
+          "국가계약법상 부정당업자 제재 및 조세포탈 등 비대상자"
+        ],
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약으로, 기술능력평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
+        "cautions": [
+          "공동이행방식의 공동수급이 가능하며(5인 이하, 구성원 최소 지분율 10% 이상), 중복 결성은 불가합니다.",
+          "하도급은 낙찰 후 별도 계획을 제출하여 발주처의 사전 승인을 받아야만 수행 가능합니다.",
+          "사업 착수 후 1개월 이내에 핵심 기술 검증을 위한 별도의 PoC 제안요청서(RFP)를 작성해야 합니다.",
+          "정성제안서 및 제안요약서 표지·본문 일체에 회사명 및 직인 표기가 엄격히 금지됩니다."
+        ],
+        "period": "계약체결일로부터 11개월",
+        "condition_flags": [
+          "중소기업 제한 언급",
+          "대기업 참여 제한 언급",
+          "제안 발표 있음"
+        ],
+        "files": [
+          {
+            "name": "2. 제안요청서.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "1. 입찰공고문.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          }
+        ]
+      }
+    },
+    {
       "id": "R26BK01839998-000",
       "bid_no": "R26BK01839998",
       "bid_ord": "000",
@@ -1494,9 +1637,10 @@
       "hw_included": false,
       "soft_excluded": false,
       "exclude_reason": null,
-      "fit_verdict": "GO",
+      "fit_verdict": "REVIEW",
       "fit_score": 91,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · LLM, AX, AI 플랫폼",
         "사업유형 구축·개발",
         "예산 13.7억 주력 (공공 낙찰 실적 구간)"
@@ -1647,9 +1791,10 @@
       "hw_included": true,
       "soft_excluded": false,
       "exclude_reason": null,
-      "fit_verdict": "GO",
+      "fit_verdict": "REVIEW",
       "fit_score": 91,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · 생성형, LLM",
         "사업유형 구축·개발",
         "예산 10.0억 주력 (공공 낙찰 실적 구간)"
@@ -1749,244 +1894,6 @@
       }
     },
     {
-      "id": "R26BK01849452-000",
-      "bid_no": "R26BK01849452",
-      "bid_ord": "000",
-      "title": "DSU-AX 플랫품 구축 용역",
-      "org": "동서대학교",
-      "scope": "AI SW 확대",
-      "nature": "시스템 구축·고도화",
-      "fields": [
-        "AI 일반"
-      ],
-      "budget_eok": 8.0,
-      "notice_date": "2026-11-23",
-      "close_at": "2026-12-15 14:00",
-      "open_date": "2026-12-15",
-      "open_at": "2026-12-15 15:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849452&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "GO",
-      "fit_score": 87,
-      "fit_reasons": [
-        "솔루션 GenOS(S) · LLM, AX",
-        "사업유형 구축·개발",
-        "예산 8.0억 주력 (공공 낙찰 실적 구간)"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "입찰공고문.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "DSU-AX 플랫폼 구축 제안요청서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": true,
-        "joint_method": "(전자)공동이행 또는 분담이행",
-        "plan_no": "R26DD20940938",
-        "biz": "servc",
-        "asign_budget_eok": 8.0,
-        "presmpt_eok": 7.2727,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice",
-        "updated_at": "2026-12-08T00:39:05Z",
-        "model": "gemini-3.6-flash",
-        "overview": "대학 내·외부 AI 서비스를 통합 관리하는 AX 서비스 포털, Vibe Coding 기반 직접 개발 환경인 AX 바이브코딩 DevKit, 로컬 및 상용 AI 모델을 통합 연계·관리하는 AX 모델 포털, 정형·비정형 데이터를 표준화하는 데이터 댐을 구축하는 사업입니다. 대학 업무 지식을 체계화한 RAG 및 GraphRAG 검색 체계를 구현하고, 디자인씽킹 기반의 AX 전략 수립과 기술이전을 통해 대학 주도의 자립 운영 체계를 확립하는 것을 목적으로 합니다.",
-        "tasks": [
-          "데이터 댐 및 신규 DW 구축",
-          "RAG 및 GraphRAG 검색 시스템 구현",
-          "로컬 LLM 배포 및 모델 오케스트레이션 구축",
-          "AX 서비스 포털 및 SSO·개인화 개발",
-          "대학 업무 및 AX 개발 관리 온톨로지 구축",
-          "디자인씽킹 기반 AX 전략 수립 및 시제품 실증"
-        ],
-        "tech": [
-          "LLM",
-          "RAG",
-          "GraphRAG",
-          "온톨로지",
-          "MCP",
-          "DW"
-        ],
-        "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
-          "직접생산증명서(정보시스템개발서비스 8111159901) 보유 업체",
-          "공고일 기준 최근 3년 이내 8억원 이상 데이터 수집/표준화 프로젝트 실적 보유",
-          "대기업 및 중견기업 입찰 참가 제한 (20억원 미만 사업)",
-          "공동수급 허용 (공동이행방식, 3개사 이하, 구성원별 최소지분율 10% 이상)"
-        ],
-        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 종합 산출하며, 기술능력평가 배점한도의 85%(76.5점) 이상인 자 중 고득점순으로 우선협상을 진행합니다.",
-        "cautions": [
-          "나라장터(G2B) 전자 가격투찰과 동서대 재무본부 구매실 직접 방문 서류 제출을 마감 전 병행 완료해야 함",
-          "하도급은 사전 서면 승인을 받아야 하며 동일한 보안 책임 및 비밀유지 의무 적용",
-          "상용 RDB 라이선스 비용 및 제반 운영 비용 등 일체는 사업예산(8억원) 내 포함하여 제안 필요",
-          "서비스 가용률 99.9% 미달 시 초과 장애시간당 평균 이용요금의 10배 손해배상 부과 및 보안 위반 시 제재"
-        ],
-        "period": "계약기간 : 계약체결일로부터 7개월",
-        "condition_flags": [],
-        "files": [
-          {
-            "name": "DSU-AX 플랫폼 구축 제안요청서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          }
-        ]
-      }
-    },
-    {
-      "id": "R26BK01821717-000",
-      "bid_no": "R26BK01821717",
-      "bid_ord": "000",
-      "title": "AI 기반 생육지원 데이터센터 구축 ISMP 수립",
-      "org": "농림수산식품교육문화정보원",
-      "scope": "AI SW 확대",
-      "nature": "ISP·전략",
-      "fields": [
-        "AX·전략"
-      ],
-      "budget_eok": 9.8,
-      "notice_date": "2026-11-10",
-      "close_at": "2026-12-21 11:00",
-      "open_date": "2026-12-21",
-      "open_at": "2026-12-21 12:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01821717&bidPbancOrd=000",
-      "hw_included": true,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "REVIEW",
-      "fit_score": 92,
-      "fit_reasons": [
-        "솔루션 GenOS(S) · AX",
-        "사업유형 구축·개발",
-        "ISP: RFP에 ISP 수행사의 후속 본사업 참여 제한 조항이 있는지 / 후속 본사업 예산·시기 근거가 있는지 (발주계획·사전규격·중기 예산)",
-        "실적 업종(해양·물류)",
-        "예산 9.8억 주력 (공공 낙찰 실적 구간)"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "1. 입찰공고문.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "2. 제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "1. 입찰공고문.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00294498",
-        "plan_no": "R26DD20916679",
-        "biz": "servc",
-        "asign_budget_eok": 9.8,
-        "presmpt_eok": 8.9091,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice",
-        "updated_at": "2026-11-10T12:42:30Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 디지털 농업 확산에 따라 분산된 농업 데이터를 통합하고 고품질 AI-Ready 데이터 및 학습·분석 인프라를 마련하기 위해 추진됩니다. AI 기반 생육지원 데이터센터 구축을 위한 정보화전략계획(ISP) 수립과 목표시스템 상세설계(ISMP)를 수행합니다. 이를 통해 첨단 기술 검증(PoC) 지원, 센터 운영체계 정립 및 중장기 본사업 발주 이행계획을 마련하는 것을 목적으로 합니다.",
-        "tasks": [
-          "농업 AX 혁신 데이터센터 구축 전략(ISP) 수립",
-          "AI·데이터 중심 목표시스템 상세설계(ISMP)",
-          "AI-Ready 데이터 가공 및 품질 평가 파이프라인 설계",
-          "고성능 GPU 클라우드 및 MLOps 분석 플랫폼 설계",
-          "사전 기술 검증(PoC) RFP 작성 및 이행 관리(Tech-PMO)",
-          "중장기 이행계획 수립 및 본사업 RFP 작성 지원"
-        ],
-        "tech": [
-          "GPU 클라우드 인프라",
-          "파운데이션 모델 / 비전 모델",
-          "온톨로지",
-          "MLOps",
-          "3D 가상 작물 모델 (합성데이터)",
-          "멀티모달 데이터 파이프라인"
-        ],
-        "requirements": [
-          "소프트웨어사업자(업종코드: 1468) 등록 업체",
-          "직접생산확인증명서(정보시스템개발서비스: 8111159901) 보유 업체",
-          "대기업 소프트웨어 사업자 참여 제한 (중소 SW사업자 참여 지원 지침 적용)",
-          "국가계약법상 부정당업자 제재 및 조세포탈 등 비대상자"
-        ],
-        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약으로, 기술능력평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
-        "cautions": [
-          "공동이행방식의 공동수급이 가능하며(5인 이하, 구성원 최소 지분율 10% 이상), 중복 결성은 불가합니다.",
-          "하도급은 낙찰 후 별도 계획을 제출하여 발주처의 사전 승인을 받아야만 수행 가능합니다.",
-          "사업 착수 후 1개월 이내에 핵심 기술 검증을 위한 별도의 PoC 제안요청서(RFP)를 작성해야 합니다.",
-          "정성제안서 및 제안요약서 표지·본문 일체에 회사명 및 직인 표기가 엄격히 금지됩니다."
-        ],
-        "period": "계약체결일로부터 11개월",
-        "condition_flags": [
-          "중소기업 제한 언급",
-          "대기업 참여 제한 언급",
-          "제안 발표 있음"
-        ],
-        "files": [
-          {
-            "name": "2. 제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "1. 입찰공고문.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01821717&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          }
-        ]
-      }
-    },
-    {
       "id": "R26BK01878726-000",
       "bid_no": "R26BK01878726",
       "bid_ord": "000",
@@ -2019,6 +1926,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 87,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · AX",
         "사업유형 구축·개발",
         "예산 3.2억 소규모·레퍼런스 — 구간 기본 REVIEW"
@@ -2171,6 +2079,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 87,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · LLM",
         "사업유형 구축·개발",
         "예산 4.4억 소규모·레퍼런스 — 구간 기본 REVIEW"
@@ -2282,6 +2191,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 87,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · AX",
         "사업유형 구축·개발",
         "ISP: RFP에 ISP 수행사의 후속 본사업 참여 제한 조항이 있는지 / 후속 본사업 예산·시기 근거가 있는지 (발주계획·사전규격·중기 예산)",
@@ -2364,6 +2274,123 @@
       }
     },
     {
+      "id": "R26BK01849452-000",
+      "bid_no": "R26BK01849452",
+      "bid_ord": "000",
+      "title": "DSU-AX 플랫품 구축 용역",
+      "org": "동서대학교",
+      "scope": "AI SW 확대",
+      "nature": "시스템 구축·고도화",
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 8.0,
+      "notice_date": "2026-11-23",
+      "close_at": "2026-12-15 14:00",
+      "open_date": "2026-12-15",
+      "open_at": "2026-12-15 15:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01849452&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "REVIEW",
+      "fit_score": 87,
+      "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
+        "솔루션 GenOS(S) · LLM, AX",
+        "사업유형 구축·개발",
+        "예산 8.0억 주력 (공공 낙찰 실적 구간)"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "입찰공고문.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "입찰공고문.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "DSU-AX 플랫폼 구축 제안요청서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+        "industry_limit": true,
+        "participation_limit": false,
+        "record_limit": true,
+        "joint_method": "(전자)공동이행 또는 분담이행",
+        "plan_no": "R26DD20940938",
+        "biz": "servc",
+        "asign_budget_eok": 8.0,
+        "presmpt_eok": 7.2727,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "rfp_summary": {
+        "status": "ok",
+        "source": "notice",
+        "updated_at": "2026-12-08T00:39:05Z",
+        "model": "gemini-3.6-flash",
+        "overview": "대학 내·외부 AI 서비스를 통합 관리하는 AX 서비스 포털, Vibe Coding 기반 직접 개발 환경인 AX 바이브코딩 DevKit, 로컬 및 상용 AI 모델을 통합 연계·관리하는 AX 모델 포털, 정형·비정형 데이터를 표준화하는 데이터 댐을 구축하는 사업입니다. 대학 업무 지식을 체계화한 RAG 및 GraphRAG 검색 체계를 구현하고, 디자인씽킹 기반의 AX 전략 수립과 기술이전을 통해 대학 주도의 자립 운영 체계를 확립하는 것을 목적으로 합니다.",
+        "tasks": [
+          "데이터 댐 및 신규 DW 구축",
+          "RAG 및 GraphRAG 검색 시스템 구현",
+          "로컬 LLM 배포 및 모델 오케스트레이션 구축",
+          "AX 서비스 포털 및 SSO·개인화 개발",
+          "대학 업무 및 AX 개발 관리 온톨로지 구축",
+          "디자인씽킹 기반 AX 전략 수립 및 시제품 실증"
+        ],
+        "tech": [
+          "LLM",
+          "RAG",
+          "GraphRAG",
+          "온톨로지",
+          "MCP",
+          "DW"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "직접생산증명서(정보시스템개발서비스 8111159901) 보유 업체",
+          "공고일 기준 최근 3년 이내 8억원 이상 데이터 수집/표준화 프로젝트 실적 보유",
+          "대기업 및 중견기업 입찰 참가 제한 (20억원 미만 사업)",
+          "공동수급 허용 (공동이행방식, 3개사 이하, 구성원별 최소지분율 10% 이상)"
+        ],
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 종합 산출하며, 기술능력평가 배점한도의 85%(76.5점) 이상인 자 중 고득점순으로 우선협상을 진행합니다.",
+        "cautions": [
+          "나라장터(G2B) 전자 가격투찰과 동서대 재무본부 구매실 직접 방문 서류 제출을 마감 전 병행 완료해야 함",
+          "하도급은 사전 서면 승인을 받아야 하며 동일한 보안 책임 및 비밀유지 의무 적용",
+          "상용 RDB 라이선스 비용 및 제반 운영 비용 등 일체는 사업예산(8억원) 내 포함하여 제안 필요",
+          "서비스 가용률 99.9% 미달 시 초과 장애시간당 평균 이용요금의 10배 손해배상 부과 및 보안 위반 시 제재"
+        ],
+        "period": "계약기간 : 계약체결일로부터 7개월",
+        "condition_flags": [],
+        "files": [
+          {
+            "name": "DSU-AX 플랫폼 구축 제안요청서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          },
+          {
+            "name": "입찰공고문.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          }
+        ]
+      }
+    },
+    {
       "id": "R26BK01845930-000",
       "bid_no": "R26BK01845930",
       "bid_ord": "000",
@@ -2396,6 +2423,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 87,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · 생성형",
         "사업유형 구축·개발",
         "ISP: RFP에 ISP 수행사의 후속 본사업 참여 제한 조항이 있는지 / 후속 본사업 예산·시기 근거가 있는지 (발주계획·사전규격·중기 예산)",
@@ -2511,6 +2539,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 87,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · LLM",
         "사업유형 구축·개발",
         "예산 5.0억 소규모·레퍼런스 — 구간 기본 REVIEW"
@@ -2630,6 +2659,7 @@
       "fit_verdict": "REVIEW",
       "fit_score": 84,
       "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 AI Agent 개발환경(S) · AI Agent, MCP",
         "사업유형 구축·개발",
         "회피 규칙 예외 검토: 타사가 구축한 시스템의 단순 운영·유지보수",
@@ -2721,23 +2751,23 @@
   ],
   "closing": [
     {
-      "id": "R26BK01872221-000",
-      "bid_no": "R26BK01872221",
+      "id": "R26BK01873357-000",
+      "bid_no": "R26BK01873357",
       "bid_ord": "000",
-      "title": "AI융합교육센터(구 창신초) 구축공사 내진성능평가 및 구조설계 용역",
-      "org": "인천광역시교육청",
+      "title": "2027학년도 첨단뿌리공정·AI융합 마이크로디그리 교육콘텐츠 고도화 용역",
+      "org": "경기대학교 산학협력단",
       "scope": "AI SW 확대",
       "nature": "연구·교육·행사",
       "fields": [
         "AI 일반"
       ],
-      "budget_eok": 0.4125,
+      "budget_eok": 0.4,
       "notice_date": "2026-12-02",
-      "close_at": "2026-12-08 10:00",
+      "close_at": "2026-12-08 15:00",
       "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "수의계약",
-      "ntce_kind": "등록공고",
+      "open_at": "2026-12-08 16:00",
+      "contract_method": "일반경쟁",
+      "ntce_kind": "재공고",
       "winner": null,
       "first_rank": null,
       "second": null,
@@ -2746,7 +2776,7 @@
       "award_amount_eok": null,
       "award_to_budget_pct": null,
       "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01872221&bidPbancOrd=000",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01873357&bidPbancOrd=000",
       "hw_included": false,
       "soft_excluded": false,
       "exclude_reason": null,
@@ -2757,37 +2787,34 @@
         "사업유형 구축·개발",
         "일정 미충족 (마감까지 영업일 0일)",
         "예산 0.4억 < 최소 3억",
-        "자격 미확인 (업종 제한 — 공고서 확인)",
         "GenON S/A 솔루션 신호 없음",
         "예산 0.4억"
       ],
       "payload": {
         "notice_files": [
           {
-            "name": "공고문_ AI융합교육센터(구 창신초) 내진성능평가 및 구조설계 용역.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01872221&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+            "name": "(입찰 재공고문) 첨단뿌리공정·AI융합 마이크로디그리 교육콘텐츠 고도화 용역.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873357&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           },
           {
-            "name": "공고문_ AI융합교육센터(구 창신초) 내진성능평가 및 구조설계 용역.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01872221&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+            "name": "(입찰 재공고문) 첨단뿌리공정·AI융합 마이크로디그리 교육콘텐츠 고도화 용역.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873357&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
           },
           {
-            "name": "(미래학교공간혁신추진단) 과업설명서(AI융합교육센터_구창신초 내진성능평가 및 구조설계용역).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01872221&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
-          },
-          {
-            "name": "(미래학교공간혁신추진단) 산출서(AI융합교육센터_구창신초 내진성능평가 및 구조설계용역).xlsx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01872221&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+            "name": "(과업 지시서) 첨단뿌리공정·AI융합 마이크로디그리 교육콘텐츠 고도화 용역.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873357&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
           }
         ],
-        "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
-        "industry_limit": true,
+        "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+        "industry_limit": false,
         "participation_limit": false,
         "record_limit": false,
         "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00301494",
+        "plan_no": "R26DD20940538",
         "biz": "servc",
-        "asign_budget_eok": 0.4125,
-        "presmpt_eok": 0.375,
+        "asign_budget_eok": 0.4,
+        "presmpt_eok": 0.3636,
         "budget_kind": "배정예산",
         "source": "g2b_api"
       },
@@ -2797,457 +2824,22 @@
       ]
     },
     {
-      "id": "R26BK01863175-000",
-      "bid_no": "R26BK01863175",
+      "id": "R26BK01854489-000",
+      "bid_no": "R26BK01854489",
       "bid_ord": "000",
-      "title": "2027년 ~ 2028년 오산AI코딩에듀랩 청소 용역(장기계속계약)",
-      "org": "경기도 오산시",
+      "title": "2026년 부산수학문화관 AI디지털 전시 콘텐츠 개발 제작 및 설치 제안요청서",
+      "org": "부산광역시교육청 부산광역시교육청창의융합교육원",
       "scope": "AI SW 확대",
-      "nature": null,
+      "nature": "연구·교육·행사",
       "fields": [
         "AI 일반"
       ],
-      "budget_eok": 0.9286,
-      "notice_date": "2026-12-02",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "수의계약",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863175&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 47,
-      "fit_reasons": [
-        "솔루션 Code Assistant(S) · AI코딩",
-        "사업유형 기타",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.9억 < 최소 3억",
-        "자격 미확인 (업종 제한 — 공고서 확인)",
-        "구축·제품 중심 사업 아님(검토)",
-        "예산 0.9억"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "과업지시서(2027-2028년 오산AI코딩에듀랩 청소용역).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "도급계약 일반조건 및 특수조건.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          },
-          {
-            "name": "상생결제 안내문.zip",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
-          },
-          {
-            "name": "내역서(2027년~2028년 오산AI코딩에듀랩 청소용역)(공고).xlsx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
-          },
-          {
-            "name": "★입찰공고문(2027년~2028년 오산AI코딩에듀랩 청소 용역).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=03"
-          },
-          {
-            "name": "★입찰공고문(2027년~2028년 오산AI코딩에듀랩 청소 용역).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=03"
-          }
-        ],
-        "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(없음)공동수급불허",
-        "prespec_no": "R26BD00308343",
-        "plan_no": "R26DD20949093",
-        "biz": "servc",
-        "asign_budget_eok": 0.9286,
-        "presmpt_eok": 0.8442,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.9억 < 최소 3억"
-      ]
-    },
-    {
-      "id": "R26BK01866488-000",
-      "bid_no": "R26BK01866488",
-      "bid_ord": "000",
-      "title": "생성형 AI API 이용 크레딧",
-      "org": "한국기술교육대학교",
-      "scope": "생성형·Agent",
-      "nature": null,
-      "fields": [
-        "생성형·LLM"
-      ],
-      "budget_eok": 0.95,
-      "notice_date": "2026-11-30",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "수의계약",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866488&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 49,
-      "fit_reasons": [
-        "솔루션 GenMate(S) · 챗봇",
-        "운영·용역 — 구축·제품 비중 불명확",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.9억 < 최소 3억",
-        "운영·단순 용역(구축·제품 비중 불명확)",
-        "예산 0.9억"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "1. 공고서(원본).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
-          },
-          {
-            "name": "2. 공고서(변환본).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
-          },
-          {
-            "name": "3. 규격서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
-          }
-        ],
-        "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
-        "joint_method": "(없음)공동수급불허",
-        "prespec_no": "R26BD00301183",
-        "plan_no": "R26DD20932062",
-        "biz": "thng",
-        "asign_budget_eok": 0.95,
-        "presmpt_eok": 0.8636,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice",
-        "updated_at": "2026-11-30T11:44:10Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 한국기술교육대학교 AI 챗봇의 안정적인 서비스 제공을 위해 OpenAI 및 Anthropic Claude의 공식 API 이용 크레딧을 구매하는 사업입니다. 발주기관이 기존에 보유한 서비스별 결제 계정에 직접 충전하는 방식으로 공급됩니다. 시스템 개발이나 플랫폼 제공, 운영관리 및 유지보수 용역은 포함되지 않는 순수 크레딧 공급 계약입니다.",
-        "tasks": [
-          "OpenAI API 크레딧 충전 (USD 28,000)",
-          "Anthropic Claude API 크레딧 충전 (USD 28,000)",
-          "발주기관 기존 결제 계정 대상 분할/직접 충전",
-          "충전 결과 증빙자료 제출 및 정상 작동 확인"
-        ],
-        "tech": [
-          "OpenAI API",
-          "Anthropic Claude API",
-          "SaaS API"
-        ],
-        "requirements": [
-          "인공지능(AI)소프트웨어(4323269801) 입찰참가자격 등록업체",
-          "소프트웨어사업자(컴퓨터관련서비스사업[업종코드: 1468]) 등록업체",
-          "소기업 및 소상공인 확인서 소지업체",
-          "조세포탈 등 유죄판결 확정 후 2년 미경과자"
-        ],
-        "evaluation": "예정가격의 88% 이상 최저가격으로 견적서를 제출한 자를 계약상대자로 결정하는 제한적 최저가(수의계약) 방식입니다.",
-        "cautions": [
-          "공동계약 불가",
-          "크레딧 충전 후 기존 API Key 및 서비스 연동이 변경 없이 유지되어야 함",
-          "1순위 낙찰 대상자는 연락 수신 후 7일 이내 물품공급 가능여부 통보 필요 (낙찰 포기 시 향후 본교 공고 참여 제한)",
-          "발주기관의 사전 승인 시 회차별 분할 충전 가능"
-        ],
-        "period": "계약일로부터 30일",
-        "condition_flags": [
-          "중소기업 제한 언급"
-        ],
-        "files": [
-          {
-            "name": "3. 규격서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
-          },
-          {
-            "name": "1. 공고서(원본).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
-          },
-          {
-            "name": "2. 공고서(변환본).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
-          }
-        ]
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.9억 < 최소 3억"
-      ]
-    },
-    {
-      "id": "R26BK01863111-000",
-      "bid_no": "R26BK01863111",
-      "bid_ord": "000",
-      "title": "한기대와 함께하는 천안시 AI 인재양성 프로젝트 운영(재공고)",
-      "org": "한국기술교육대학교산학협력단",
-      "scope": "AI SW 확대",
-      "nature": null,
-      "fields": [
-        "AI 일반"
-      ],
-      "budget_eok": 0.65,
-      "notice_date": "2026-11-27",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
+      "budget_eok": 2.21,
+      "notice_date": "2026-11-26",
+      "close_at": "2026-12-08 16:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 17:00",
       "contract_method": "제한경쟁",
-      "ntce_kind": "재공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01863111&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 20,
-      "fit_reasons": [
-        "솔루션 미매칭",
-        "사업유형 기타",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.7억 < 최소 3억",
-        "구축·제품 중심 사업 아님(검토)",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 0.7억"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "0. 공고문_천안시 AI 인재양성 프로젝트 운영(재공고).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863111&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "0. 공고문_천안시 AI 인재양성 프로젝트 운영(재공고).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863111&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "1. 제안요청서.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863111&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          },
-          {
-            "name": "2. 긴급입찰공고사유서.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863111&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 20.0,
-        "tech_rate": 80.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
-        "industry_limit": false,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(없음)공동수급불허",
-        "prespec_no": "R26BD00296016",
-        "plan_no": "R26DD20920530",
-        "biz": "servc",
-        "asign_budget_eok": 0.65,
-        "presmpt_eok": 0.5909,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.7억 < 최소 3억"
-      ]
-    },
-    {
-      "id": "R26BK01862905-000",
-      "bid_no": "R26BK01862905",
-      "bid_ord": "000",
-      "title": "[재공고] 한경국립대학교 AI융합학부 그래픽소프트웨어(Advanced TCAD 등) 구매",
-      "org": "한경국립대학교",
-      "scope": "AI SW 확대",
-      "nature": null,
-      "fields": [
-        "AI 일반"
-      ],
-      "budget_eok": 0.3378,
-      "notice_date": "2026-11-27",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "재공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01862905&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 20,
-      "fit_reasons": [
-        "솔루션 미매칭",
-        "사업유형 기타",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.3억 < 최소 3억",
-        "구축·제품 중심 사업 아님(검토)",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 0.3억"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "2. 제안요청서_2단계 경쟁입찰(AI융합학부).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862905&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
-          },
-          {
-            "name": "3. 규격서_그래픽소프트웨어.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862905&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
-          },
-          {
-            "name": "1. 공고서_[재공고]한경국립대학교 AI융합학부 그래픽소프트웨어(Advanced TCAD 등) 구매.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862905&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
-          },
-          {
-            "name": "1. 공고서_[재공고]한경국립대학교 AI융합학부 그래픽소프트웨어(Advanced TCAD 등) 구매.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862905&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
-          }
-        ],
-        "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
-        "joint_method": "(없음)공동수급불허",
-        "plan_no": "R26DD20936460",
-        "biz": "thng",
-        "asign_budget_eok": 0.3378,
-        "presmpt_eok": 0.3071,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.3억 < 최소 3억"
-      ]
-    },
-    {
-      "id": "R26BK01861553-000",
-      "bid_no": "R26BK01861553",
-      "bid_ord": "000",
-      "title": "2026년 첨단제작 집중지원 영화 〈바위〉 AI 활용 제작 용역 입찰공고",
-      "org": "주식회사 영화적순간",
-      "scope": "AI SW 확대",
-      "nature": null,
-      "fields": [
-        "AI 일반"
-      ],
-      "budget_eok": 0.616,
-      "notice_date": "2026-11-27",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "일반경쟁",
-      "ntce_kind": "재공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861553&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 20,
-      "fit_reasons": [
-        "솔루션 미매칭",
-        "사업유형 기타",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.6억 < 최소 3억",
-        "구축·제품 중심 사업 아님(검토)",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 0.6억"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "1. 재공고문_영화바위_AI제작_영화적순간.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861553&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "2. 재공고_제안요청서_영화바위_AI제작_영화적순간.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861553&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "1. 재공고문_영화바위_AI제작_영화적순간.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861553&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 20.0,
-        "tech_rate": 80.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
-        "industry_limit": false,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(없음)공동수급불허",
-        "prespec_no": "R26BD00299915",
-        "plan_no": "R26DD20929153",
-        "biz": "servc",
-        "asign_budget_eok": 0.616,
-        "presmpt_eok": 0.56,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.6억 < 최소 3억"
-      ]
-    },
-    {
-      "id": "R26BK01859839-000",
-      "bid_no": "R26BK01859839",
-      "bid_ord": "000",
-      "title": "[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축",
-      "org": "한라대학교",
-      "scope": "AI SW 확대",
-      "nature": "시스템 구축·고도화",
-      "fields": [
-        "비전·영상"
-      ],
-      "budget_eok": 0.9,
-      "notice_date": "2026-11-27",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "일반경쟁",
       "ntce_kind": "등록공고",
       "winner": null,
       "first_rank": null,
@@ -3257,7 +2849,7 @@
       "award_amount_eok": null,
       "award_to_budget_pct": null,
       "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859839&bidPbancOrd=000",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01854489&bidPbancOrd=000",
       "hw_included": false,
       "soft_excluded": false,
       "exclude_reason": null,
@@ -3267,195 +2859,66 @@
         "솔루션 미매칭",
         "사업유형 구축·개발",
         "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.9억 < 최소 3억",
+        "예산 2.2억 < 최소 3억",
         "GenON S/A 솔루션 신호 없음",
-        "예산 0.9억"
+        "예산 2.2억"
       ],
       "payload": {
         "notice_files": [
           {
-            "name": "1. 입찰공고문_[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859839&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+            "name": "2026년 부산수학문화관 AI디지털 전시 콘텐츠 개발 제작 및 설치 전자입찰 공고문(긴급 협상에 의한 계약).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854489&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           },
           {
-            "name": "2. 과업지시서_[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859839&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+            "name": "과업지시서_변경(2026년 부산수학문화관 AI·디지털 전시 콘텐츠 개발·제작 및 설치)용량.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854489&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
           },
           {
-            "name": "1. 입찰공고문_[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859839&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+            "name": "2026년 부산수학문화관 AI디지털 전시 콘텐츠 개발 제작 및 설치 전자입찰 공고문(긴급 협상에 의한 계약).pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854489&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+          },
+          {
+            "name": "제안요청서_변경(2026년 부산수학문화관 AI·디지털 전시 콘텐츠 개발·제작 및 설치).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854489&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
           }
         ],
-        "price_rate": 20.0,
-        "tech_rate": 80.0,
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
         "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
         "industry_limit": false,
         "participation_limit": false,
         "record_limit": false,
-        "joint_method": "(없음)공동수급불허",
-        "prespec_no": "R26BD00303856",
-        "plan_no": "R26DD20946894",
+        "joint_method": "(전자)공동이행 또는 분담이행",
+        "prespec_no": "R26BD00304436",
+        "plan_no": "R26DD20939706",
         "biz": "servc",
-        "asign_budget_eok": 0.9,
-        "presmpt_eok": 0.8182,
+        "asign_budget_eok": 2.21,
+        "presmpt_eok": 2.0091,
         "budget_kind": "배정예산",
         "source": "g2b_api"
       },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice",
-        "updated_at": "2026-11-29T10:26:37Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 철도 기관사의 휴먼에러 예방 및 안전운전을 지원하기 위해 1차년도 차내 데이터 분석 체계와 연계되는 열차 전방 운행 환경 통합 분석 AI 모델 및 데모 시스템을 구축하는 사업입니다. 전방영상 데이터 확보 및 AI 분석 모델 개발, 실시간 시각화 데모 UI 및 운전실 기기 위치 라벨링 프로그램 개발을 주요 과업으로 포함합니다.",
-        "tasks": [
-          "열차 외부 데이터 표준 정의 및 연계 설계",
-          "전방영상 확보 및 전처리 정제",
-          "신호기 및 선로 장애물 AI 분석 모델 개발",
-          "실시간 오버레이 데모 UI 구현",
-          "운전실 영상 기기위치 라벨링 프로그램 개발",
-          "프로그램 등록 및 학술 논문 집필 지원"
-        ],
-        "tech": [
-          "AI 영상 분석",
-          "객체 탐지 (Object Detection)",
-          "실시간 오버레이 UI",
-          "FTS 모의운전연습기",
-          "RailSem19 / OSDaR23 데이터셋",
-          "데이터 전처리 모듈"
-        ],
-        "requirements": [
-          "국가계약법 시행령 제12조 및 시행규칙 제14조에 따른 경쟁입찰 참가자격을 갖춘 업체",
-          "부정당업자 제재, 휴·폐업, 영업정지, 법정관리 등 참가자격 제한 사유가 없는 업체",
-          "입찰 금액의 5% 이상에 해당하는 입찰이행보증보험증권 제출 가능 업체",
-          "논문 지원을 위한 기술 인력 지원(최대 1명/1개월 이하) 가능 업체"
-        ],
-        "evaluation": "기술능력평가(80%)와 입찰가격평가(20%)를 합산하여 종합 1순위 업체부터 순차적으로 협상하여 결정하는 협상에 의한 계약 방식입니다.",
-        "cautions": [
-          "공동계약(공동이행) 불가",
-          "낙찰자는 낙찰일로부터 7일 이내에 계약을 체결해야 하며 미체결 시 입찰보증금 귀속 및 부정당업자 제재 처분",
-          "사업 완료일로부터 1년간 무상 유지보수 의무 수행",
-          "구축된 결과물 및 소프트웨어 저작권은 한라대학교(산학협력단)에 귀속"
-        ],
-        "period": "계약일로부터 2027년 1월 31일까지",
-        "condition_flags": [],
-        "files": [
-          {
-            "name": "2. 과업지시서_[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859839&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "1. 입찰공고문_[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859839&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          }
-        ]
-      },
       "fit_stops": [
         "일정 미충족 (마감까지 영업일 0일)",
-        "예산 0.9억 < 최소 3억"
+        "예산 2.2억 < 최소 3억"
       ]
     },
     {
-      "id": "R26BK01855364-000",
-      "bid_no": "R26BK01855364",
+      "id": "R26BK01853024-000",
+      "bid_no": "R26BK01853024",
       "bid_ord": "000",
-      "title": "경찰대학 치안정책연구소 치안AI연구센터 전산장비 유지보수 용역",
-      "org": "경찰청 경찰대학",
+      "title": "2027~2028년 AI 민원상담시스템 유지관리",
+      "org": "서울특별시 서울아리수본부",
       "scope": "AI SW 확대",
       "nature": "운영·유지보수",
       "fields": [
         "AI 일반"
       ],
-      "budget_eok": 0.9297,
-      "notice_date": "2026-11-25",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01855364&bidPbancOrd=000",
-      "hw_included": false,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 17,
-      "fit_reasons": [
-        "솔루션 미매칭",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: GPU·서버 등 HW 구매가 예산의 중심인 사업",
-        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
-        "예산 0.9억 < 최소 3억",
-        "운영·단순 용역(구축·제품 비중 없음)",
-        "자격 미확인 (업종 제한 — 공고서 확인)",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 0.9억"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "입찰공고문(치안AI센터).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855364&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문(치안AI센터).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855364&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855364&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          },
-          {
-            "name": "기술지원 협약서(27년).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855364&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00303241",
-        "plan_no": "R26DD20937080",
-        "biz": "servc",
-        "asign_budget_eok": 0.9297,
-        "presmpt_eok": 0.8452,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: GPU·서버 등 HW 구매가 예산의 중심인 사업",
-        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
-        "예산 0.9억 < 최소 3억",
-        "운영·단순 용역(구축·제품 비중 없음)"
-      ]
-    },
-    {
-      "id": "R26BK01850957-000",
-      "bid_no": "R26BK01850957",
-      "bid_ord": "000",
-      "title": "AI기반 수중물체 탐지체계 개발을 위한 수중타겟 실해역 설치 및 측면주사소나를 이용한 학습용 수중음향 데이터 취득 용역",
-      "org": "한국해양과학기술원 부설 선박해양플랜트연구소",
-      "scope": "AI SW 확대",
-      "nature": "시스템 구축·고도화",
-      "fields": [
-        "AI 일반"
-      ],
-      "budget_eok": 3.3282,
+      "budget_eok": 7.364,
       "notice_date": "2026-11-24",
-      "close_at": "2026-12-08 10:00",
+      "close_at": "2026-12-08 16:00",
       "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "일반경쟁",
+      "open_at": "2026-12-08 17:00",
+      "contract_method": "제한경쟁",
       "ntce_kind": "재공고",
       "winner": null,
       "first_rank": null,
@@ -3465,96 +2928,102 @@
       "award_amount_eok": null,
       "award_to_budget_pct": null,
       "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850957&bidPbancOrd=000",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01853024&bidPbancOrd=000",
       "hw_included": false,
       "soft_excluded": false,
       "exclude_reason": null,
       "fit_verdict": "NO-GO",
-      "fit_score": 40,
+      "fit_score": 71,
       "fit_reasons": [
-        "솔루션 미매칭",
-        "사업유형 구축·개발",
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
+        "솔루션 GenMate(S) · 챗봇",
+        "운영·용역이나 구축·제품 비중 확인(예외)",
         "일정 미충족 (마감까지 영업일 0일)",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 3.3억 소규모·레퍼런스 — 구간 기본 REVIEW",
-        "실적 업종(해양·물류)"
+        "회피 규칙 예외 검토: 타사가 구축한 시스템의 단순 운영·유지보수",
+        "예산 7.4억 소규모·레퍼런스 — 구간 기본 REVIEW",
+        "기존 고객 기관"
       ],
       "payload": {
         "notice_files": [
           {
-            "name": "재공고서(기관평가_공동불허_업종).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850957&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+            "name": "10.공고문(2027~2028년 AI 민원상담시스템 유지관리)_재공고.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           },
           {
-            "name": "재공고서(기관평가_공동불허_업종).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850957&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+            "name": "2.(제안요청서)2027~2028년 제안요청서_AI민원상담시스템 유지관리 용역.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "12.단가산출서(나라장터 공개용).xlsx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          },
+          {
+            "name": "10.공고문(2027~2028년 AI 민원상담시스템 유지관리)_재공고.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
           }
         ],
-        "price_rate": 20.0,
-        "tech_rate": 80.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
-        "industry_limit": true,
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+        "industry_limit": false,
         "participation_limit": false,
         "record_limit": false,
-        "joint_method": "(없음)공동수급불허",
-        "prespec_no": "R26BD00288778",
+        "joint_method": "(전자)공동이행",
+        "plan_no": "R26DD20922888",
         "biz": "servc",
-        "asign_budget_eok": 3.3282,
-        "presmpt_eok": 3.0,
+        "asign_budget_eok": 7.364,
+        "presmpt_eok": 6.6945,
         "budget_kind": "배정예산",
         "source": "g2b_api"
       },
       "rfp_summary": {
         "status": "ok",
-        "source": "notice+prespec",
-        "updated_at": "2026-11-24T12:34:51Z",
+        "source": "notice",
+        "updated_at": "2026-11-24T12:33:31Z",
         "model": "gemini-3.5-flash",
-        "overview": "본 사업은 AI 기반 수중기뢰 탐지시스템 개발을 위한 학습용 수중음향 데이터 확보를 목적으로 합니다. 실해역에 기뢰 및 잠수함 축소모형 수중타겟을 설치·회수하고, ROV 및 AUV 등 무인체계에 측면주사소나를 탑재하여 음향영상 데이터를 취득하고 처리합니다.",
+        "overview": "본 사업은 서울특별시 서울아리수본부의 AI 민원상담시스템(챗봇, 상담도우미, 민원통계분석 등) 및 디지털ARS시스템의 안정적 운영과 성능 향상을 목적으로 합니다. 2027년부터 2028년까지 2년간 장기계속계약으로 진행되며, HW·SW 점검, 장애 대응, 기능 보강 및 타 시스템 연계 유지관리를 수행합니다.",
         "tasks": [
-          "수중타겟(기뢰·잠수함 축소모형) 실해역 설치 및 회수",
-          "ROV 제공 및 측면주사소나 탑재·인터페이스 구성",
-          "무인체계(ROV·AUV) 실해역 운용 및 음향영상 데이터 취득",
-          "소나 데이터 처리 및 모자이크 영상 생성",
-          "XTF 포맷 변환 및 데이터 품질 관리",
-          "LIG D&A AUV 데이터 획득 지원"
+          "AI 민원상담 및 디지털ARS 시스템 유지관리",
+          "HW 및 상용SW 정기·예방 점검 및 장애 관리",
+          "챗봇 대화 모델 추가 및 답변 수정",
+          "상담도우미 STT 성능 개선 튜닝",
+          "민원통계분석 및 디지털ARS 기능 개선",
+          "연계시스템 기능 유지 및 데이터 품질 관리"
         ],
         "tech": [
-          "측면주사소나(Side Scan Sonar)",
-          "ROV(원격무인잠수정)",
-          "AUV(자율무인잠수정)",
-          "EdgeTech 7125i",
-          "Hypack",
-          "XTF 포맷"
+          "STT 솔루션",
+          "AI 대화엔진",
+          "디지털ARS",
+          "Redhat / CentOS Linux",
+          "WebtoB / JEUS",
+          "DAmo DB보안"
         ],
         "requirements": [
-          "학술·연구용역(업종코드 1169) 나라장터 경쟁입찰참가자격 등록 업체",
-          "자세 안정화, 추력 64kgf 이상, 정점유지, 자율항법 사양을 충족하는 ROV 보유",
-          "ROV superintendent 1인 이상(박사/기술사 또는 경력 15년 이상) 포함 전문인력 보유",
-          "국가계약법 시행령 제12조에 따른 자격 요건 구비"
+          "소프트웨어사업자(컴퓨터관련서비스사업) 등록 업체",
+          "직접생산확인증명서(정보시스템개발서비스 또는 정보인프라구축서비스) 보유 업체",
+          "중소기업자(대기업 및 중견기업 참가 불가)",
+          "공동수급(공동이행방식) 가능 (5개사 이내, 구성원별 최소 지분율 5% 이상)",
+          "PM은 주사업자 소속 중급 이상 기술자 지정 및 본부 기술지원 인력 1명 투입"
         ],
-        "evaluation": "기술능력평가 80%와 입찰가격평가 20%를 합산하여 평가하며, 기술평가 배점한도의 85% 이상인 자 중 고득점순으로 협상을 진행하는 협상에 의한 계약방식입니다.",
+        "evaluation": "기술능력평가 90점(정량 20점, 정성 70점)과 입찰가격평가 10점을 합산해 기술평가 배점한도의 85% 이상인 업체 중 고득점순으로 협상하여 낙찰자를 결정합니다.",
         "cautions": [
-          "공동수급(공동이행방식) 허용 불가",
-          "원칙적으로 하도급 불허 (필요시 사전 협의 및 승인 필요)",
-          "취득·생성된 음향영상 데이터 및 성과물의 지식재산권은 연구소(KRISO)에 귀속 및 보안규정 준수",
-          "최종 납품 후 1년간 하자담보책임 적용"
+          "회계연도 시작 전 계약 사업으로 예산 확정 결과에 따라 계약금액이 조정되거나 예산 미확정 시 계약 효력이 상실될 수 있음",
+          "G2B 나라장터 입찰금액과 발주부서에 제출하는 가격제안서 금액이 불일치할 경우 입찰 무효 처리됨",
+          "하도급 시 사전 승인을 받아야 하며 하도급 비율 50% 초과 금지 및 재하도급은 원칙적으로 불허됨",
+          "계약 체결 후 상용SW/HW 제조사(또는 공급사)의 물품공급 및 기술지원확약서를 제출해야 함"
         ],
-        "period": "본 과업은 2027년 12월 30일까지로 한다",
+        "period": "2027.01.01.~2028.12.31. (2년, 장기계속계약)",
         "condition_flags": [
           "하도급 제한 언급"
         ],
         "files": [
           {
-            "name": "제안요청서(최종제출).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=3"
+            "name": "2.(제안요청서)2027~2028년 제안요청서_AI민원상담시스템 유지관리 용역.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
           },
           {
-            "name": "과업지시서 1부.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00288778&fileType=BFDTL&fileSeq=2"
-          },
-          {
-            "name": "재공고서(기관평가_공동불허_업종).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850957&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+            "name": "10.공고문(2027~2028년 AI 민원상담시스템 유지관리)_재공고.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           }
         ]
       },
@@ -3563,21 +3032,21 @@
       ]
     },
     {
-      "id": "R26BK01834827-000",
-      "bid_no": "R26BK01834827",
+      "id": "R26BK01870740-000",
+      "bid_no": "R26BK01870740",
       "bid_ord": "000",
-      "title": "2027년 AI데이터안심활용센터 운영 및 유지보수",
-      "org": "한국지능정보사회진흥원",
+      "title": "고성능 AI 교육용 시스템",
+      "org": "광주과학기술원",
       "scope": "AI SW 확대",
-      "nature": "운영·유지보수",
+      "nature": "연구·교육·행사",
       "fields": [
         "AI 일반"
       ],
-      "budget_eok": 14.5052,
-      "notice_date": "2026-11-18",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
+      "budget_eok": 1.9106,
+      "notice_date": "2026-12-01",
+      "close_at": "2026-12-09 10:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 11:00",
       "contract_method": "제한경쟁",
       "ntce_kind": "등록공고",
       "winner": null,
@@ -3588,242 +3057,71 @@
       "award_amount_eok": null,
       "award_to_budget_pct": null,
       "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01834827&bidPbancOrd=000",
-      "hw_included": true,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "NO-GO",
-      "fit_score": 39,
-      "fit_reasons": [
-        "솔루션 미매칭",
-        "운영·용역이나 구축·제품 비중 확인(예외)",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
-        "자격 미확인 (업종 제한 — 공고서 확인)",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 14.5억 주력 (공공 낙찰 실적 구간)"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "공고서(국가SW,중기간,20억미만,발표,긴급,차등)_정보시스템유지관리서비스.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834827&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "공고서(국가SW,중기간,20억미만,발표,긴급,차등)_정보시스템유지관리서비스.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834827&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00297042",
-        "plan_no": "R26DD20918790",
-        "biz": "servc",
-        "asign_budget_eok": 14.5052,
-        "presmpt_eok": 13.0863,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice+prespec",
-        "updated_at": "2026-11-20T08:18:23Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 AI데이터안심활용센터의 기구축 인프라와 미개방 민감데이터 분석 환경을 지속적이고 안정적으로 운영 및 유지보수하는 사업입니다. 데이터안심구역 통합관리포털 운영, 가명정보 결합 지원, 인재양성 교육 및 AI라운지 운영 등 전 주기 안심 활용 서비스를 제공합니다.",
-        "tasks": [
-          "AI데이터안심활용센터 인프라 및 기반설비 유지보수",
-          "데이터안심구역 통합관리포털 운영 및 유지관리",
-          "미개방 민감데이터 분석 및 가명정보 결합 지원",
-          "데이터+AI 크리에이터 캠프 및 교육 프로그램 운영",
-          "AI라운지 운영 및 네트워킹 프로그램 기획",
-          "비식별처리솔루션 상시 기술지원"
-        ],
-        "tech": [
-          "클라우드 인프라",
-          "비식별처리솔루션(UDMaster)",
-          "암호화솔루션(D'amo)",
-          "데이터결합솔루션(IDS)",
-          "RDB(MySQL)",
-          "GPU 자원"
-        ],
-        "requirements": [
-          "판교 센터 현장 상주 근무",
-          "사업관리자(PM)는 공동수급체 대표자 소속 재직자",
-          "소프트웨어진흥법에 따른 소프트웨어 기술자 자격",
-          "전문분야 2년 이상 경력자 배치 권고",
-          "AI 윤리 및 개인정보보호 교육 필수 이수"
-        ],
-        "evaluation": "우선협상대상자를 선정하여 과업내용 및 투입인력 협의 후 계약을 체결하는 방식으로 진행됩니다.",
-        "cautions": [
-          "계약 체결 지연 시 실제 용역개시일부터 일할 정산하여 대금 지급",
-          "국회 예산 심의 결과에 따라 사업 예산 및 과업 내용 조정 가능",
-          "판교 센터 현장 상주 근무 원칙 및 정보보호 준수",
-          "하도급 관련 법령 준수 및 대금 직불 시스템 이용"
-        ],
-        "period": "2027년 1월 1일 ~ 2027년 12월 31일",
-        "condition_flags": [],
-        "files": [
-          {
-            "name": "[제안요청서] 2027년 AI데이터안심활용지원센터 운영 및 유지보수.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00297042&fileType=BFDTL&fileSeq=1"
-          },
-          {
-            "name": "[긴급입찰사유서] 2027년 ai데이터안심활용센터 운영 및 유지보수.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00297042&fileType=BFDTL&fileSeq=2"
-          }
-        ]
-      },
-      "fit_stops": [
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: 타사가 구축한 시스템의 단순 운영·유지보수"
-      ]
-    },
-    {
-      "id": "R26BK01795021-000",
-      "bid_no": "R26BK01795021",
-      "bid_ord": "000",
-      "title": "27년 AI 규제정보시스템 운영 및 유지관리 사업",
-      "org": "국무조정실",
-      "scope": "AI SW 확대",
-      "nature": "운영·유지보수",
-      "fields": [
-        "AI 일반"
-      ],
-      "budget_eok": 7.1527,
-      "notice_date": "2026-10-28",
-      "close_at": "2026-12-08 10:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 11:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01795021&bidPbancOrd=000",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01870740&bidPbancOrd=000",
       "hw_included": false,
       "soft_excluded": false,
       "exclude_reason": null,
       "fit_verdict": "NO-GO",
-      "fit_score": 52,
+      "fit_score": 20,
       "fit_reasons": [
-        "솔루션 GenOS(S) · 생성형, LLM",
-        "운영·용역 — 구축·제품 비중 불명확",
-        "자격 미충족 (직접생산확인 없음(정보시스템유지관리서비스))",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
-        "운영·단순 용역(구축·제품 비중 불명확)",
-        "예산 7.2억 소규모·레퍼런스 — 구간 기본 REVIEW"
+        "솔루션 미매칭",
+        "사업유형 연구·교육·행사",
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.9억 < 최소 3억",
+        "구축·제품 중심 사업 아님(검토)",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 1.9억"
       ],
       "payload": {
         "notice_files": [
           {
-            "name": "(공고서) 용역_협상_SWO_국가_제한_국내_유지관리_1468_20억미만_공동이행_하도급X_차등3점_온발.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795021&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+            "name": "고성능 AI 교육용 시스템 - (규가동)공고문.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870740&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
           },
           {
-            "name": "(공고서) 용역_협상_SWO_국가_제한_국내_유지관리_1468_20억미만_공동이행_하도급X_차등3점_온발.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795021&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+            "name": "고성능 AI 교육용 시스템 - (규가동)공고문.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870740&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+          },
+          {
+            "name": "고성능 AI 교육용 시스템 - 용도설명서 및 상세규격서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870740&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+          },
+          {
+            "name": "고성능 AI 교육용 시스템 - 규격·가격 동시입찰 제안서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01870740&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
           }
         ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00278985",
-        "plan_no": "R26DD20880653",
-        "biz": "servc",
-        "asign_budget_eok": 7.1527,
-        "presmpt_eok": 6.4455,
+        "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00306331",
+        "plan_no": "R26DD20944298",
+        "biz": "thng",
+        "asign_budget_eok": 1.9106,
+        "presmpt_eok": 1.7369,
         "budget_kind": "배정예산",
         "source": "g2b_api"
       },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice+prespec",
-        "updated_at": "2026-11-03T06:54:40Z",
-        "model": "gemini-3.5-flash",
-        "overview": "본 사업은 생성형 AI 기반 AI 규제정보분석시스템의 24시간 365일 안정적 운영과 규제 데이터 최신성을 상시 유지하기 위해 추진됩니다. 응용SW, 민관협력형(PPP) 클라우드 인프라, 생성형 AI 서비스(RAG 데이터 및 LLM 모델 등) 전반에 대한 종합적인 운영 및 유지관리를 수행합니다.",
-        "tasks": [
-          "AI 규제정보분석시스템 운영 및 유지관리",
-          "생성형 AI RAG 데이터 및 파이프라인 관리",
-          "LLM 모델 최적화 및 API 관리",
-          "민관협력형(PPP) 클라우드 자원 및 보안 관리",
-          "장애 대응 및 Help Desk 운영",
-          "데이터베이스 표준 및 품질 관리"
-        ],
-        "tech": [
-          "LLM",
-          "RAG",
-          "Vector DB",
-          "Graph DB",
-          "LLMOps",
-          "PPP 클라우드"
-        ],
-        "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록",
-          "직접생산확인증명서(정보시스템유지관리서비스 8111189901) 소지",
-          "중·소기업·소상공인 확인서 소지 (대기업 및 중견기업 참여 불가)",
-          "공동수급(공동이행방식) 5개사 이하 구성 (최소 지분율 10% 이상)",
-          "수행사 및 공동수급원 소속 정규직 인력 투입"
-        ],
-        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 평가하며, 기술평가 순위별로 3점의 차등점수제가 적용되는 협상에 의한 계약입니다.",
-        "cautions": [
-          "하도급이 불허되는 사업임 (상용 SW 지원 인력 외 하도급 불가)",
-          "2027년 1월 19일 이후 계약 체결 시 실제 용역 제공일수에 따라 일할 계산하여 정산",
-          "누출금지 대상정보 무단 누출 시 입찰참가자격 제한 및 보안 위약금 부과",
-          "가격입찰서와 제안서 중 하나라도 미제출 시 입찰 무효 처리"
-        ],
-        "period": "2027년 1월 19일 ~ 2027년 12월 31일",
-        "condition_flags": [
-          "중소기업 제한 언급",
-          "제안 발표 있음"
-        ],
-        "files": [
-          {
-            "name": "'27년 AI 규제정보시스템 운영 및 유지관리 사업 제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00278985&fileType=BFDTL&fileSeq=1"
-          },
-          {
-            "name": "(공고서) 용역_협상_SWO_국가_제한_국내_유지관리_1468_20억미만_공동이행_하도급X_차등3점_온발.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795021&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          }
-        ]
-      },
       "fit_stops": [
-        "자격 미충족 (직접생산확인 없음(정보시스템유지관리서비스))",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: 타사가 구축한 시스템의 단순 운영·유지보수"
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.9억 < 최소 3억"
       ]
     },
     {
-      "id": "R26BK01861274-000",
-      "bid_no": "R26BK01861274",
+      "id": "R26BK01866213-000",
+      "bid_no": "R26BK01866213",
       "bid_ord": "000",
-      "title": "[경쟁입찰] 여수 스마트 산단 지능형 영상정보기기 HW개발 및 구축",
-      "org": "한전KDN(주)",
-      "scope": "AI SW 확대",
+      "title": "외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라(H.W.) 구축",
+      "org": "대신대학교",
+      "scope": "생성형·Agent",
       "nature": "시스템 구축·고도화",
       "fields": [
-        "비전·영상"
+        "AI 일반"
       ],
-      "budget_eok": 2.1896,
-      "notice_date": "2026-11-27",
-      "close_at": "2026-12-08 11:00",
-      "open_date": "2026-12-08",
-      "open_at": "2026-12-08 12:00",
+      "budget_eok": 1.815,
+      "notice_date": "2026-11-30",
+      "close_at": "2026-12-09 10:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 14:00",
       "contract_method": "제한경쟁",
       "ntce_kind": "등록공고",
       "winner": null,
@@ -3834,137 +3132,693 @@
       "award_amount_eok": null,
       "award_to_budget_pct": null,
       "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01861274&bidPbancOrd=000",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01866213&bidPbancOrd=000",
       "hw_included": true,
       "soft_excluded": false,
       "exclude_reason": null,
       "fit_verdict": "NO-GO",
-      "fit_score": 28,
+      "fit_score": 59,
       "fit_reasons": [
-        "솔루션 미매칭(제외 힌트: CCTV)",
+        "솔루션 GenOS(S) · AI 플랫폼",
         "사업유형 구축·개발",
-        "자격 미충족 (업종 3572)",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: GPU·서버 등 HW 구매가 예산의 중심인 사업",
-        "예산 2.2억 < 최소 3억",
-        "GenON S/A 솔루션 신호 없음",
-        "예산 2.2억"
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.8억 < 최소 3억",
+        "자격 미확인 (업종 0036(정보통신공사업) — 나라장터 등록 미확인)",
+        "예산 1.8억"
       ],
       "payload": {
         "notice_files": [
           {
-            "name": "[업체] 입찰참가 및 계약서 작성 방법_261019.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+            "name": "1. 입찰공고문(긴급).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
           },
           {
-            "name": "★입찰공고_여수 스마트 산단 지능형 영상정보기기 HW개발 및 구축.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+            "name": "1. 입찰공고문(긴급).pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
           },
           {
-            "name": "★입찰공고_여수 스마트 산단 지능형 영상정보기기 HW개발 및 구축.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+            "name": "2. 구매규격서(긴급).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
           },
           {
-            "name": "안전계약 특수조건(2026.10.01부)_공사,용역,설치조건부 자재.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
-          },
-          {
-            "name": "용역계약일반조건(2026.10.19일부).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=05"
-          },
-          {
-            "name": "용역시방서(여수산단 지능형 영상정보기기).hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=05"
-          },
-          {
-            "name": "제안요청서(수요기업 지능형 영상정보 기기 HW 개발 및 구축)_최종_1127.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=05"
-          },
-          {
-            "name": "청렴계약 및 공정거래 이행각서.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=05"
-          },
-          {
-            "name": "한전KDN 협력사 행동규범.pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=9&prcmBsneSeCd=05"
+            "name": "2. 구매규격서(긴급).pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
           }
         ],
-        "price_rate": 20.0,
-        "tech_rate": 80.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(엔지니어링)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00297134",
-        "plan_no": "R26DD20922321",
-        "biz": "servc",
-        "asign_budget_eok": 2.1896,
-        "presmpt_eok": 1.9906,
+        "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+        "joint_method": "(없음)공동수급불허",
+        "plan_no": "R26DD20951330",
+        "biz": "thng",
+        "asign_budget_eok": 1.815,
+        "presmpt_eok": 1.65,
         "budget_kind": "배정예산",
         "source": "g2b_api"
       },
       "rfp_summary": {
         "status": "ok",
         "source": "notice",
-        "updated_at": "2026-11-28T10:29:57Z",
+        "updated_at": "2026-11-30T11:43:30Z",
         "model": "gemini-3.5-flash",
-        "overview": "본 사업은 여수 스마트 산업단지 내 중소형 수요기업과 ESS 시설의 안전 사각지대를 해소하기 위해 맞춤형 AI 지능형 영상정보기기 하드웨어를 개발 및 구축하는 사업입니다. 실시간 AI 영상분석을 통해 작업자의 위험 행동과 화재 징후를 24시간 자동 감시하고, 수집된 데이터를 통합 에너지 안전관리 플랫폼 및 디지털트윈 시스템과 연계합니다.",
+        "overview": "대신대학교의 외국인 유학생 상담 AI 플랫폼 구축을 위한 통합 데이터 인프라(H.W.) 도입 사업입니다. 기존 데이터 증가와 장비 노후화에 대응하여 학사 행정 서비스의 안정성을 확보하는 것을 목적으로 합니다. WEB·WAS·DB 서버, 스토리지, SAN스위치, 이중화 솔루션 등의 구비 및 인프라 설치·설정을 수행합니다.",
         "tasks": [
-          "수요기업 및 ESS 현장실사",
-          "지능형 영상정보기기 HW 개발",
-          "카메라 최적 위치 선정 및 설치",
-          "AI 기반 위험 요소 탐지 모델 탑재",
-          "통합 안전관리 플랫폼 영상 연계",
-          "디지털트윈 시스템 연동"
+          "장비 반입 및 랙 실장",
+          "Windows Server 2025 및 펌웨어 설치",
+          "네트워크 및 RAID 구성",
+          "SAN 존 설정 및 스토리지 볼륨 할당",
+          "DB 서버 이중화 솔루션 설치 및 구성",
+          "통합 동작 및 Fail-over 시험"
         ],
         "tech": [
-          "AI 영상분석",
-          "CCTV",
-          "열화상 감시",
-          "디지털트윈",
-          "UPS",
-          "유무선 네트워크 장치"
+          "x86 서버(Intel Xeon 6)",
+          "SAN 스토리지",
+          "32Gbps FC SAN 스위치",
+          "Active-Standby 서버 이중화 솔루션",
+          "Windows Server 2025",
+          "Oracle DBMS 이중화 지원"
         ],
         "requirements": [
-          "엔지니어링사업(정보통신, 업종코드 3572) 및 정보통신공사업(업종코드 0036) 모두 등록한 자",
-          "엔지니어링사업 정보통신부문 신고 및 정보통신공사업 등록증 보유 업체",
-          "중소기업·소상공인 확인서를 소지한 자",
-          "국가계약법상 부정당업자 제한 및 조세포탈 유죄판결 미해당자"
+          "나라장터 '컴퓨터서버' 물품 입찰참가자격 등록 업체",
+          "정보통신공사업 면허 및 소프트웨어사업자 등록 업체",
+          "중·소기업·소상공인 또는 중견기업 확인서 소지 업체",
+          "품목별 제조사 물품공급·기술지원 확약서 제출 가능 업체",
+          "부정당업자 제재 및 파산·회생 절차가 진행 중이지 않은 업체"
         ],
-        "evaluation": "기술능력평가 80점과 입찰가격평가 20점을 합산하여 평가하며, 기술능력평가 배점한도의 85% 이상인 자 중 고득점 순으로 협상을 진행합니다.",
+        "evaluation": "규격·가격 분리 동시입찰 방식으로 진행되며 규격 적합 판정을 받은 업체 중 예정가격 대비 낙찰하한율 86.245% 이상 최저가순으로 적격심사를 실시해 낙찰자를 결정합니다.",
         "cautions": [
-          "공동수급(공동이행방식, 5개사 이내, 최소 지분율 10% 이상)은 허용되나 원칙적으로 하도급은 불허함",
-          "나라장터를 통한 제안서(온라인 PDF, 300MB 이내) 최종 제출이 완료되어야 가격 투찰이 가능함",
-          "제작 및 수행에 사용되는 HW 및 SW는 모두 정품이어야 하며 저작권·특허권 문제는 제안사 책임임",
-          "중요 질문사항은 문서로 질의해야 법적 효력을 가짐"
+          "규격서 서류는 대신대학교 총무처에 직접 방문 제출해야 함 (우편/전자 제출 불가)",
+          "계약일로부터 10일 이내 설치 완료 준수 (긴급 납품)",
+          "공동수급 및 하도급 금지 (단, 제조사 기술지원 인력의 설치 참여는 예외)",
+          "기존 데이터 이관, DBMS 설치, 앱 개발 및 전산실 공사는 본 사업 범위에서 제외"
         ],
-        "period": "계약 체결일로부터 2026년 12월 28일까지",
+        "period": null,
         "condition_flags": [
           "중소기업 제한 언급",
-          "하도급 제한 언급",
-          "제안 발표 있음"
+          "하도급 제한 언급"
         ],
         "files": [
           {
-            "name": "제안요청서(수요기업 지능형 영상정보 기기 HW 개발 및 구축)_최종_1127.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=05"
+            "name": "2. 구매규격서(긴급).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
           },
           {
-            "name": "★입찰공고_여수 스마트 산단 지능형 영상정보기기 HW개발 및 구축.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
-          },
-          {
-            "name": "[업체] 입찰참가 및 계약서 작성 방법_261019.hwp",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+            "name": "1. 입찰공고문(긴급).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866213&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
           }
         ]
       },
       "fit_stops": [
-        "자격 미충족 (업종 3572)",
-        "일정 미충족 (마감까지 영업일 0일)",
-        "회피: GPU·서버 등 HW 구매가 예산의 중심인 사업",
-        "예산 2.2억 < 최소 3억"
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.8억 < 최소 3억"
+      ]
+    },
+    {
+      "id": "R26BK01858801-000",
+      "bid_no": "R26BK01858801",
+      "bid_ord": "000",
+      "title": "[성장엔진 브랜드 단과대학 및 AI 거점대학 패키지] 기계공학부 수소 품질관리 분석 시스템(GC-MS 기반) 구매",
+      "org": "부산대학교",
+      "scope": "AI SW 확대",
+      "nature": null,
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 1.5813,
+      "notice_date": "2026-11-26",
+      "close_at": "2026-12-09 10:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 11:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01858801&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 20,
+      "fit_reasons": [
+        "솔루션 미매칭",
+        "사업유형 기타",
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.6억 < 최소 3억",
+        "구축·제품 중심 사업 아님(검토)",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 1.6억"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "공고서(질량분석기,제한총액규가,고시미만).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858801&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+          },
+          {
+            "name": "공고서(질량분석기,제한총액규가,고시미만).pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858801&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+          },
+          {
+            "name": "제안서 및 규격서.zip",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858801&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+          }
+        ],
+        "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00303810",
+        "plan_no": "R26DD20929501",
+        "biz": "thng",
+        "asign_budget_eok": 1.5813,
+        "presmpt_eok": 1.4239,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.6억 < 최소 3억"
+      ]
+    },
+    {
+      "id": "R26BK01850857-000",
+      "bid_no": "R26BK01850857",
+      "bid_ord": "000",
+      "title": "AI 기반 도로상태 분석제품 활용 표준화 및  도로포장 유지관리 운영가이드 수립 용역",
+      "org": "주식회사 무한정보기술",
+      "scope": "AI SW 확대",
+      "nature": "운영·유지보수",
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 1.65,
+      "notice_date": "2026-11-24",
+      "close_at": "2026-12-09 10:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 11:00",
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01850857&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 17,
+      "fit_reasons": [
+        "솔루션 미매칭",
+        "일정 미충족 (마감까지 영업일 1일)",
+        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
+        "예산 1.6억 < 최소 3억",
+        "운영·단순 용역(구축·제품 비중 없음)",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 1.6억"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "AI기반_도로상태분석제품_표준화_운영가이드수립용역_공고서_261117.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850857&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "과업지시서_AI 기반 도로상태 분석제품 활용 표준화 및 운영가이드 수립용역_261124.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850857&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "AI기반_도로상태분석제품_표준화_운영가이드수립용역_공고서_261117.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850857&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+        "industry_limit": false,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00301886",
+        "plan_no": "R26DD20941912",
+        "biz": "servc",
+        "asign_budget_eok": 1.65,
+        "presmpt_eok": 1.5,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 1일)",
+        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
+        "예산 1.6억 < 최소 3억",
+        "운영·단순 용역(구축·제품 비중 없음)"
+      ]
+    },
+    {
+      "id": "R26BK01795668-000",
+      "bid_no": "R26BK01795668",
+      "bid_ord": "000",
+      "title": "AI-LXP(AI 개인화 학습성장 플랫폼) 구축 및 일학습병행과정 컨텐츠 개발 사업",
+      "org": "영남이공대학교 산학협력단",
+      "scope": "AI SW 확대",
+      "nature": "시스템 구축·고도화",
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 3.8,
+      "notice_date": "2026-10-28",
+      "close_at": "2026-12-09 12:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 13:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01795668&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 62,
+      "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
+        "솔루션 GenOS(S) · 생성형",
+        "사업유형 구축·개발",
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 3.8억 소규모·레퍼런스 — 구간 기본 REVIEW"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "붙임1 입찰공고.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795668&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "붙임2 제안요청서(최종).hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795668&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "붙임3 계약 관련 제출서류(대학 소정양식).hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795668&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          },
+          {
+            "name": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795668&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 20.0,
+        "tech_rate": 80.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+        "industry_limit": true,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00284173",
+        "plan_no": "R26DD20893991",
+        "biz": "servc",
+        "asign_budget_eok": 3.8,
+        "presmpt_eok": 3.4545,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "rfp_summary": {
+        "status": "ok",
+        "source": "notice",
+        "updated_at": "2026-11-03T06:55:20Z",
+        "model": "gemini-3.5-flash",
+        "overview": "본 사업은 재학생 전체를 대상으로 AI 기반 개인화 학습성장 플랫폼(AI-LXP)을 구축하고 일학습병행과정 43개 교과목의 콘텐츠를 개발하는 용역입니다. AI 기반 강의콘텐츠 자동 생성, 현장 장비 가상 실습 시뮬레이션, 실시간 학습성취도 분석 및 대화형 AI 조교 서비스를 제공합니다. 교내 학사시스템 연동 및 클라우드 기반 운영 환경을 구축하여 개인화된 현장 맞춤형 교육체계를 구현하는 것을 목적으로 합니다.",
+        "tasks": [
+          "AI-LXP 플랫폼 구축",
+          "AI 기반 강의콘텐츠 자동 생성",
+          "현장 장비 가상 실습 구축",
+          "실시간 AI 성취도 분석 및 AI 조교",
+          "일학습병행과정 콘텐츠 개발",
+          "학사시스템 연계 및 클라우드 구축"
+        ],
+        "tech": [
+          "생성형 AI API",
+          "클라우드",
+          "반응형 웹",
+          "OCR",
+          "SSO 연동",
+          "가상 시뮬레이션"
+        ],
+        "requirements": [
+          "소프트웨어사업자(업종코드 1468) 등록 업체",
+          "중소기업 또는 소상공인 확인서 소지 업체",
+          "국가계약법 시행령 제12조 자격 요건 충족 업체"
+        ],
+        "evaluation": "기술평가(80점)와 가격평가(20점)를 합산하여 기술평가 배점한도의 85% 이상인 적격자 중 고득점자 순으로 협상을 실시하는 협상에 의한 계약 방식입니다.",
+        "cautions": [
+          "공동수급(공동도급) 불허 및 사업 전체 하도급 금지",
+          "구축 완료 검수일로부터 1년간 무상 유지보수 및 운영 비용 부담",
+          "개인정보 보호 및 시큐어코딩 등 보안 규정 준수",
+          "시스템 저작재산권은 사업자 귀속이나 대학에 사용·수정 권한 부여"
+        ],
+        "period": "계약일 ~ 2027.2.26",
+        "condition_flags": [
+          "제안 발표 있음"
+        ],
+        "files": [
+          {
+            "name": "붙임2 제안요청서(최종).hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795668&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "붙임1 입찰공고.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795668&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          }
+        ]
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 1일)"
+      ]
+    },
+    {
+      "id": "R26BK01859260-000",
+      "bid_no": "R26BK01859260",
+      "bid_ord": "000",
+      "title": "우송 SW중심대학 AI기초교육 온라인 동영상 콘텐츠 개발",
+      "org": "우송대학교",
+      "scope": "AI SW 확대",
+      "nature": "연구·교육·행사",
+      "fields": [
+        "비전·영상"
+      ],
+      "budget_eok": 0.35,
+      "notice_date": "2026-11-26",
+      "close_at": "2026-12-09 16:00",
+      "open_date": "2026-12-09",
+      "open_at": "2026-12-09 17:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01859260&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 32,
+      "fit_reasons": [
+        "솔루션 미매칭",
+        "사업유형 구축·개발",
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 0.3억 < 최소 3억",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 0.3억"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "입찰공고(13호).pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859260&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "입찰공고(13호).hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859260&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "제안요청서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859260&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 20.0,
+        "tech_rate": 80.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+        "industry_limit": false,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00302614",
+        "plan_no": "R26DD20935625",
+        "biz": "servc",
+        "asign_budget_eok": 0.35,
+        "presmpt_eok": 0.3182,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 0.3억 < 최소 3억"
+      ]
+    },
+    {
+      "id": "R26BK01856819-003",
+      "bid_no": "R26BK01856819",
+      "bid_ord": "003",
+      "title": "2026년 한국영화 첨단제작 집중지원 영화 [심판] AI 제작 용역 입찰공고",
+      "org": "(주)수필름",
+      "scope": "AI SW 확대",
+      "nature": null,
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 1.1,
+      "notice_date": "2026-11-26",
+      "close_at": "2026-12-09 17:00",
+      "open_date": "2026-12-10",
+      "open_at": "2026-12-10 17:00",
+      "contract_method": "일반경쟁",
+      "ntce_kind": "변경공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01856819&bidPbancOrd=003",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 20,
+      "fit_reasons": [
+        "솔루션 미매칭",
+        "사업유형 기타",
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.1억 < 최소 3억",
+        "구축·제품 중심 사업 아님(검토)",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 1.1억"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "공고문_영화 심판_(주)수필름 최종.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856819&bidPbancOrd=003&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "제안요청서_영화 심판_(주)수필름 최종.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856819&bidPbancOrd=003&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "공고문_영화 심판_(주)수필름 최종.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856819&bidPbancOrd=003&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          },
+          {
+            "name": "제안요청서_영화 심판_(주)수필름 최종.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856819&bidPbancOrd=003&fileType=&fileSeq=4&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 20.0,
+        "tech_rate": 80.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+        "industry_limit": false,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00306621",
+        "plan_no": "R26DD20944978",
+        "biz": "servc",
+        "asign_budget_eok": 1.1,
+        "presmpt_eok": 1.0,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 1일)",
+        "예산 1.1억 < 최소 3억"
+      ]
+    },
+    {
+      "id": "R26BK01881429-000",
+      "bid_no": "R26BK01881429",
+      "bid_ord": "000",
+      "title": "2027년 전통사찰 방재시스템(지능형통합관제) 유지보수 용역",
+      "org": "경상남도 진주시",
+      "scope": "AI SW 확대",
+      "nature": "운영·유지보수",
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 0.4585,
+      "notice_date": "2026-12-04",
+      "close_at": "2026-12-10 10:00",
+      "open_date": "2026-12-10",
+      "open_at": "2026-12-10 11:00",
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01881429&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 17,
+      "fit_reasons": [
+        "솔루션 미매칭",
+        "일정 미충족 (마감까지 영업일 2일)",
+        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
+        "예산 0.5억 < 최소 3억",
+        "운영·단순 용역(구축·제품 비중 없음)",
+        "자격 미확인 (업종 제한 — 공고서 확인)",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 0.5억"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "(공고문)2027년 전통사찰 방재시스템(지능형통합관제) 유지보수 용역.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881429&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "(공고문)2027년 전통사찰 방재시스템(지능형통합관제) 유지보수 용역.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881429&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "(설계내역서).xlsx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881429&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+        "industry_limit": true,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(없음)공동수급불허",
+        "plan_no": "R26DD20959978",
+        "biz": "servc",
+        "asign_budget_eok": 0.4585,
+        "presmpt_eok": 0.4168,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 2일)",
+        "회피: 타사가 구축한 시스템의 단순 운영·유지보수",
+        "예산 0.5억 < 최소 3억",
+        "운영·단순 용역(구축·제품 비중 없음)"
+      ]
+    },
+    {
+      "id": "R26BK01879953-000",
+      "bid_no": "R26BK01879953",
+      "bid_ord": "000",
+      "title": "온라인 AI 교육 플랫폼 이용자 테스트용 모니터 구매",
+      "org": "한국과학기술정보연구원",
+      "scope": "AI SW 확대",
+      "nature": "연구·교육·행사",
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 0.0336,
+      "notice_date": "2026-12-04",
+      "close_at": "2026-12-10 10:00",
+      "open_date": "2026-12-10",
+      "open_at": "2026-12-10 11:00",
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01879953&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "NO-GO",
+      "fit_score": 32,
+      "fit_reasons": [
+        "솔루션 미매칭",
+        "사업유형 구축·개발",
+        "일정 미충족 (마감까지 영업일 2일)",
+        "예산 0.0억 < 최소 3억",
+        "GenON S/A 솔루션 신호 없음",
+        "예산 0.0억"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "구매물품사양서(모니터 구매).hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+          },
+          {
+            "name": "수의계약 안내서_R26BK01879953.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+          },
+          {
+            "name": "1. (계약예규) 물품구매(제조)계약일반조건.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+          },
+          {
+            "name": "2. (계약예규) 물품구매(제조)입찰유의서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+          },
+          {
+            "name": "3. 국가종합전자조달시스템 전자입찰특별유의서.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+          },
+          {
+            "name": "4. KISTI 청렴계약특수조건 및 서약서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
+          },
+          {
+            "name": "5. KISTI 보안서약서.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879953&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=01"
+          }
+        ],
+        "award_method": "수의시담(2인 이상)-2인이상 지정업체의 견적에의한 수의계약",
+        "joint_method": "(없음)공동수급불허",
+        "biz": "thng",
+        "asign_budget_eok": 0.0336,
+        "presmpt_eok": 0.0305,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "fit_stops": [
+        "일정 미충족 (마감까지 영업일 2일)",
+        "예산 0.0억 < 최소 3억"
       ]
     }
   ]
