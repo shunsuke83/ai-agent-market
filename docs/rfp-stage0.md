@@ -13,7 +13,7 @@
 | 분석 스키마 v1 | 통과(초안) | extra_rows·평가 대분류/정량·요구 name·메타·source_files 보강 |
 | 토큰·모델 | 문서 고정 | heuristic 고정(`method` 반환). A층 Gemini. B층 미정 |
 | 내부 Access | 제외 | Stage 0 범위 밖 |
-| 실적 원장 담당/형식 | 형식 완료 | 스키마·로더 반영. 로컬 `track_record_ledger.local.json` 또는 `TRACK_RECORD_LEDGER`. 담당·갱신은 사람 |
+| 실적 원장 담당/형식 | 형식+운영 런북 | 스키마·로더·`rfp-ledger-check`. 실데이터는 local.json→secret. 절차 [rfp-stages.md](rfp-stages.md) |
 | 예시 페이지 공개 범위 | 기본 확정 | 공개=RFP 구조화 · 전략/실적/확정=내부. [rfp-stages.md](rfp-stages.md) |
 
 ## 관문 확인 (배포)

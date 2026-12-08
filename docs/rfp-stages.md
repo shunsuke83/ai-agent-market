@@ -101,17 +101,65 @@ PYTHONPATH=collector python -m g2b.collect rfp-cost-check --check
 
 모델·프롬프트·pack 예산을 바꾸면 `--write`로 기준선을 갱신하고 diff를 남긴다. collect 워크플로는 분석 후 `rfp-cost-check`를 soft-fail로 출력한다.
 
-## 실적 원장
+## 실적 원장 (실데이터 운영)
 
-1. 예시: [`collector/config/track_record_ledger.example.json`](../collector/config/track_record_ledger.example.json)
-2. 로컬: `track_record_ledger.local.json` (gitignore)
-3. CI: GitHub secret `TRACK_RECORD_LEDGER` (JSON 텍스트). 등록 예(로컬에서, 값 출력 금지):
+원칙: **실데이터는 git에 올리지 않는다.** 예시만 커밋한다. 로더는 env `TRACK_RECORD_LEDGER` → 로컬 파일 순. 원장이 있으면 프로필 최대금액 폴백을 쓰지 않는다.
+
+| 경로 | 용도 |
+|------|------|
+| [`track_record_ledger.example.json`](../collector/config/track_record_ledger.example.json) | 스키마 예시(git) |
+| `collector/config/track_record_ledger.local.json` | 실데이터(gitignore) |
+| GitHub secret `TRACK_RECORD_LEDGER` | CI 주입(JSON 텍스트, 채팅·이슈 금지) |
+
+### 한 번 세팅
 
 ```bash
-# Windows PowerShell 예: 로컬 파일을 secret으로 올림
-gh secret set TRACK_RECORD_LEDGER < collector/config/track_record_ledger.local.json
-PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
+copy collector\config\track_record_ledger.example.json collector\config\track_record_ledger.local.json
 ```
+
+| 필드 | 필수 | 판정에 쓰이는 방식 |
+|------|------|-------------------|
+| `owner` | 예 | 담당 표기·검증 |
+| `updated_at` | 권장 | 갱신일 |
+| `id` | 예 | 건별 식별(중복 금지) |
+| `title` / `customer` | 예 | 화면·기존고객 매칭 |
+| `amount_eok` | 예 | 금액(억). `share_pct` 있으면 지분 반영 |
+| `end_date` | 강력 권장 | RFP `최근 N년` 창 |
+| `tags` | 강력 권장 | 분야 매칭(AX/LLM 등) |
+| `signed_date` / `role` / `channel` / `evidence` | 권장 | 감사·근거 |
+
+```bash
+PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
+# source=file:…, ok=true 확인 (항목 본문은 출력되지 않음)
+
+PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
+# 내부 상세 실적 대조가 원장 모드인지 확인 (원장 JSON을 로그에 붙이지 말 것)
+```
+
+Secret 등록(값 출력·채팅 금지):
+
+```bash
+# Git Bash
+gh secret set TRACK_RECORD_LEDGER < collector/config/track_record_ledger.local.json
+
+# PowerShell
+Get-Content -Raw collector/config/track_record_ledger.local.json | gh secret set TRACK_RECORD_LEDGER
+```
+
+올린 뒤 Actions의 `Track-record ledger check`는 `source=env`·`ok`만 보여야 한다. 그다음 저녁 collect 또는 `rfp_bids` 수동 재분석으로 배포 실적 대조를 맞춘다.
+
+### 일상 갱신
+
+- **누가:** `owner` 제안담당(한 명). 변경 시 `updated_at`·`notes`만 짧게.
+- **언제:** 신규 계약·공동수급 지분 확정·최소 분기 1회.
+- **어떻게:** 로컬 JSON 수정 → `rfp-ledger-check` → `gh secret set`으로 **통째 교체**(부분 PATCH 없음).
+- **백업:** 로컬 파일이 진실 공급원. 비밀번호 관리기/공유 드라이브에 백업(git 아님).
+
+### 넣지 말 것
+
+- 주민·계좌·계약 PDF 전문
+- `COMPANY_PROFILE`과 원장 혼재
+- 예시 `ex-001`을 실데이터인 척 secret에 넣기
 
 ## 로컬 스모크
 
