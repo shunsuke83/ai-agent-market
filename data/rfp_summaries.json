@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:58:22Z",
+  "generated_at": "2026-12-08T07:38:32Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -29056,65 +29056,65 @@
     },
     "R26BK01880559": {
       "bid_no": "R26BK01880559",
-      "bid_ord": "000",
+      "bid_ord": "001",
       "source": "notice",
       "source_urls": [
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
       ],
-      "updated_at": "2026-12-05T10:45:28Z",
+      "updated_at": "2026-12-08T07:35:38Z",
       "attempts": 0,
       "files": [
         {
-          "name": "입찰_제안요청서 (2026학년도 전문대학 혁신지원사업)AI 챗봇 구축.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          "name": "2.  제안요청서_혁신지원사업 AI 챗봇 구축.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
         },
         {
-          "name": "1. 입찰공고문.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          "name": "1. 입찰공고문(수정 최종).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
       ],
       "fields": {
-        "period": "계약일로부터~2027.02.28까지",
+        "period": "구축기간(계약일부터 3개월) 및",
         "sme_only": true,
         "presentation": true
       },
-      "chars": 52245,
+      "chars": 43421,
       "summary": {
-        "overview": "본 사업은 충청대학교 대표 및 입시 AI 챗봇을 구축하여 24시간 365일 지능형·다국어 안내 체계를 구현하는 사업입니다. 대학 학사행정 시스템(SOCURI) 연동을 통해 맞춤형 학사정보 및 중도탈락 위험군 선별 연계를 제공합니다. 비정형 학사·입시 데이터 지식 베이스 구축과 개인화 상담 환경 조성을 목적으로 합니다.",
-        "evaluation": "기술능력평가(80점)와 입찰가격평가(20점)를 합산하여 평가하며, 기술평가점수 85% 이상인 협상적격자 중 고득점순으로 협상을 진행하여 낙찰자를 결정합니다.",
+        "overview": "충청대학교 대표 및 입시 안내를 위한 생성형 AI 기반 챗봇 시스템을 구축하는 사업입니다. 대학 학칙, 입시 모집요강 등 공식 지식 베이스를 바탕으로 24시간 다국어 상담 서비스를 제공합니다. 학사정보시스템(SOCURI)과 연동하여 개인 맞춤형 학사 답변과 중도탈락 위험군 선별 연계를 구현합니다.",
+        "evaluation": "기술능력평가 80점과 가격평가 20점을 합산하여 고득점순으로 협상하는 협상에 의한 계약 방식이며, 정성평가 배점의 85% 미만은 협상 대상에서 제외됩니다.",
         "tasks": [
           "대학 대표 및 입시 AI 챗봇 구축",
-          "학사·입시 지식 베이스 구축 및 RAG 적용",
-          "다국어 대화 지원 (영어, 중국어, 일어 등)",
+          "학칙·입시 규정 및 공지 기반 지식 베이스 구축",
+          "다국어(영어·중국어·베트남어 등) 대화 지원",
           "학사정보시스템(SOCURI) 연동 및 개인화 상담",
-          "중도탈락 위험군 학생 조기 선별 연계",
-          "관리자 전용 대화 관리 및 Q&A 생성 기능"
+          "관리자 데이터 관리 및 Q&A 생성 보조 기능 개발",
+          "부적절 질문 차단 및 보안 체계 구현"
         ],
         "tech": [
           "LLM",
           "RAG",
-          "Reranker",
-          "Vector DB",
-          "OCR",
-          "SDK"
+          "클라우드 인프라",
+          "벡터 데이터베이스 (Vector DB)",
+          "Layout Analysis 및 OCR",
+          "하이브리드 검색 및 Reranker"
         ],
         "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업 1468) 등록 업체",
-          "대기업 및 중견기업 참여 불가 (20억원 미만 사업)",
-          "정보시스템개발서비스 직접생산증명서 소지자",
-          "최근 3년 이내 단일 건 5천만원 이상 유사 사업 수행 실적 보유 업체",
-          "국가계약법 시행령 제12조 및 동법 시행규칙 제14조 참가 자격 충족자"
+          "소프트웨어사업자(컴퓨터관련서비스사업) 등록 업체",
+          "직접생산증명서(정보시스템개발서비스) 소지 업체",
+          "공고일 기준 최근 3년 이내 5천만원 이상 유사 사업 수행 실적 보유 업체",
+          "대기업 및 중견기업 참여 불가",
+          "국가계약법 시행령 제12조에 따른 참가 자격을 갖춘 사업자"
         ],
         "cautions": [
-          "공동수급체 구성이 불허(단독 입찰)됩니다.",
-          "제안서 및 입찰 제출서류는 나라장터 전자입찰 등록 후 대학 방문 제출을 병행해야 합니다.",
-          "개인정보보호법 및 시큐어코딩 준수, 외부 LLM 전송 시 개인정보 마스킹 및 암호화 조치가 필수입니다.",
-          "챗봇 응답 정확도 95% 이상 달성 및 답변 출처 표기 의무를 준수해야 합니다."
+          "공동수급체 구성 불허 (단독 입찰)",
+          "제안서 및 제출서류는 마감 시간 내 방문 제출 필수 (전자입찰서 및 보증증권은 G2B 제출)",
+          "개인정보보호법 및 보안위규 처리기준·위약금 부과 기준 준수 필수",
+          "계약일로부터 3개월 구축 후 서비스 개시일부터 1년간 운영 및 유지관리 수행"
         ]
       },
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01881102": {
@@ -29406,6 +29406,71 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01882649": {
+      "bid_no": "R26BK01882649",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T07:36:19Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "[첨부1] AI 어플라이언스 구매 과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "(재공고)_AI 어플라이언스 구매_입찰공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "[첨부2] (계약예규) 물품구매(제조)입찰유의서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882649&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 12월 31일까지",
+        "sme_only": true
+      },
+      "chars": 27227,
+      "summary": {
+        "overview": "본 사업은 AI 서비스 수요 확대 및 데이터 처리량 증가에 따라 운영 서비스와 개발·학습 업무를 분리하기 위해 GPU 자원을 확충하는 사업입니다. NVIDIA GB10 기반 AI 어플라이언스 3식을 납품 및 구축하고 기존 시스템 연동, 이관 지원, 1년간 무상 기술지원을 수행합니다.",
+        "evaluation": "예정가격 이하로서 낙찰하한율(86.245%) 이상 최저가 입찰자 순으로 물품구매적격심사를 진행하여 종합평점이 85점 이상인 자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "AI 어플라이언스 3식 납품 및 설치",
+          "기존 정보시스템 상호 연동 및 최적화",
+          "노후 장비 및 랙 해체·이관 지원",
+          "성능비교시험(BMT) 실시 또는 시험성적서 제출",
+          "시스템 장애 복구 및 무상 하자보수 수행"
+        ],
+        "tech": [
+          "NVIDIA GB10 기반 칩셋",
+          "NVMe SSD 4TB 이상",
+          "Ubuntu 기반 Linux",
+          "NVIDIA AI Software Stack",
+          "GPU 서버"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 등록 업체",
+          "AI연산용카드(세부품명번호 4320149701) 입찰참가자격 등록 업체",
+          "소기업·소상공인확인서를 소지한 업체 (대/중견기업 참여 제한)",
+          "제조사 또는 공급사의 기술지원자격서 또는 기술지원확약서 제출 가능 업체",
+          "국가계약법상 경쟁입찰 참가자격을 갖추고 부정당업자 제재를 받지 않은 업체"
+        ],
+        "cautions": [
+          "사업의 특수성과 보안을 고려하여 공동계약(공동수급) 불허",
+          "하도급 및 재하도급 원칙적 금지",
+          "낙찰자 선정 후 정당하지 않은 사유로 계약 포기 시 부정당업자 입찰참가자격 제한 처분 가능",
+          "외주 용역사업 보안특약 조항 준수 및 누출금지 대상 정보 유출 엄금"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01882813": {
       "bid_no": "R26BK01882813",
       "bid_ord": "000",
@@ -29658,6 +29723,69 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01882872": {
+      "bid_no": "R26BK01882872",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882872&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882872&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882872&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T07:37:06Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "1.(AI 자율실험실)과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882872&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 입찰공고문(협상).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882872&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 3개월 이내",
+        "sme_only": true,
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 34564,
+      "summary": {
+        "overview": "본 사업은 소재 연구의 공정 자동화 및 특성 평가 연계를 위해 Physical AI 기반 자율실험실(SDL)의 공정 자동화·배치 및 통합 시스템을 설계하고 시뮬레이션으로 사전 검증하는 용역입니다. 소재 제조 공정장비, 로봇 및 EOAT, 외부 측정장비 4종 연계 물류, 통합제어·MES, 머신러닝 기반 실험 조건 추천 피드백루프 사양 생성을 포함합니다. 수행 범위 내 실제 제작 및 운용이 가능한 수준의 설계 기준안 확보 및 모의 연동 검증을 목표로 합니다.",
+        "evaluation": "기술능력평가 80%와 입찰가격평가 20%를 합산하여 고득점 순으로 협상을 진행하는 협상에 의한 계약 체결 방식입니다.",
+        "tasks": [
+          "요구조건 확정 및 공정 자동화·3D 배치설계",
+          "다종 로봇 워크스페이스 및 기구학·역기구학 분석",
+          "로봇·취급기구 동역학 및 하중 적합성 분석",
+          "EOAT 및 장비 외부 물리 인터페이스 설계",
+          "물류 분석 및 사이클타임·처리능력 검증",
+          "통합제어·MES 및 머신러닝 피드백루프 설계"
+        ],
+        "tech": [
+          "Physical AI",
+          "머신러닝",
+          "MES",
+          "로봇 기구학·동역학 시뮬레이션",
+          "3D CAD/배치 설계",
+          "자율실험실(SDL)"
+        ],
+        "requirements": [
+          "국가를 당사자로 하는 계약에 관한 법률 시행령 제12조 요건 충족자",
+          "나라장터 입찰참가자격 등록을 완료한 업체",
+          "소기업 또는 소상공인 확인서를 소지한 업체",
+          "사업기간(계약체결일로부터 3개월) 내 완료 가능 업체"
+        ],
+        "cautions": [
+          "공동계약 및 재하도급(하도급)은 절대 불가합니다.",
+          "측정장비 4종 자체 본체 및 내부 고유 제어·측정 기능 설계는 과업 범위에서 제외됩니다.",
+          "과업수행 시 작업장소 및 생성 문성에 대한 엄격한 보안관리 및 보안확약서 제출이 필요합니다.",
+          "용역완료일로부터 12개월간 하자담보책임기간이 적용됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01883087": {
       "bid_no": "R26BK01883087",
       "bid_ord": "000",
@@ -29783,6 +29911,70 @@
           "용역의 제3자 하도급 전면 불허",
           "계약체결일로부터 50일 이내의 단기 사업 일정",
           "국가계약법에 따른 정보누출금지 및 보안 규정 준수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01883113": {
+      "bid_no": "R26BK01883113",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T07:37:43Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2.규격서)2026 과학과 목적사업 구매규격서(영주제일고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1.공고문)영주제일고 지능형과학실 물품 구입 수의견적 제출 공고.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3.특수조건)2026 물품구매계약 특수조건(영주제일고).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883113&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 19405,
+      "summary": {
+        "overview": "영주제일고등학교 지능형 과학실 구축을 위해 MBL 무선센서, 천체망원경, 3D프린터 등 제반 과학실험 장비를 구입하는 사업입니다. 물품의 납품, 현장 설치 및 정상 작동 확인, 사용자 운용 교육 및 무상 A/S 지원을 포함합니다.",
+        "evaluation": "예정가격 낙찰하한율(88%) 이상 최저가격으로 견적서를 제출한 자 중 수의계약 배제사유가 없는 자를 계약상대자로 결정합니다.",
+        "tasks": [
+          "MBL 무선센서 및 분광광도계 납품",
+          "스마트 및 자동추적 천체망원경 납품",
+          "FDM 3D프린터 및 다색 공급장치 납품",
+          "기타 과학실험 및 안전 장비 납품",
+          "물품 현장 설치 및 정상 작동 시운전",
+          "사용자 운용 교육 및 무상 A/S 지원"
+        ],
+        "tech": [
+          "MBL 무선센서(블루투스/USB)",
+          "스마트 천체망원경(앱 제어)",
+          "FDM 3D프린터(AI 오류감지)",
+          "휴대형 분광광도계",
+          "자동추적 경위대 천체망원경",
+          "유전자 전기영동장치"
+        ],
+        "requirements": [
+          "입찰공고일 전날부터 입찰일까지 본점이 경상북도 영주시에 소재한 업체",
+          "소기업 또는 소상공인 확인서를 소지한 자",
+          "규격서의 규격과 동등 이상 물품으로 제조 또는 납품이 가능한 업체",
+          "조달청 전자입찰 참가자격 및 지문인식 등록을 마친 자",
+          "수의계약 배제사유 및 결격 처분 중이 아닌 업체"
+        ],
+        "cautions": [
+          "공동도급(공동수급)은 허용되지 않음",
+          "납품기한은 2027년 2월 1일까지이며 부가세, 운반비, 설치비 모두 포함됨",
+          "낙찰통지 후 2026년 12월 21일까지 계약 체결 및 계약이행보증증권 제출 필요",
+          "제조사 정품확인서 제출 및 검수일로부터 1년 이상의 무상 보증/A/S 제공"
         ]
       },
       "model": "gemini-3.6-flash",
@@ -30170,6 +30362,67 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01883708": {
+      "bid_no": "R26BK01883708",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T07:36:42Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰유의서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883708&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일~2027. 3. 31",
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 46470,
+      "summary": {
+        "overview": "본 사업은 지역 AI기업의 기술 실증성과를 투자 및 사업화로 연계하고 기업 성장 기반을 강화하기 위해 추진됩니다. 참여기업 10개사를 대상으로 투자준비도 진단, 맞춤형 투자전략 수립, IR Deck 고도화, 1:1 투자 멘토링, AI 투자 데모데이 개최 및 후속 연계 프로그램을 통합 운영합니다.",
+        "evaluation": "기술능력평가 90%(정량 20, 정성 70)와 입찰가격평가 10%를 합산하여 70점 이상인 자 중 고득점순으로 협상을 실시합니다.",
+        "tasks": [
+          "참여기업 투자준비도 진단 및 투자전략 수립",
+          "실증 성과 반영 IR Deck 고도화",
+          "1:1 투자 멘토링 및 모의 IR 운영",
+          "AI 투자 데모데이 기획 및 1:1 밋업 운영",
+          "투자자 및 기업 상담 DB 구축",
+          "투자기관 후속 투자검토 연계 지원"
+        ],
+        "tech": [],
+        "requirements": [
+          "기타자유업(행사대행업)[9901] 입찰참가등록 업체",
+          "중·소기업·소상공인 확인서 및 기타행사기획및대행서비스 직접생산확인증명서 소지 업체",
+          "입찰공고일 기준 최근 3년간 단독계약 3천만원 이상의 유사사업 수행 실적",
+          "입찰참가자격 제한 및 조세포탈 관련 처분 미해당자",
+          "총괄 PM 포함 최소 2인 이상의 전문 투입인력 구성"
+        ],
+        "cautions": [
+          "공동수급(공동이행방식) 및 하도급 투찰 불가",
+          "기술제안서는 지정 접수처 직접 방문제출 필수 (우편·택배 불가)",
+          "사업 산출물의 소유권 및 지적재산권은 발주기관에 귀속",
+          "전남광주통합특별시 생활임금 조례 준수 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01883728": {
       "bid_no": "R26BK01883728",
       "bid_ord": "000",
@@ -30292,6 +30545,64 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01883819": {
+      "bid_no": "R26BK01883819",
+      "bid_ord": "001",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883819&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883819&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883819&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T07:36:01Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "G1 Edu Standard 규격서.docx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883819&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "전북인공지능고등학교 이족보행로봇 구매 입찰 공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883819&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 7642,
+      "summary": {
+        "overview": "전북인공지능고등학교에서 교육 및 연구용으로 사용될 전신 휴머노이드 형태의 이족보행로봇을 구매하는 사업입니다. 계약상대자는 계약 체결 후 장비 납품, 현장 설치, 시운전, 사용자 교육 및 기술지원까지 일괄 수행하는 Turn-Key 방식으로 사업을 진행하게 됩니다.",
+        "evaluation": "기초금액(55,000,000원) 기준 복수예비가격 산출을 통한 일반경쟁입찰(총액입찰) 방식입니다.",
+        "tasks": [
+          "이족보행로봇 본체 및 부속품 일괄 납품",
+          "장비 초기 현장 셋팅 및 인터페이스 설정",
+          "기본 동작 및 센서 정상 작동 시운전 검수",
+          "현장 사용자 운전 교육 및 조작 실습 지원",
+          "1년간 무상 하자보증 및 상시 기술지원"
+        ],
+        "tech": [
+          "NVIDIA Jetson Orin NX",
+          "ROS 2",
+          "Livox Mid-360 3D 라이다",
+          "Intel RealSense D435i",
+          "C++/Python SDK",
+          "Isaac Sim / MuJoCo"
+        ],
+        "requirements": [
+          "지방계약법 시행령 제13조 자격을 갖춘 자",
+          "나라장터에 휴머노이드(4898999903) 입찰참가 자격 등록 업체",
+          "제조사 공식 공급 권한 보유(독점/대리점 계약서 제출)",
+          "제조사/공식 파트너의 정품 공급 및 기술지원 확약서 제출 가능 업체",
+          "장비 셋팅 및 인터페이스 설정이 가능한 숙련된 기술진 보유"
+        ],
+        "cautions": [
+          "공동수급 참가 불가",
+          "계약체결일로부터 8주(60일) 이내 납품 및 설치 완료 필수",
+          "리퍼비시(Refurbished) 및 중고 제품 제안 불가",
+          "계약 체결 시 안전·보건 의무 이행 서약서 제출 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01883971": {
       "bid_no": "R26BK01883971",
       "bid_ord": "000",
@@ -30347,6 +30658,71 @@
           "공동계약 및 하도급 불가",
           "나라장터 가격투찰 시 산출내역서 첨부 필수",
           "제조사 공급 및 기술지원 확약서 미제출 시 유의"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01884003": {
+      "bid_no": "R26BK01884003",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T07:38:11Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(붙임3) AI헬스케어과 교원 AI뷰티테크 직무역량 강화 연수 위탁 운영 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(붙임2) AI헬스케어과 교원 AI뷰티테크 직무역량 강화 연수 위탁 운영 과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(붙임1) AI헬스케어과 교원 AI뷰티테크 직무역량 강화 연수 위탁업체 선정 공고(2단계 규격가격동시) 입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884003&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일 ~ 2027. 2. 5"
+      },
+      "chars": 24977,
+      "summary": {
+        "overview": "동일미래과학고등학교 AI헬스케어과 교원의 AI 기반 피부·헤어·체형 분야 전공 교과 지도 역량을 강화하기 위한 연수 위탁운영 사업입니다. 연수 과정 개발부터 실습·견학 프로그램 운영, 숙식 및 안전관리, NEIS 이수 처리 및 정산까지 전 과정을 수행합니다. 총 9명의 교원을 대상으로 30시간(3박 4일) 규모의 직무연수를 진행합니다.",
+        "evaluation": "2단계 규격·가격 동시 입찰 방식으로 규격평가(정량 20점, 정성 80점) 85점 이상인 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "연수 과정 개발 및 자료집 제작",
+          "AI 피부·헤어·체형 실습 모듈 운영",
+          "산업체 현장 견학 연계 및 인솔",
+          "강사 및 전문인력 섭외·배치",
+          "숙식·교통 지원 및 안전관리",
+          "연수 이수 처리 및 결과보고서 제출"
+        ],
+        "tech": [
+          "AI 피부진단기",
+          "스마트미러",
+          "AI 두피·모발 진단기",
+          "헤어 가상 시뮬레이션 도구",
+          "AI 체형관리기기"
+        ],
+        "requirements": [
+          "나라장터에 교육연수원, 종합교육연수원, 대학, 산학협력단 등의 업종으로 등록된 자",
+          "지방계약법 시행령 제13조 및 관련 법령에 따른 입찰참가자격을 갖춘 자",
+          "조세포탈 등으로 유죄판결 확정 후 2년이 지나지 아니한 자 제외",
+          "교원연수 기획 경험을 갖춘 연수책임자 및 AI 뷰티 분야 실습전문가 배치",
+          "연수 참여 교원 전원 대상 여행자보험 가입 필수"
+        ],
+        "cautions": [
+          "공동계약(공동이행 및 분담이행)은 허용되지 않음",
+          "제안서 설명회는 실시하지 않으며 제출된 서류를 통한 서면평가로 진행됨",
+          "규격제안서와 가격입찰서를 나라장터를 통해 모두 제출해야 유효함",
+          "낙찰 후 비목별 수량 및 단가가 포함된 세부 산출내역서를 제출해야 함"
         ]
       },
       "model": "gemini-3.6-flash",
@@ -30725,6 +31101,67 @@
           "누출금지 대상 정보 무단 누출 시 부정당업자 제재 및 입찰참가자격 제한을 받습니다.",
           "제안요청서의 필수 최소 요구규격 미충족 시 규격 부적격 처리됩니다.",
           "하도급은 사전 승인 등 관계 법령 및 계약 조건에 따른 절차를 준수해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01885492": {
+      "bid_no": "R26BK01885492",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885492&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885492&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885492&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885492&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T07:37:24Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "과업지시서(2027년 AI기반 도로위험정보 서비스).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885492&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "공고문(2027년 AI기반 도로위험정보 서비스).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885492&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "2027. 1. 1. ~ 12. 31.(12개월)",
+        "sme_only": true,
+        "subcontract_limit": true
+      },
+      "chars": 16795,
+      "summary": {
+        "overview": "본 사업은 AI 기반 도로위험정보 탐지 데이터의 정확도 향칙 및 시스템 운영의 안정성을 확보하기 위해 추진됩니다. 과업 범위는 AI 도로분석장치(단말기) 점검·이력관리 및 도로분석 AI SW 최신 모델 업그레이드, 인공지능 서비스 플랫폼과 도로위험모니터링시스템 등 실시간 도로위험탐지 소프트웨어 유지관리 및 장애 대응을 포함합니다.",
+        "evaluation": "예정가격 이하로서 낙찰하한율 88% 이상 최저가격 제출순으로 결격사유를 심사하여 결정하는 제한적최저가 소액수의 계약입니다.",
+        "tasks": [
+          "AI 도로분석장치 점검 및 부착 이력 관리",
+          "단말기 도로분석 AI SW 및 모델 업그레이드",
+          "실시간 도로위험탐지 소프트웨어 정기점검",
+          "시스템 성능·메모리·CPU 및 보안 룰 점검",
+          "장애 발생 시 복구 조치 및 이력 관리"
+        ],
+        "tech": [
+          "AI 모델",
+          "도로분석 AI SW",
+          "인공지능 서비스 플랫폼",
+          "도로위험모니터링시스템",
+          "방화벽"
+        ],
+        "requirements": [
+          "입찰공고일 전일부터 본점 소재지가 전남광주통합특별시 남구·동구·서구·북구·광산구인 업체",
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "직접생산확인증명서(정보시스템유지관리서비스) 소지 업체",
+          "소기업 또는 소상공인 확인서 소지 업체"
+        ],
+        "cautions": [
+          "공동도급 및 채권양도는 불허됨",
+          "일괄 하도급 불가하며 사전 승인된 하도급 업체의 재하도급은 일체 금지됨",
+          "누출금지 대상정보 유출 시 부정당업자 제재 및 보안 위약금 부과",
+          "회계연도 시작 전 계약 건으로 의회 예산 심의 결과에 따라 계약금액 조정 가능"
         ]
       },
       "model": "gemini-3.6-flash",

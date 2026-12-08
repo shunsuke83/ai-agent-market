@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T06:54:37Z",
+  "generated_at": "2026-12-08T07:35:35Z",
   "mode": "g2b_api",
   "range": {
     "since": "2026-11-24",
@@ -1156,6 +1156,82 @@
     },
     {
       "source": "g2b_api",
+      "bid_no": "R26BK01884656",
+      "bid_ord": "001",
+      "notice_date": "2026-12-08",
+      "open_date": "2026-12-16",
+      "open_at": "2026-12-16 11:00",
+      "close_at": "2026-12-16 10:00",
+      "close_date": "2026-12-16",
+      "org": "경상국립대학교",
+      "title": "AI컴퓨팅데이터센터 고성능 컴퓨팅자원 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 31.104,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 31.104,
+      "presmpt_eok": 28.1131,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01884656&bidPbancOrd=001",
+      "award_method": "적격심사제-추정가격이 고시금액 이상 10억원 미만인 물품 제조입찰, 추정가격이 고시금액 이상인 물품 구매입찰",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00307185",
+      "plan_no": null,
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01884561",
+      "bid_ord": "001",
+      "notice_date": "2026-12-08",
+      "open_date": "2026-12-16",
+      "open_at": "2026-12-16 11:00",
+      "close_at": "2026-12-16 10:00",
+      "close_date": "2026-12-16",
+      "org": "경상국립대학교",
+      "title": "GNU 생성형 AI 기반 교육.연구 컴퓨팅 인프라 구매",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 15.2486,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 15.2486,
+      "presmpt_eok": 13.768,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01884561&bidPbancOrd=001",
+      "award_method": "적격심사제-추정가격이 고시금액 이상 10억원 미만인 물품 제조입찰, 추정가격이 고시금액 이상인 물품 구매입찰",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00307853",
+      "plan_no": null,
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
       "bid_no": "R26BK01884523",
       "bid_ord": "001",
       "notice_date": "2026-12-08",
@@ -1253,6 +1329,57 @@
         {
           "name": "2026 앵커(ANCHOR) 사업단 AI·반도체 해외 기업탐방 프로그램 용역 입찰공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882495&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01880559",
+      "bid_ord": "001",
+      "notice_date": "2026-12-08",
+      "open_date": "2026-12-17",
+      "open_at": "2026-12-17 15:00",
+      "close_at": "2026-12-16 12:00",
+      "close_date": "2026-12-16",
+      "org": "충청대학교 산학협력단",
+      "title": "전문대학 혁신지원사업 충청대학교 AI챗봇 구축",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 0.55,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.55,
+      "presmpt_eok": 0.5,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "변경공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01880559&bidPbancOrd=001",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00307968",
+      "plan_no": "R26DD20948379",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고문(수정 최종).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 입찰공고문(수정 최종).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2.  제안요청서_혁신지원사업 AI 챗봇 구축.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880559&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ]
     },
@@ -39255,7 +39382,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01837195&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-18"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -41749,8 +41876,11 @@
       "bid_count": 7,
       "second": "오브릭스",
       "first_rank": "스토리프로",
-      "status": "1순위",
-      "award_lookup_at": "2026-12-08"
+      "status": "낙찰",
+      "award_lookup_at": "2026-12-08",
+      "winner": "스토리프로",
+      "award_amount_eok": 0.587,
+      "award_to_budget_pct": 81.5
     },
     {
       "source": "g2b_api",
@@ -52486,7 +52616,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01824801&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -52919,7 +53049,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01824253&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -54017,7 +54147,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822696&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -54968,7 +55098,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822206&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -57720,7 +57850,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01818914&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -57868,7 +57998,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01818678&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -57972,7 +58102,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01818651&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -59353,7 +59483,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01816681&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -60667,7 +60797,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01815896&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -60760,7 +60890,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01815601&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -60813,7 +60943,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01815561&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -61307,7 +61437,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01814472&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -61662,7 +61792,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01814071&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -61715,7 +61845,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01813416&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -62296,7 +62426,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01813684&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -63206,7 +63336,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01812809&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -63722,7 +63852,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01812299&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -63836,7 +63966,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01811890&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -65505,7 +65635,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01810194&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -65981,7 +66111,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01809695&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -66037,7 +66167,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01809604&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -66730,7 +66860,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01808665&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -66787,7 +66917,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01808657&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -67335,7 +67465,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01806311&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -69546,7 +69676,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01802290&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -70365,7 +70495,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01804987&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -74365,7 +74495,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01799636&bidPbancOrd=000&fileType=&fileSeq=9&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -81189,7 +81319,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01796079&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -82204,7 +82334,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795110&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -83307,7 +83437,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01793874&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -83950,7 +84080,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01793035&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -84165,7 +84295,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01792968&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -85666,7 +85796,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01792058&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -93914,7 +94044,7 @@
       "ntce_kind": "재공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783775&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "open_at": "2026-10-27 11:00",
       "close_at": "2026-10-27 10:00",
       "close_date": "2026-10-27",
@@ -94059,7 +94189,7 @@
       "ntce_kind": "등록공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01783666&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "open_at": "2026-10-29 13:00",
       "close_at": "2026-10-29 12:00",
       "close_date": "2026-10-29",
@@ -94125,7 +94255,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01783601&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-18"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -94917,7 +95047,7 @@
       "ntce_kind": "등록공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01780580&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "open_at": "2026-10-29 11:00",
       "close_at": "2026-10-29 10:00",
       "close_date": "2026-10-29",
@@ -95393,7 +95523,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01782144&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -95552,7 +95682,7 @@
       "ntce_kind": "등록공고",
       "biz": "servc",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01782008&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "open_at": "2026-10-29 11:00",
       "close_at": "2026-10-28 16:00",
       "close_date": "2026-10-28",
@@ -97019,7 +97149,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01780485&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -97556,7 +97686,7 @@
       "ntce_kind": "등록공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01779643&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "open_at": "2026-10-28 17:00",
       "close_at": "2026-10-28 16:00",
       "close_date": "2026-10-28",
@@ -98042,7 +98172,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01771462&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -100659,7 +100789,7 @@
       "ntce_kind": "등록공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01779349&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "open_at": "2026-10-27 11:00",
       "close_at": "2026-10-27 10:00",
       "close_date": "2026-10-27",
@@ -100850,7 +100980,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01779254&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -101124,7 +101254,7 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01778389&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
       ],
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -101984,7 +102114,7 @@
       "close_date": "2026-10-27",
       "budget_kind": "배정예산",
       "asign_budget_eok": 5.72,
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "award_method": "적격심사제-관리규정외 수기심사(총점입력)",
       "joint_method": "(없음)공동수급불허",
       "industry_limit": true,
@@ -104080,7 +104210,7 @@
       "open_at": "2026-10-29 15:00",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.5,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -104512,7 +104642,7 @@
       "close_date": "2026-10-23",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.535,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -104755,7 +104885,7 @@
       "close_date": "2026-10-22",
       "budget_kind": "배정예산",
       "asign_budget_eok": 5.566,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -107057,7 +107187,7 @@
       "close_date": "2026-11-05",
       "budget_kind": "배정예산",
       "asign_budget_eok": 4.7,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -107182,7 +107312,7 @@
       "close_date": "2026-10-29",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.3731,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -109409,7 +109539,7 @@
       "open_at": "2026-10-26 14:00",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.2183,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -111619,7 +111749,7 @@
       "biz": "servc",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01768591&bidPbancOrd=000",
       "bidders_empty": true,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -112435,7 +112565,7 @@
       "close_date": "2026-11-03",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.8244,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -112461,7 +112591,7 @@
       "close_date": "2026-10-21",
       "budget_kind": "배정예산",
       "asign_budget_eok": 4.6948,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -113141,7 +113271,7 @@
       "close_date": "2026-10-23",
       "budget_kind": "배정예산",
       "asign_budget_eok": 3.0,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -114273,7 +114403,7 @@
       "close_date": "2026-10-23",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.6229,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -115146,7 +115276,7 @@
       "close_date": "2026-10-23",
       "budget_kind": "배정예산",
       "asign_budget_eok": 3.0,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -118439,7 +118569,7 @@
       "ntce_kind": "등록공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01762016&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-18"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -118569,7 +118699,7 @@
       "close_date": "2026-10-19",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.842,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -125553,7 +125683,7 @@
       "close_date": "2026-10-28",
       "budget_kind": "배정예산",
       "asign_budget_eok": 5.0,
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -126692,7 +126822,7 @@
       "close_date": "2026-10-19",
       "budget_kind": "배정예산",
       "asign_budget_eok": 3.942,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -126915,7 +127045,7 @@
       "close_date": "2026-10-19",
       "budget_kind": "배정예산",
       "asign_budget_eok": 4.04,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -127200,7 +127330,7 @@
       "close_date": "2026-10-15",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.4094,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -127983,7 +128113,7 @@
       "open_at": "2026-10-19 17:00",
       "budget_kind": "배정예산",
       "asign_budget_eok": 4.737,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -128038,7 +128168,7 @@
       "open_at": "2026-11-17 15:00",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.92,
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -129463,7 +129593,7 @@
       "close_date": "2026-10-16",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.535,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -132912,7 +133042,7 @@
       "close_date": "2026-10-12",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.5,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -133635,7 +133765,7 @@
       "close_date": "2026-10-22",
       "budget_kind": "배정예산",
       "asign_budget_eok": 3.929,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -134193,7 +134323,7 @@
       "close_date": "2026-10-15",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.827,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -134329,7 +134459,7 @@
       "close_date": "2026-10-16",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.7,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -135245,7 +135375,7 @@
       "close_date": "2026-10-12",
       "budget_kind": "배정예산",
       "asign_budget_eok": 5.68,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -135839,7 +135969,7 @@
       "close_date": "2026-10-15",
       "budget_kind": "배정예산",
       "asign_budget_eok": 2.2,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -137255,7 +137385,7 @@
       "close_date": "2026-10-13",
       "budget_kind": "배정예산",
       "asign_budget_eok": 4.0,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -138110,7 +138240,7 @@
       "ntce_kind": "재공고",
       "biz": "servc",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01748360&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -138349,7 +138479,7 @@
       "ntce_kind": "등록공고",
       "biz": "servc",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01747833&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-18"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -138589,7 +138719,7 @@
       "ntce_kind": "등록공고",
       "biz": "thng",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01747558&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -140194,7 +140324,7 @@
       "biz": "servc",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01744849&bidPbancOrd=000",
       "bidders_empty": true,
-      "award_lookup_at": "2026-11-17"
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -140889,7 +141019,7 @@
       "ntce_kind": "등록공고",
       "biz": "servc",
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01736492&bidPbancOrd=000",
-      "award_lookup_at": "2026-11-17",
+      "award_lookup_at": "2026-12-08",
       "bidders_empty": true
     },
     {
@@ -161290,25 +161420,25 @@
     }
   ],
   "stats": {
-    "raw": 546,
-    "classified": 501,
-    "stored": 2727,
-    "band": 550,
-    "with_winner": 972,
+    "raw": 549,
+    "classified": 504,
+    "stored": 2730,
+    "band": 551,
+    "with_winner": 973,
     "awards": {
-      "fetched": 8627,
+      "fetched": 8709,
       "updated": 1
     },
     "scope": {
-      "생성형·Agent": 260,
-      "AI SW 확대": 2467
+      "생성형·Agent": 262,
+      "AI SW 확대": 2468
     },
     "awards_enrich": {
       "range": {
         "since": "2026-11-08",
         "until": "2026-12-08"
       },
-      "fetched": 15908,
+      "fetched": 15988,
       "updated": 0,
       "lookups": 80,
       "lookup_api_errors": 0
@@ -161324,5 +161454,5 @@
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-08T06:50:45Z"
+  "reclassified_at": "2026-12-08T07:29:55Z"
 }
