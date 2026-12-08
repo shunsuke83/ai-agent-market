@@ -14,9 +14,25 @@ on:
         required: false
         default: "14"
       rfp_bids:
-        description: "RFP 요약을 먼저 만들 공고번호 (쉼표 구분, 선택)"
+        description: "RFP 요약·분석 대상 공고번호 (쉼표 구분). 정정·답변 재분석 시 지정"
         required: false
         default: ""
+      rfp_refresh:
+        description: "true면 extract·analyze에 --refresh (첨부 변경·정정공고)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+      rfp_force:
+        description: "true면 analyze에 --force (해시 스킵만 해제, 재추출 없음)"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
 
 permissions:
   contents: write
@@ -205,10 +221,25 @@ jobs:
           COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
           TRACK_RECORD_LEDGER: ${{ secrets.TRACK_RECORD_LEDGER }}
           RFP_BIDS: ${{ github.event.inputs.rfp_bids }}
+          RFP_REFRESH: ${{ github.event.inputs.rfp_refresh }}
+          RFP_FORCE: ${{ github.event.inputs.rfp_force }}
         run: |
+          ANALYZE_EXTRA=()
+          if [ "${RFP_REFRESH:-false}" = "true" ]; then
+            ANALYZE_EXTRA+=(--refresh)
+          fi
+          if [ "${RFP_FORCE:-false}" = "true" ]; then
+            ANALYZE_EXTRA+=(--force)
+          fi
           python -m g2b.collect extract-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
-          # No --refresh: unchanged extract sha256 skips re-analyze so the next GO/REVIEW fills the slot.
-          python -m g2b.collect analyze-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
+          # Default: unchanged extract sha256 skips re-analyze so the next GO/REVIEW fills the slot.
+          # rfp_refresh → re-extract inside analyze; rfp_force → re-analyze without re-extract; rfp_bids → always analyze those ids.
+          python -m g2b.collect analyze-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"} "${ANALYZE_EXTRA[@]}"
+        working-directory: collector
+
+      - name: RFP cost baseline (gold heuristic)
+        continue-on-error: true
+        run: python -m g2b.collect rfp-cost-check
         working-directory: collector
 
       # last_success_at only advances on success, so pages rendered from old data

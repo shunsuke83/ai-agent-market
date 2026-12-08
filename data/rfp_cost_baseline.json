@@ -1,0 +1,45 @@
+{
+  "as_of": "2026-12-08",
+  "input_usd_per_m": 0.1,
+  "output_usd_per_m": 0.4,
+  "assumed_out_tokens": 2000,
+  "gold": [
+    "R26BK01864570-000",
+    "R26BK01849452-000"
+  ],
+  "rows": [
+    {
+      "id": "R26BK01864570-000",
+      "model_id": "heuristic",
+      "status": "ok",
+      "body_chars": 38878,
+      "sent_chars": 38878,
+      "truncated": false,
+      "tokens_est": 38879,
+      "token_method": "heuristic",
+      "usd_est_one_shot": 0.004688,
+      "req": 17,
+      "updated_at": "2026-12-08T01:00:31Z"
+    },
+    {
+      "id": "R26BK01849452-000",
+      "model_id": "heuristic",
+      "status": "ok",
+      "body_chars": 95627,
+      "sent_chars": 95627,
+      "truncated": false,
+      "tokens_est": 95628,
+      "token_method": "heuristic",
+      "usd_est_one_shot": 0.010363,
+      "req": 88,
+      "updated_at": "2026-12-08T01:00:31Z"
+    }
+  ],
+  "totals": {
+    "bids": 2,
+    "missing": 0,
+    "tokens_est": 134507,
+    "usd_est_one_shot": 0.015051,
+    "usd_est_monthly_gold_nightly": 0.4515
+  }
+}

@@ -9,7 +9,7 @@
 | 2 계산·시장 | Stage 2 | 보완 | KOMERI `komeri_sim_ok=true`(정량 이름 보정). DSU 배점 90 |
 | 3 회사 자료 | Stage 4 track_record | 보완 | eligibility·기간·분야. CI `TRACK_RECORD_LEDGER` 미설정 |
 | 4 전략 초안 | Stage 3 `draft` | 초안 | 여섯 블록+`needs_confirm`+`source`(프로필→모델 금지) |
-| 5 운영 | D1 decisions·strategy_reviews | 1차 | 확정 UI·JSON/인쇄·사후검증 API. 정정 재분석·비용은 체크리스트 |
+| 5 운영 | D1 decisions·strategy_reviews | 2차 | 확정 UI·재분석 입력(`rfp_refresh`/`rfp_force`)·비용 기준선 |
 
 ## 저녁 collect 확인 (2026-12-07 schedule)
 
@@ -67,10 +67,29 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47953815256 (`he
 | D1 `strategy_reviews` | 반영 | migration `0004` + `/api/strategy-reviews/<id>` |
 | D1 `decisions` 연결 | 반영 | `/api/decisions` GET/POST · 내부 사후검증 폼 |
 | 실격·무효 체크리스트+인용 | 반영 | `disqualify_rules` 표시(인용 없으면 경고) |
-| 정정 공고·발주처 답변 재분석 | 미완 | 운영 절차: `--refresh` 또는 `rfp_bids` 수동 collect |
-| 비용 점검 | 미완 | 토큰·모델 변경 시 기준 세트 재실행 기록 |
+| 정정 공고·발주처 답변 재분석 | 반영 | 아래 운영 절차 · workflow `rfp_bids`/`rfp_refresh`/`rfp_force` |
+| 비용 점검 | 반영 | [`rfp-cost-baseline.md`](rfp-cost-baseline.md) · `rfp-cost-check` |
 | `TRACK_RECORD_LEDGER` secret | 사람 | 값 채팅 금지 |
 | 예시 페이지 공개 범위 | 사람 | |
+
+## 정정·답변 재분석 절차
+
+| 상황 | 로컬 | Actions `workflow_dispatch` |
+|------|------|------------------------------|
+| 첨부·정정공고·답변서 반영 | `analyze-rfp --bid <id> --refresh` | `rfp_bids=<id>` + `rfp_refresh=true` |
+| 추출 동일, 코드/머지만 재적용 | `analyze-rfp --bid <id>` 또는 풀 모드 `--force` | `rfp_bids=<id>` 또는 `rfp_force=true` |
+| 해시 스킵으로 슬롯만 채우기 | (기본) `--limit N` | 입력 비움(저녁 schedule과 동일) |
+
+`--bid`가 있으면 해시 스킵을 쓰지 않는다. `--refresh`는 첨부 재추출 후 분석한다.
+
+## 비용 기준선
+
+```bash
+PYTHONPATH=collector python -m g2b.collect rfp-cost-check --write
+PYTHONPATH=collector python -m g2b.collect rfp-cost-check --check
+```
+
+모델·프롬프트·pack 예산을 바꾸면 `--write`로 기준선을 갱신하고 diff를 남긴다. collect 워크플로는 분석 후 `rfp-cost-check`를 soft-fail로 출력한다.
 
 ## 실적 원장
 
@@ -82,5 +101,6 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47953815256 (`he
 
 ```bash
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
-PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py -q
+PYTHONPATH=collector python -m g2b.collect rfp-cost-check --write
+PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py -q
 ```

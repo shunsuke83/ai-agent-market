@@ -742,6 +742,7 @@ def run_analyze(
     limit: int = 8,
     no_llm: bool = False,
     refresh_extract: bool = False,
+    force: bool = False,
 ) -> dict[str, Any]:
     notices = read_notices(repo_root / "data" / "notices.json", collapse=True)
     by_id = {f"{n.get('bid_no')}-{n.get('bid_ord') or '000'}": n for n in notices if n.get("bid_no")}
@@ -766,7 +767,12 @@ def run_analyze(
     for n in targets:
         if limit and len(results) >= limit:
             break
-        if not bids and _should_skip_analyze(repo_root, n, refresh=refresh_extract):
+        # Explicit --bid always re-analyzes. --force/--refresh bypass hash skip in pool mode.
+        if (
+            not bids
+            and not force
+            and _should_skip_analyze(repo_root, n, refresh=refresh_extract)
+        ):
             skipped += 1
             continue
         results.append(analyze_notice(repo_root, n, no_llm=no_llm, refresh_extract=refresh_extract))

@@ -931,8 +931,24 @@ def cmd_analyze_rfp(args: argparse.Namespace) -> int:
         limit=args.limit,
         no_llm=args.no_llm,
         refresh_extract=args.refresh,
+        force=args.force,
     )
     print(json.dumps(summary, ensure_ascii=False))
+    return 0
+
+
+def cmd_rfp_cost_check(args: argparse.Namespace) -> int:
+    from .rfp_cost import build_report, compare_to_baseline, write_baseline
+
+    report = build_report(ROOT)
+    out: dict = {"report": report}
+    if args.write:
+        out["wrote"] = write_baseline(ROOT, report)
+    cmp = compare_to_baseline(ROOT, report, max_token_ratio=args.max_ratio)
+    out["compare"] = cmp
+    print(json.dumps(out, ensure_ascii=False))
+    if args.check and not cmp.get("ok", True):
+        return 1
     return 0
 
 
@@ -1190,9 +1206,31 @@ def build_parser() -> argparse.ArgumentParser:
     )
     ar.add_argument("--limit", type=int, default=8, help="Max notices when --bid omitted (gold then GO)")
     ar.add_argument("--no-llm", action="store_true", help="Heuristic only (no Gemini)")
-    ar.add_argument("--refresh", action="store_true", help="Re-run extract before analyze")
+    ar.add_argument(
+        "--refresh",
+        action="store_true",
+        help="Re-extract attachments then analyze (정정공고·첨부 변경)",
+    )
+    ar.add_argument(
+        "--force",
+        action="store_true",
+        help="Skip hash short-circuit without re-extract (코드/머지 보정 재적용)",
+    )
     ar.add_argument("--bid", action="append", help="공고번호 or id (repeat or comma-separate)")
     ar.set_defaults(func=cmd_analyze_rfp)
+
+    rc = sub.add_parser(
+        "rfp-cost-check",
+        help="Gold RFP token/cost baseline (heuristic) → stdout; optional --write docs",
+    )
+    rc.add_argument("--write", action="store_true", help="Write docs/rfp-cost-baseline.md + data JSON")
+    rc.add_argument(
+        "--check",
+        action="store_true",
+        help="Exit 1 if tokens exceed baseline by --max-ratio",
+    )
+    rc.add_argument("--max-ratio", type=float, default=1.25, help="Token growth cap vs baseline")
+    rc.set_defaults(func=cmd_rfp_cost_check)
 
     sd = sub.add_parser(
         "sync-d1",
