@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:38:21Z",
+  "generated_at": "2026-12-08T00:33:14Z",
   "contracts": [
     {
       "contract_no": "R26TA02516411",
@@ -89,6 +89,76 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02513574",
+      "title": "국회 업무용 AI 음성 기록 앱 개발 사업(통합발주)",
+      "org": "국회 국회사무처",
+      "contract_org": "조달청 서울지방조달청",
+      "signed_date": "2026-12-07",
+      "period_text": "계약 후 120일 이내",
+      "end_date": "2027-04-06",
+      "amount_eok": 5.729,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": true,
+      "firms": [
+        {
+          "name": "윤디스크주식회사",
+          "role": "주계약업체",
+          "share": 50.0,
+          "bizno": "1138609000"
+        },
+        {
+          "name": "미오소프트",
+          "role": "도급업체",
+          "share": 30.0,
+          "bizno": "2011006284"
+        },
+        {
+          "name": "주식회사 플러스랩스",
+          "role": "도급업체",
+          "share": 20.0,
+          "bizno": "5338703148"
+        }
+      ],
+      "bid_no": "R26BK01793437",
+      "registered_at": "2026-12-08 07:29",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02513574&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02495569",
+      "title": "(연구용역) 해외 해충 표본자원 및 인공지능 기반 이미지 분석 통합 개발 (R&D) (2/2차)",
+      "org": "농림축산식품부 농림축산검역본부",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-07",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 3.1,
+      "long_term": "장기",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "국립순천대학교 산학협력단",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4168214326"
+        }
+      ],
+      "bid_no": "R25BK01245894",
+      "registered_at": "2026-12-08 09:24",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02495569&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "비전·영상"
+      ],
+      "nature": "연구·교육·행사"
     },
     {
       "contract_no": "R26TA02486616",

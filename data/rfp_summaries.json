@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:46:56Z",
+  "generated_at": "2026-12-08T00:42:30Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -23363,7 +23363,7 @@
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849452&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
       ],
-      "updated_at": "2026-11-23T10:55:47Z",
+      "updated_at": "2026-12-08T00:39:05Z",
       "attempts": 0,
       "files": [
         {
@@ -23380,39 +23380,39 @@
       },
       "chars": 45445,
       "summary": {
-        "overview": "본 사업은 동서대학교 내·외부 AI 서비스를 통합 관리하고 학내 구성원이 AI 앱을 직접 개발할 수 있는 자립형 AI 환경을 조성하기 위해 추진됩니다. 데이터 댐 및 통합 DW 구축, 대학 공통 온톨로지 기반 RAG·GraphRAG 검색 체계, 로컬 LLM 배포 및 모델 오케스트레이션 포털을 구현합니다. 계약기간은 계약체결일로부터 7개월이며, 총 사업예산은 부가세 포함 8억 원입니다.",
-        "evaluation": "기술능력평가(90%)와 입찰가격평가(10%)를 합산하여 기술평가 배점한도의 85%(76.5점) 이상인 자를 협상적격자로 선정하고 고득점 순으로 협상을 진행합니다.",
+        "overview": "대학 내·외부 AI 서비스를 통합 관리하는 AX 서비스 포털, Vibe Coding 기반 직접 개발 환경인 AX 바이브코딩 DevKit, 로컬 및 상용 AI 모델을 통합 연계·관리하는 AX 모델 포털, 정형·비정형 데이터를 표준화하는 데이터 댐을 구축하는 사업입니다. 대학 업무 지식을 체계화한 RAG 및 GraphRAG 검색 체계를 구현하고, 디자인씽킹 기반의 AX 전략 수립과 기술이전을 통해 대학 주도의 자립 운영 체계를 확립하는 것을 목적으로 합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 종합 산출하며, 기술능력평가 배점한도의 85%(76.5점) 이상인 자 중 고득점순으로 우선협상을 진행합니다.",
         "tasks": [
-          "통합 DW 및 데이터 댐 시스템 구축",
-          "RAG 및 GraphRAG 지식 활용 시스템 구현",
-          "대학 업무 및 AX 개발 공통 온톨로지 구축",
-          "로컬 LLM 배포 및 AI 모델 관리 시스템 구축",
-          "AX 서비스 포털 및 SSO·개인화 구축",
-          "디자인씽킹 기반 AX 비전 및 고도화 수립"
+          "데이터 댐 및 신규 DW 구축",
+          "RAG 및 GraphRAG 검색 시스템 구현",
+          "로컬 LLM 배포 및 모델 오케스트레이션 구축",
+          "AX 서비스 포털 및 SSO·개인화 개발",
+          "대학 업무 및 AX 개발 관리 온톨로지 구축",
+          "디자인씽킹 기반 AX 전략 수립 및 시제품 실증"
         ],
         "tech": [
-          "로컬 LLM",
-          "RAG / GraphRAG",
-          "온톨로지 / 지식그래프",
-          "MCP (Model Context Protocol)",
-          "통합 DW (Data Warehouse)",
-          "SSO"
+          "LLM",
+          "RAG",
+          "GraphRAG",
+          "온톨로지",
+          "MCP",
+          "DW"
         ],
         "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드: 1468) 등록 업체",
-          "직접생산증명서[정보시스템개발서비스(8111159901)] 보유 업체",
-          "최근 3년 이내 8억 원 이상 대규모 데이터 수집/표준화 프로젝트 수주 또는 납품 실적 보유 업체",
-          "사업금액 20억원 미만 사업으로 대기업 및 중견기업 입찰 참여 불가",
-          "공동수급(공동이행방식, 3개사 이하, 최소지분율 10% 이상) 구성 업체"
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "직접생산증명서(정보시스템개발서비스 8111159901) 보유 업체",
+          "공고일 기준 최근 3년 이내 8억원 이상 데이터 수집/표준화 프로젝트 실적 보유",
+          "대기업 및 중견기업 입찰 참가 제한 (20억원 미만 사업)",
+          "공동수급 허용 (공동이행방식, 3개사 이하, 구성원별 최소지분율 10% 이상)"
         ],
         "cautions": [
-          "조달청 나라장터 가격 전자투찰과 동서대학교 재무본부 구매실 방문 서류 제출을 모두 마감시한 내 완료해야 함 (우편/이메일 불가)",
-          "상용 RDB 라이선스 비용 및 제반 운영 비용 일체를 입찰예산(8억 원) 내 포함하여 제안해야 함",
-          "하도급은 발주기관의 사전 서면 승인을 득해야 하며 주사업자와 동일한 보안관리를 적용받음",
-          "서비스 가용률 99.9% 미달 시 초과 장애시간당 평균 이용요금의 10배 손해배상액이 부과됨"
+          "나라장터(G2B) 전자 가격투찰과 동서대 재무본부 구매실 직접 방문 서류 제출을 마감 전 병행 완료해야 함",
+          "하도급은 사전 서면 승인을 받아야 하며 동일한 보안 책임 및 비밀유지 의무 적용",
+          "상용 RDB 라이선스 비용 및 제반 운영 비용 등 일체는 사업예산(8억원) 내 포함하여 제안 필요",
+          "서비스 가용률 99.9% 미달 시 초과 장애시간당 평균 이용요금의 10배 손해배상 부과 및 보안 위반 시 제재"
         ]
       },
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01849856": {
@@ -23927,6 +23927,68 @@
         ]
       },
       "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01853286": {
+      "bid_no": "R26BK01853286",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T00:40:15Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "구매규격서_GNU우주항공방산연구소 연구지원 AI 컴퓨팅자원 구매(구매업무추가협의 수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서(국가_적격_고시이상_공급).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약 후 80일 이내"
+      },
+      "chars": 38648,
+      "summary": {
+        "overview": "본 사업은 경상국립대학교 GNU우주항공방산연구소의 연구 지원을 위해 고성능 연산 및 데이터 분석용 GPU 서버 2대를 도입하는 사업입니다. 우주항공 및 방산 분야의 구조해석, 시뮬레이션 등 고성능 연산 수요 확대에 대응하고 안정적인 AI 기반 연구 인프라를 구축하는 것을 목적으로 합니다.",
+        "evaluation": "예정가격 이하로서 낙찰하한율(82.495%) 이상 최저가격으로 입찰한 자 순으로 조달청 물품구매 적격심사를 거쳐 종합평점 85점 이상인 경우 낙찰자로 결정합니다.",
+        "tasks": [
+          "GPU 서버 2대 도입 및 현장 설치",
+          "GPU 서버 성능 최적화 지원",
+          "시범 가동을 통한 안정성 검증",
+          "네트워크 연동 구조 최적화",
+          "시험 운영 및 무상 기술이전·교육",
+          "시스템 무상 유지관리 및 장애 복구 지원"
+        ],
+        "tech": [
+          "GPU 서버",
+          "NVIDIA H200 NVL",
+          "Contrabass v3.0",
+          "DDR5 RDIMM",
+          "NVMe SSD",
+          "CUDA Toolkit"
+        ],
+        "requirements": [
+          "나라장터에 컴퓨터서버(세부품명번호 10자리 4321150102) 공급 또는 제조 입찰참가자격을 등록한 자",
+          "국가계약법 시행령 제12조 및 시행규칙 제14조에 따른 경쟁 입찰 참가 자격을 갖춘 업체",
+          "부정당업자 입찰참가자격 제한 및 조세포탈 관련 유죄판결 확정 등 결격사유가 없는 업체",
+          "제조자/공급자 선정 및 관리 등 모든 의무를 직접 이행하는 업체(공동수급 불허)",
+          "검수 시 제조사의 정품 및 AS 관계 확인 서류 제출 가능 업체"
+        ],
+        "cautions": [
+          "공동수급 및 분할납품이 불허되는 사업입니다.",
+          "기운영 및 도입 예정인 가상화 관리 SW(Contrabass v3.0)와의 호환성을 확보해야 하며 문제 발생 시 계약자 부담으로 교체/조치해야 합니다.",
+          "무상 하자보수 기간은 검수 후 3년이며, 장애 통보 시 4시간 이내 현장 도착 및 8시간 이내 복구 의무가 적용됩니다.",
+          "누출금지 정보 유출 시 부정당업자 입찰참가자격 제한 및 보안 위약금이 부과됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01853984": {
@@ -24747,6 +24809,70 @@
         ]
       },
       "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01859198": {
+      "bid_no": "R26BK01859198",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859198&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859198&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859198&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T00:41:25Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "붙임2. [제안요청서 Rfp] 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859198&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임1. [본공고문] 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859198&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임3. 경제혁신 파트너십 프로그램 운영 지침('26.1.2).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859198&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 2027. 8. 31까지",
+        "subcontract_limit": true
+      },
+      "chars": 56960,
+      "summary": {
+        "overview": "카자흐스탄 전력공급 안정화 및 재생에너지 연계 확대를 위해 한국의 스마트그리드 구축 경험을 바탕으로 AMI 기반 배전 디지털화 마스터플랜을 수립하는 사업입니다. 현지 정책·제도 개선 로드맵 수립, AMI 기술 요건 제시, 시범사업 후보지역 추천 및 정책실무자 역량강화를 수행합니다.",
+        "evaluation": "기술평가(90점)와 가격평가(10점)를 합산하여 기술평가 85% 이상 득점자 중 고득점순으로 우선 협상하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "스마트그리드 도입 정책·제도 분석 및 개선 로드맵 수립",
+          "국내외 AMI 도입사례 분석 및 현지 적용방안 마련",
+          "MCDM 기반 AMI 시범사업 후보지역 검토 및 추천",
+          "정책실무자 역량강화 및 국내 초청연수·세미나 개최",
+          "마스터플랜 최종보고서 작성(영문 및 러시아어)"
+        ],
+        "tech": [
+          "스마트그리드",
+          "AMI (지능형 검침 인프라)",
+          "배전 망 디지털화",
+          "다기준 의사결정(MCDM)",
+          "데이터 거버넌스 및 호환성 표준"
+        ],
+        "requirements": [
+          "나라장터 학술·연구용역(업종코드 1169) 등록업체",
+          "연구책임자(PI)는 EIPP 전문가 2급 이상 및 대표사 소속 1인",
+          "연구진은 EIPP 전문가 4급 이상 자격 보유자 (PI/분책 영어 소통 가능자)",
+          "연구진 개인별 타 사업 포함 투입률 합계 50% 초과 불가",
+          "현지전문가 활용 필수 (미고용 시 승인 필요)"
+        ],
+        "cautions": [
+          "제3자에 대한 과업 하도급 불가",
+          "공동수급(공동이행방식)은 대표사 포함 최대 3개사 허용",
+          "기술제안서는 마감 전일 15시까지 한국수출입은행 방문 제출 필수(우편 불가)",
+          "제안서 발표 및 주요 보고회 일정에 연구책임자(PI) 직접 참석 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01859378": {
@@ -26272,7 +26398,7 @@
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864570&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864570&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
       ],
-      "updated_at": "2026-12-06T10:25:54Z",
+      "updated_at": "2026-12-08T00:38:48Z",
       "attempts": 0,
       "files": [
         {
@@ -26287,15 +26413,15 @@
       "fields": {},
       "chars": 36285,
       "summary": {
-        "overview": "본 사업은 중소·중견 조선해양기자재 기업의 시험평가 지원 및 업무 효율성을 높이기 위해 RAG 기반 시험인증 특화 LLM 서비스와 디지털 시험 플랫폼을 구축하는 사업입니다. 8대 선급 및 600여 개 인증 규격 연동 상담 자동화, VisionAI 기반 시험동 안전 모니터링, CMS 기반 성적서 자동 조판, 전주기 데이터 융합 파이프라인을 구현합니다.",
-        "evaluation": "규격·가격 동시입찰 방식으로 제안서 기술능력평가 점수가 85점 이상인 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 선정합니다.",
+        "overview": "본 사업은 중소·중견 조선해양기자재 기업의 시험평가 지원을 위해 8대 선급 및 600여 개 인증 규격을 연동한 RAG 기반 시험인증 특화 LLM 지원 플랫폼을 구축하는 사업입니다. 시험인증 상담 자동화, CMS 기반 시험 디지털 서비스, VisionAI 현장 안전 모니터링 및 기자재 전주기 데이터 융합 파이프라인 조성을 주요 목적으로 합니다.",
+        "evaluation": "규격·가격 동시입찰 방식으로 기술(규격)평가 점수가 85점 이상인 적격자 중 예정가격 이하 최저가격 입찰자를 낙찰자로 선정합니다.",
         "tasks": [
-          "시험인증 특화 LLM 및 규격 RAG 개발",
-          "VisionAI 기반 시험동 안전 모니터링 구축",
-          "CMS 기반 스마트 접수 및 LaTeX 성적서 발급 자동화",
-          "기자재 전주기 데이터 파이프라인 및 예측 모델 구축",
-          "통합 데이터 관리 및 Data Hub·Vector DB 구축",
-          "표준 Open API 및 외부 연계 게이트웨이 구축"
+          "시험인증 특화 LLM 개발 및 RAG 검색 서비스 구축",
+          "VisionAI 기반 시험동 현장 안전 통제 및 모니터링",
+          "LaTeX 기반 지능형 성적서 발급 및 CMS 디지털 서비스",
+          "Edge 연계 기자재 전주기 데이터 파이프라인 구축",
+          "통합 Data Hub 및 Vector DB 체계 구축",
+          "IAM 기반 권한분리 및 SSO 통합 인증 구축"
         ],
         "tech": [
           "LLM",
@@ -26303,23 +26429,85 @@
           "Vector DB",
           "VisionAI",
           "LaTeX",
-          "Open API"
+          "Edge 게이트웨이"
         ],
         "requirements": [
           "소프트웨어사업자(컴퓨터관련서비스사업 1468 또는 패키지소프트웨어개발공급사업 1426) 등록 업체",
-          "데이터처리서비스, 빅데이터분석서비스, 정보시스템개발서비스 3종 모두 제조물품으로 등록한 업체",
-          "상기 3개 세부품명에 대한 유효한 직접생산확인증명서를 모두 발급받은 업체",
-          "중소기업·소상공인 확인서를 소지한 업체",
-          "국가계약법상 결격사유 및 부정당업자 제재 대상에 해당하지 않는 자"
+          "직접생산확인증명서 3종(데이터처리, 빅데이터분석, 정보시스템개발) 모두 보유 업체",
+          "중소기업·소상공인 확인서 소지 업체(또는 중소기업 간주 특별법인)",
+          "국가계약법 시행령 제12조 요건 충족 및 부정당업자 미해당 업체"
         ],
         "cautions": [
-          "공동수급(공동계약)은 불허됩니다.",
-          "하자보증 기간은 3년이며, 3년간 소프트웨어 무상 업데이트를 실시해야 합니다.",
-          "발주기관 승인 없이 외부 AI 서비스나 국외 클라우드로의 데이터 전송이 원천 차단됩니다.",
-          "나라장터 전자제출 외에 제안서 출력본 5부를 입찰서 접수 마감일까지 직접 또는 우편 제출해야 합니다."
+          "공동수급(공동계약) 불허",
+          "하도급 시 관련 법령 준수 및 발주기관 사전 승인 필요",
+          "통제형 데이터 샌드박스 환경 구축 및 외부 AI로의 승인 없는 데이터 전송 금지",
+          "하자보증기간 3년 및 3년간 무상 소프트웨어 업데이트 제공 의무"
         ]
       },
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01864639": {
+      "bid_no": "R26BK01864639",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864639&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00278861&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00278861&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00278861&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-08T00:40:37Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(제안요청서) 「자율형 인공지능 적합 데이터 파이프라인 및 데이터 품질 관리 시스템 구축」_제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00278861&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "R26BK01864639_국가과학기술연구회.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864639&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일부터 2개월",
+        "sme_only": true
+      },
+      "chars": 56834,
+      "summary": {
+        "overview": "본 사업은 출연(연) 연구데이터의 AI-Ready 전환을 위해 자연어 대화형 지시 기반 자율 전처리·라벨링 및 ISO/IEC 5259 국제 표준 데이터 품질 관리 파이프라인을 구축하는 사업입니다. 로컬 오픈소스 LLM과 상용 API 간 하이브리드 관제 및 AI-OS GPU 자원 동적 할당 연동 체계를 구축합니다. 대표 원시 데이터셋(2~3종) 선도실증과 교육 및 기술이전을 통해 발주기관의 독자적 운영 기반을 확보하는 것을 목표로 합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하는 협상에 의한 계약 방식으로 낙찰자를 선정합니다.",
+        "tasks": [
+          "자연어 지시 기반 자율 전처리 체계 구축",
+          "ISO/IEC 5259 품질 검증 및 자율 개선 루프 구현",
+          "하이브리드 언어모델 관제 게이트웨이 구축",
+          "AI-OS GPU 자원 동적 할당 및 반납 연동",
+          "통합 관제 및 품질 레이더 차트 대시보드 구축",
+          "대표 데이터셋 선도실증 및 기술이전"
+        ],
+        "tech": [
+          "LLM (vLLM 및 상용 API)",
+          "다중 에이전트 (Multi-Agent)",
+          "ISO/IEC 5259",
+          "GPU (vGPU/MIG)",
+          "OpenTelemetry",
+          "격리 샌드박스 (microVM)"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 코드 1468) 등록업체",
+          "직접생산확인증명서(정보시스템개발서비스, 8111159901) 소지업체",
+          "중·소기업 또는 소상공인 확인서 소지업체 (대기업·중견기업 참여 불가)",
+          "핵심인력(PM, LLM 에이전트 설계, 데이터 품질, AI-OS 연동 등) 전 기간 연속 투입",
+          "공동수급(공동이행방식, 5개사 이하, 최소 지분율 10% 이상) 허용"
+        ],
+        "cautions": [
+          "사업기간이 계약체결일로부터 2개월로 매우 짧아 신속한 과업 수행 요구됨",
+          "하도급 시 사전 승인이 필요하며 관련 법령 및 지침 준수 필수",
+          "국가 망 보안체계(N²SF) 준수 및 원시 데이터의 외부 반출 절대 금지",
+          "외부 상용 LLM API 실사용료 및 신규 하드웨어 구입비는 사업비 제외(발주기관 별도 조달)"
+        ]
+      },
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01865233": {
@@ -27035,6 +27223,74 @@
         ]
       },
       "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01867627": {
+      "bid_no": "R26BK01867627",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T00:40:56Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "02. 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "01. 입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "03. 정보화 용역계약 특수조건.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867627&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 2027년 12월 31일까지",
+        "sme_only": true,
+        "big_firm_limit": true
+      },
+      "chars": 50037,
+      "summary": {
+        "overview": "본 사업은 국립중앙의료원의 공공의료 정보망(포탈, 공공병원 알리미) 및 정책망(모니터링, 자원관리) 시스템을 24시간 상시 안정적으로 통합 운영·유지관리하는 용역입니다. 주요 과업으로 알리미 시스템 결산 데이터 기반의 AI 경영분석 보고서 자동 생성 서비스 구축과 DB 연계, 데이터 품질관리를 수행합니다. 또한 보안 취약점 점검 조치, 웹 접근성 인증 갱신, SW·HW 예방점검을 통해 서비스 안정성과 품질 향상을 도모합니다.",
+        "evaluation": "기술능력평가(90%)와 입찰가격평가(10%)를 합산하여 평가하며, 기술평가 배점한도의 85% 이상인 협상적격자 중 고득점순으로 협상을 실시하여 낙찰자를 결정합니다.",
+        "tasks": [
+          "공공병원 알리미 AI 경영분석 보고서 자동 생성 서비스 개발",
+          "AI 분석용 DB 구축 및 정보 품질관리 기능 구현",
+          "공공의료 정보망·정책망 4개 시스템 24시간 통합 운영·유지보수",
+          "웹 접근성 품질인증 갱신 및 사용자 UI/기능 개선",
+          "정보시스템·웹 보안 취약점 점검 및 조치 이행",
+          "직접구매 상용SW(ClipReport V6.0) 호환성 검토 및 운영환경 적용"
+        ],
+        "tech": [
+          "AI 경영분석",
+          "Oracle DBMS",
+          "WebToB",
+          "JEUS",
+          "ClipReport V6.0",
+          "Linux"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련 서비스사업, 업종코드 1468) 등록 업체",
+          "중·소기업·소상공인 확인서 및 직접생산확인증명서(정보시스템유지관리/소프트웨어유지및지원/정보시스템개발 서비스 중 1개) 소지 업체",
+          "대기업, 중견기업 및 상호출자제한기업집단 참여 제한 (사업예산 20억원 미만)",
+          "공동수급(공동이행방식) 허용 (대표사 포함 3개사 이하, 최소 지분율 10% 이상)",
+          "하도급 원칙적 불가 (불가피 시 발주기관의 사전 승인 필수)"
+        ],
+        "cautions": [
+          "회계연도 개시 전 계약으로, 2027년 국회 예산 심의 결과에 따라 확정예산 범위 내 계약금액 조정 또는 계약 미체결 가능성이 있습니다.",
+          "상용SW(ClipReport V6.0 2개)는 분리발주 대상이며, 사업자가 기존 환경 호환성 검토, 설치·설정 및 안정화를 비용 부담하여 수행해야 합니다.",
+          "IP주소, 시스템 구성도, 계정 등 누출금지 정보 유출 시 국가계약법에 의거 부정당업자 입찰참가자격 제한을 받습니다.",
+          "입찰 서류는 2026년 12월 14일 11시까지 국립중앙의료원 총무팀으로 직접 방문 또는 우편 접수해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01867657": {
@@ -28127,11 +28383,9 @@
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875444&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875444&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
         "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01875444&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306991&fileType=BFDTL&fileSeq=1",
-        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306991&fileType=BFDTL&fileSeq=2",
-        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306991&fileType=BFDTL&fileSeq=3"
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306991&fileType=BFDTL&fileSeq=1"
       ],
-      "updated_at": "2026-12-03T00:32:28Z",
+      "updated_at": "2026-12-08T00:39:46Z",
       "attempts": 0,
       "files": [
         {
@@ -28152,39 +28406,39 @@
       },
       "chars": 60110,
       "summary": {
-        "overview": "서울주택도시개발공사의 AI 인프라를 상시 안정적으로 위탁 운영하기 위해 전문 IDC 코로케이션 공간 및 설비를 임차하는 용역입니다. 사업기간은 총 3년(2027.1.5~2030.1.4)이며, 신규 IDC의 상면·전력·공조·회선 인프라 제공과 기존 정보시스템의 신규 IDC 이전 및 안정화 과업을 포함합니다.",
-        "evaluation": "예정가격 이하로서 최저가격(낙찰하한율 86.745% 이상) 입찰자 순으로 적격심사를 실시하여 종합평점 95점 이상인 자를 낙찰자로 결정합니다.",
+        "overview": "본 사업은 서울주택도시개발공사의 AI 인프라를 전문 IDC에 위탁하여 상시 안정적인 운영 환경을 조성하기 위한 용역입니다. Full Rack 6개 이상의 상면 공간 임차, 고전력 제공, 항온항습 및 보안 설비 운영, 인터넷 전용회선 연결 등을 수행합니다. 기존 운영 중인 정보시스템의 신규 IDC 이전 및 안정화 작업도 포함됩니다.",
+        "evaluation": "예정가격 이하로서 낙찰하한율(86.745%) 이상 최저가격 투찰자 순으로 적격심사를 진행하여 종합평점 95점 이상인 자를 낙찰자로 결정합니다.",
         "tasks": [
-          "Full Rack 6식 이상 IDC 상면 공간 제공",
-          "Rack당 4.4kW 이상 고전력 및 전원 이중화 공급",
-          "24시간 항온항습 및 가스형 소방방재 설비 운영",
-          "전용 보안 케이지 설치 및 24시간 출입·CCTV 통제",
-          "전용회선 이중화 인입 및 인터넷 접속 지원",
-          "기존 정보시스템 IDC 이전 및 모의훈련 수행"
+          "Full Rack 6개 이상 상면 임차 제공",
+          "랙당 4.4kW 이상 이중화 전력 공급",
+          "24시간 항온항습 및 가스형 소방방재 운영",
+          "24시간 출입통제 및 CCTV 모니터링",
+          "100Mbps 이중화 전용회선 연결 지원",
+          "기존 정보시스템 IDC 이전 및 모의훈련"
         ],
         "tech": [
           "IDC 코로케이션",
+          "GPU 서버",
           "UPS",
-          "항온항습",
-          "ISMS/ISMS-P",
-          "전용회선 이중화",
-          "GPU 서버"
+          "100Mbps 전용회선",
+          "ISMS / ISMS-P",
+          "CCTV 모니터링"
         ],
         "requirements": [
           "기간통신사업자(1458) 및 정보통신공사업자(0036) 등록 업체",
-          "KISA ISMS 또는 ISMS-P 인증 획득 업체",
-          "공사 본사 기준 직선거리 10km 이내 직접 소유 IDC 보유 업체",
-          "최근 5년 이내 랙당 4.4kW 이상 고전력 제공 상면 임차 실적 보유 업체",
+          "KISA ISMS 또는 ISMS-P 인증 보유 업체",
+          "공사 본사 기준 직선거리 10km 이내 직접 소유 전문 IDC 보유 업체",
+          "최근 5년 이내 랙당 4.4kW 이상 고전력 상면 임차 단일 실적 보유 업체",
           "공동계약(공동이행방식) 및 하도급 불가"
         ],
         "cautions": [
-          "타사업자로부터 임대한 IDC 재임대 불가 (직접 소유 IDC만 가능)",
-          "공동수급 및 하도급 투찰 불가",
-          "시스템 이전 시 서비스 중지시간 72시간 이내 준수 및 이전 비용 일체 사업자 부담",
-          "외주 용역사업 보안특약 및 위규 시 위약금·부정당업자 제재 규정 준수"
+          "타 사업자로부터 임대한 IDC의 재임대 투찰 불가",
+          "공동수급(공동이행방식) 및 하도급 불가",
+          "계약일로부터 10일 이내에 이전 모의훈련이 포함된 사업수행계획서 제출 필수",
+          "외주 용역사업 보안특약 준수 및 보안서약서·확약서 제출 필수"
         ]
       },
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01875548": {
@@ -28945,6 +29199,70 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01883331": {
+      "bid_no": "R26BK01883331",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883331&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883331&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883331&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T00:41:47Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "규격서,규격제안서.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883331&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 공고(최종)_협업지능 피지컬AI 제조 실증 협동 로봇 Cell 구매.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883331&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 공고(최최종)_협업지능 피지컬AI 제조 실증 협동 로봇 Cell 구매.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883331&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 60133,
+      "summary": {
+        "overview": "본 사업은 협업지능 피지컬 AI 기반 SW 플랫폼 연구개발 생태계 조성을 위해 이기종 협동로봇 Cell 플랫폼 및 통합 테스트베드 인프라를 구축하는 사업입니다. 3개 실증구역으로 구성된 연구 인프라를 통해 이기종 로봇, Edge NPU, 자율이동로봇(AMR), 휴머노이드 등을 연계하고 제조 실증 환경을 조성합니다. 장비의 제작·공급부터 운송, 설치, 통합 시운전, 데이터 인터페이스 연동 및 운영자 교육까지 포함됩니다.",
+        "evaluation": "규격·가격 동시 입찰(제한경쟁) 방식으로 진행되며, 규격제안서 서면평가 85점 이상을 받은 적격자 중 예정가격 이하 최저가격 입찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "이기종 협동로봇 Cell 플랫폼 제작 및 설치",
+          "Edge NPU 및 실증 시스템 연계 구축",
+          "AMR 및 4족보행·휴머노이드 로봇 실증 시스템 구축",
+          "통합 네트워크·안전·모니터링 하드웨어 구축",
+          "UNS 및 FacOS/PA-AAS 연동 데이터 인터페이스 개발",
+          "시스템 통합 시운전 및 기술전수 교육"
+        ],
+        "tech": [
+          "협동로봇",
+          "Edge NPU",
+          "ROS/ROS2",
+          "OPC UA/MQTT",
+          "LiDAR SLAM",
+          "RGB-D 3D Vision"
+        ],
+        "requirements": [
+          "공정제어실험장치(6010629901) 제조 물품으로 입찰참가 등록한 자",
+          "공정제어실험장치(6010629901) 직접생산확인증명서 소지자",
+          "중·소기업·소상공인 확인서를 보유한 중소기업자",
+          "국가계약법 시행령 제12조 및 동법 시행규칙 제14조 자격 구비자"
+        ],
+        "cautions": [
+          "공동계약(공동이행방식) 및 분할납품 불가",
+          "납품기한은 계약 후 120일 이내이며 하자보증기간은 1년 적용",
+          "가격입찰서와 규격제안서를 모두 기한 내 전자 제출해야 하며 미제출 시 입찰 무효 처리",
+          "상세 설계 및 연계 인터페이스 규약(FacOS v0.1 등)은 수요기관과 사전 협의 필요"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01883728": {
       "bid_no": "R26BK01883728",
       "bid_ord": "000",
@@ -29192,6 +29510,67 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01884656": {
+      "bid_no": "R26BK01884656",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884656&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884656&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884656&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884656&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T00:42:07Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "구매규격서_AI 컴퓨팅데이터센터 고성능 컴퓨팅자원 구매(구매업무협의 수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884656&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서(국가_적격_고시이상_공급).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01884656&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약 후 100일 이내"
+      },
+      "chars": 44807,
+      "summary": {
+        "overview": "학내 교육 및 연구 지원을 위해 대규모 데이터 처리와 고성능 연산(HPC)이 가능한 AI 인프라를 구축하고 교내 GPU 자원을 통합 관리하기 위한 사업입니다. 고성능 GPU 서버 7대, 관리·CMP 서버 6대, NVMe 스토리지 2대를 도입하며, 물리적 설치와 시범 가동 및 가상화 SW 연동 지원을 수행합니다.",
+        "evaluation": "예정가격 이하 낙찰하한율(82.495%) 이상 최저가 입찰자 순으로 조달청 물품구매 적격심사를 거쳐 종합평점 85점 이상인 자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "고성능 GPU 서버 및 관리·CMP 서버 납품 및 설치",
+          "NVMe SSD 스토리지 납품 및 볼륨 연동 구성",
+          "랙 실장, 전원 이중화 결선 및 케이블링 작업",
+          "장비 성능 최적화 및 안정성 검증 시범 가동",
+          "가상화(vGPU) 관리 SW 설치 및 클러스터 연계 지원"
+        ],
+        "tech": [
+          "NVIDIA H200 NVL",
+          "NVMe SSD 스토리지",
+          "vGPU 가상화 SW (Contrabass v3.0)",
+          "HPC (고성능 컴퓨팅)",
+          "25GbE / 100GbE 네트워크",
+          "x86 서버"
+        ],
+        "requirements": [
+          "나라장터에 컴퓨터서버(4321150102) 공급 또는 제조 물품 입찰참가자격 등록 업체",
+          "국가계약법 시행령 제12조 및 동법 시행규칙 제14조에 따른 자격 요건 충족 업체",
+          "부정당업자 제재 및 조세포탈 유죄 판결 미해당 업체",
+          "제조사의 정품 및 A/S 관계 확인 서류 제출 가능 업체",
+          "계약상 모든 의무를 직접 이행할 수 있는 업체 (브로커 개입 금지)"
+        ],
+        "cautions": [
+          "품질보증 및 사업 성공을 위해 공동수급 및 분할납품 불가",
+          "누출금지 정보 유출 시 부정당업자 입찰참가자격 제한 및 보안 위약금 부과",
+          "계약 체결 완료 후 100일 이내에 현장 설치 및 시험 운전 완료 필요",
+          "검수 후 3년간 무상 하자보수 제공 및 고장 저장매체 미반납 조건 적용"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01885799": {
       "bid_no": "R26BK01885799",
       "bid_ord": "000",
@@ -29320,6 +29699,65 @@
           "사업금액 20억~40억 미만 SW사업으로 대기업 참여 제한",
           "공동수급 구성 시 5개사 이하 및 구성원별 최소 지분율 10% 이상 필수",
           "정보누출금지 대상 사업으로 국가 사이버보안 기본지침 및 보안 규정 준수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01886652": {
+      "bid_no": "R26BK01886652",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T00:39:29Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "물품규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 9372,
+      "summary": {
+        "overview": "본 사업은 동서대학교의 DSU-AX 플랫폼 및 AI 챗봇 구축을 위해 요구 규격에 맞는 서버 및 워크스테이션 하드웨어를 구매하는 사업입니다. 계약상대자는 장비 납품 및 랙 마운트, OS 설치, 기존 전산 인프라 및 스토리지 연동 시운전을 수행하게 됩니다.",
+        "evaluation": "규격·가격 동시 입찰 방식으로 진행되며, 최저가 투찰자에 대한 규격 적격 심사 통과 시 예정가격 이하 최저가 투찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "AX 통합 서버 납품 및 랙 마운트",
+          "데이터댐 DB 서버 납품 및 구성",
+          "챗봇 중계용 워크스테이션 납품",
+          "기존 전산 인프라 및 스토리지 연동 시운전",
+          "OS 설치 및 초기 보안 정책 적용"
+        ],
+        "tech": [
+          "Intel Xeon Server",
+          "NVIDIA RTX PRO 4500",
+          "Ubuntu Linux",
+          "Windows 11 Pro",
+          "NVMe SSD",
+          "SAS HDD"
+        ],
+        "requirements": [
+          "컴퓨터·서버·정보통신기기 관련 업종 등록 업체",
+          "KC 인증 제조사 정품 완성품 공급 및 기존 스토리지 연동 가능 업체",
+          "계약 시 제조사 정품공급증명원 및 기술지원확약서 제출 가능 업체",
+          "전국 단위 A/S망 보유 및 접수 후 24시간 이내 현장 대응 가능 업체",
+          "나라장터(G2B) 입찰참가자격 등록을 마친 업체"
+        ],
+        "cautions": [
+          "공동수급 및 하도급은 일체 불허됨",
+          "나라장터 전자 가격투찰과 구매실 방문 서류 제출을 마감 전 모두 완료해야 함",
+          "낙찰 후 계약 단계에서 정품공급 및 기술지원확약서 등 필수 서류 제출 필요",
+          "물품 검수 완료일로부터 3년 이상의 제조사 무상 하자보수 제공 필요"
         ]
       },
       "model": "gemini-3.6-flash",

@@ -1,11 +1,79 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:33:13Z",
+  "generated_at": "2026-12-08T00:27:56Z",
   "range": {
-    "since": "2026-11-23",
-    "until": "2026-12-07"
+    "since": "2026-12-05",
+    "until": "2026-12-08"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00312712",
+      "title": "AI 전환(AX) 추진을 위한 정보화전략계획(ISP) 수립 용역",
+      "org": "인천도시공사",
+      "order_org": "인천도시공사",
+      "registered_at": "2026-12-08 08:24",
+      "registered_date": "2026-12-08",
+      "opinion_close_at": "2026-12-13 23:59",
+      "asign_budget_eok": 7.205,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312712&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00313082",
+      "title": "2027년 스마트시티 통합운영센터 지능형 영상관제SW 보증연장 구매",
+      "org": "강원특별자치도 태백시",
+      "order_org": "강원특별자치도 태백시",
+      "registered_at": "2026-12-07 22:57",
+      "registered_date": "2026-12-07",
+      "opinion_close_at": "2026-12-10 23:59",
+      "asign_budget_eok": 1.1678,
+      "scope": "AI SW 확대",
+      "fields": [
+        "비전·영상"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313082&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313082&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00313075",
+      "title": "충북충주 제조AX 산학혁신파크 GPU 서버 및 전산환경 구축",
+      "org": "사단법인 충북에너지산학융합원",
+      "order_org": "사단법인 충북에너지산학융합원",
+      "registered_at": "2026-12-07 22:26",
+      "registered_date": "2026-12-07",
+      "opinion_close_at": "2026-12-11 12:00",
+      "asign_budget_eok": 10.2891,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313075&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313075&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00313021",
       "title": "Physical AI 기업지원 오픈랩 환경디자인 및 공간 조성 용역",

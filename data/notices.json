@@ -1,12 +1,67 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T11:43:50Z",
+  "generated_at": "2026-12-08T00:38:42Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-11-23",
-    "until": "2026-12-07"
+    "since": "2026-12-05",
+    "until": "2026-12-08"
   },
   "notices": [
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01886652",
+      "bid_ord": "000",
+      "notice_date": "2026-12-08",
+      "open_date": "2026-12-16",
+      "open_at": "2026-12-16 15:00",
+      "close_at": "2026-12-16 14:00",
+      "close_date": "2026-12-16",
+      "org": "동서대학교",
+      "title": "DSU-AX 플랫폼 및 AI 챗봇 구축을 위한 하드웨어 구매",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "인프라",
+      "budget_eok": 1.9195,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 1.9195,
+      "presmpt_eok": 1.745,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01886652&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20962950",
+      "notice_files": [
+        {
+          "name": "입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "물품규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰참가시 제출서류 서식-동서대학교.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886652&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ]
+    },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01886216",
@@ -1716,7 +1771,13 @@
           "name": "2. 물품규격서(키오스크).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883480&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "에이아이펀",
+      "bid_count": 1,
+      "award_amount_eok": 0.0993,
+      "win_rate_pct": 94.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 94.0
     },
     {
       "source": "g2b_api",
@@ -2679,10 +2740,10 @@
       "bid_no": "R26BK01882596",
       "bid_ord": "000",
       "notice_date": "2026-12-07",
-      "open_date": "2026-12-09",
-      "open_at": "2026-12-09 13:00",
-      "close_at": "2026-12-09 12:00",
-      "close_date": "2026-12-09",
+      "open_date": "2026-12-10",
+      "open_at": "2026-12-10 13:00",
+      "close_at": "2026-12-10 12:00",
+      "close_date": "2026-12-10",
       "org": "경상북도 울릉군",
       "title": "울릉안심등대지원사업 AI 돌봄인형 구입",
       "scope": "AI SW 확대",
@@ -5136,7 +5197,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00303409",
       "plan_no": "R26DD20937509",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -8312,7 +8374,8 @@
           "name": "기술지원협약서[2027년 지능형교통체계(ITS) 네트워크 유지관리].pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01872435&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -8901,7 +8964,8 @@
           "name": "★입찰공고문(2027년~2028년 오산AI코딩에듀랩 청소 용역).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01863175&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -10451,7 +10515,8 @@
           "name": "입찰참가서식.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868687&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -12338,7 +12403,8 @@
           "name": "규격서 및 시방서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866989&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -12805,7 +12871,8 @@
           "name": "3. 규격서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01866488&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -14625,7 +14692,8 @@
           "name": "포항공대_표준사양서_소재AI_최종본_1026.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864093&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -15265,7 +15333,8 @@
           "name": "[붙임] 청렴계약이행각서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861784&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -15570,7 +15639,8 @@
           "name": "구매규격서_GNU우주항공방산연구소 연구지원 AI 컴퓨팅자원 구매(구매업무추가협의 수정).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853286&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -15625,7 +15695,8 @@
           "name": "붙임1. 공고문(결재용).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852418&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -16216,7 +16287,8 @@
           "name": "2026. 충북수학체험센터 AI디지털 기반 전시체험물 개선 제안요청서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862936&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -16473,7 +16545,8 @@
           "name": "입찰공고(2026-296) (예산변경)지능형 포렌식센터 고성능 연산용 워크스테이션 구매.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862297&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -16528,7 +16601,8 @@
           "name": "261127_(입찰공고문) AI 학습 및 배포 서버 구매 및 설치.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862145&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -17006,7 +17080,8 @@
       "bid_count": 13,
       "second": "제이에이치테크",
       "first_rank": "에프에이알코리아",
-      "status": "1순위"
+      "status": "1순위",
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -17053,7 +17128,9 @@
           "name": "입찰재공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861744&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -17375,7 +17452,9 @@
           "name": "한전KDN 협력사 행동규범.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861274&bidPbancOrd=000&fileType=&fileSeq=9&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -17418,7 +17497,9 @@
           "name": "제안요청서-반려동물 푸드 실무 동영상 콘텐츠(AI 제작) 개발 용역.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01861246&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -17642,7 +17723,8 @@
           "name": "06-(게시용)-입찰 참가자 유의사항.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01860206&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -17839,7 +17921,9 @@
           "name": "1. 입찰공고문_[앵커사업 1-1] 철도 기관사 휴먼에러 예방 AI 시스템 전방영상 통합분석 구축.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859839&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -17943,7 +18027,8 @@
           "name": "05-(게시용)-입찰참가자 유의사항.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01858402&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -18049,7 +18134,8 @@
           "name": "공고서_R26BK01845372-000(국가, 학술, 직생, 공동불가).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01845372&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -18202,7 +18288,8 @@
           "name": "안전보건관리계획서 작성양식(내자).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01860350&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -18410,7 +18497,8 @@
           "name": "2. 입찰공고「CARE-Y 청년잇다. Career DNA」 수정.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859801&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -18508,7 +18596,8 @@
           "name": "휴데이터스 제안요청서.docx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859604&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -19134,7 +19223,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859175&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -20008,7 +20098,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857899&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -20805,7 +20896,8 @@
           "name": "[붙임1] 입찰공고서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855713&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -21671,7 +21763,8 @@
           "name": "1-1. 입찰공고서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855932&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -22179,7 +22272,9 @@
           "name": "기술지원 협약서(27년).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855364&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -23778,7 +23873,8 @@
           "name": "입찰공고서 - 마음온 GPU 서버(H200 포함) 1식 구매 (1).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853514&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -24518,7 +24614,8 @@
           "name": "긴급공고 요청 사유서(AI학습 추론 서버)_목포대학교.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853559&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -24562,7 +24659,8 @@
           "name": "입찰공고서 - 마음온 GPU 서버(H200 포함) 1식 구매 (1).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853514&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -24664,7 +24762,8 @@
           "name": "NPU 가속 기반 인공지능 추론 서버 시스템 - 용도설명서 및 상세규격서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853295&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -24885,7 +24984,9 @@
           "name": "10.공고문(2027~2028년 AI 민원상담시스템 유지관리)_재공고.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01853024&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -24940,7 +25041,8 @@
           "name": "동의대학교_산학협력단_입찰참가_첨부양식(용역).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01852744&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -25448,7 +25550,8 @@
           "name": "2. 제안요청서 AI연산용카드(최종본).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01851553&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -25590,7 +25693,9 @@
           "name": "재공고서(기관평가_공동불허_업종).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850957&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -25793,7 +25898,8 @@
           "name": "★제2기 AI MASTER 과정 운영_사업 제안 요청서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01850754&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -25912,7 +26018,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849789&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -26826,7 +26933,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01849816&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -27545,7 +27653,8 @@
           "name": "06-(게시용)-입찰 참가자 유의사항.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848407&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -27834,7 +27943,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848211&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -28218,7 +28328,8 @@
           "name": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847763&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -28273,7 +28384,8 @@
           "name": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847763&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -28671,7 +28783,8 @@
           "name": "1.(입찰공고문) 포항국가산단 AX 마스터플랜 수립 연구 용역.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847179&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -28726,7 +28839,8 @@
           "name": "긴급공고 요청 사유서(AI학습 추론 서버)_목포대학교.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847027&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -29036,7 +29150,8 @@
           "name": "입찰공고문(인문사회 통합성과확산센터).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01845616&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -29177,7 +29292,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842675&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -29305,7 +29421,8 @@
           "name": "1-6 (붙임4)규격검토확인서(서식).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01829077&bidPbancOrd=001&fileType=&fileSeq=7&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -30147,7 +30264,8 @@
           "name": "물품구매 입찰 재공고서_공정 시계열·Digital Twin AI 학습용 고성능 GPU 서버(2026-272호).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01845072&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -30202,7 +30320,8 @@
           "name": "물품구매 입찰 재공고서_제조 멀티모달 AI 학습용 고성능 GPU 서버(2026-271호).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01845056&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -30304,7 +30423,8 @@
           "name": "사양서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01845023&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -30625,7 +30745,8 @@
           "name": "입찰 2027년 제안요청서_AI 스마트돈사 운영 용역3.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01844424&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -31396,7 +31517,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01842259&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -32579,7 +32701,8 @@
           "name": "2. 제안요청서(반도체, 모빌리티 중급, 고급 교육 용역).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01840016&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -32940,7 +33063,8 @@
           "name": "1-6 (붙임4)규격검토확인서(서식).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01829077&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -34128,7 +34252,8 @@
           "name": "2. 물품구매시방서 및 사양서 1부.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01838516&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -34660,7 +34785,8 @@
           "name": "붙임 1. 제2026-058호 입찰공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01837421&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -34798,7 +34924,9 @@
           "name": "공고서(국가SW,중기간,20억미만,발표,긴급,차등)_정보시스템유지관리서비스.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834827&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -37592,7 +37720,9 @@
           "name": "입찰공고 및 콘텐츠 개발 과업지시서.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01837400&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -38094,7 +38224,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01836843&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -38850,7 +38981,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01835844&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -39489,7 +39621,8 @@
           "name": "3. 과업지시서i-PortCast 진단 및 활성화 방안.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834774&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -40306,7 +40439,8 @@
           "name": "NPU 가속 기반 인공지능 추론 서버 시스템 - 용도설명서 및 상세규격서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834466&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -40357,7 +40491,8 @@
           "name": "내자 2026-264 - 가정 주치의 인공지능 연구용 지피유 서버 - 용도설명서 및 상세규격서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834461&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -40753,7 +40888,8 @@
           "name": "공고문(2027년 관악구 구민 AI 리터러시 및 정보화 교육 운영 용역(긴급)).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01833828&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -40801,7 +40937,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01833798&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -40848,7 +40985,8 @@
           "name": "(재공고) AI 기반 발달장애인 도전적 행동 중재 사업 용역 입찰 공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01833640&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -41386,7 +41524,8 @@
       "bid_count": 3,
       "second": "한국정보평가원",
       "first_rank": "키삭",
-      "status": "1순위"
+      "status": "1순위",
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -41921,7 +42060,8 @@
           "name": "공고서_장기_국내 육계 IB, LPAI(H9N2), ND 단독·혼합감염 실태조사 (R&D)(R26BK01832764-000).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01832764&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -42316,7 +42456,8 @@
           "name": "2. 과업지시서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01832257&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -42480,7 +42621,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01832144&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -42846,7 +42988,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01831755&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -43046,7 +43189,8 @@
           "name": "입찰공고서(국가_협상_수평_1458_중소_차등(3)_공동).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01831290&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -43323,7 +43467,8 @@
           "name": "2026. 충북수학체험센터 AI디지털 기반 전시체험물 개선 사업 과업지시서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01830832&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -50151,7 +50296,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01825779&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -50268,7 +50414,8 @@
           "name": "인천은광학교 보조공학기기 웨어러블 보행보조로봇(규격·가격 동시) 입찰 공고.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01825541&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -50774,7 +50921,8 @@
           "name": "★[재공고문] 특수교육 AI 디지털 교육자료 현장 활용 역량강화 연수 및 성과공유회 위탁 용역.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01824989&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -52207,7 +52355,8 @@
           "name": "1.(입찰공고문) 청주 AX마스터플랜 수립.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822907&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -52518,7 +52667,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822606&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -52974,7 +53124,8 @@
           "name": "공고서_국가_협상_중기간_공동분담_자체_R26BK01820681.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01820681&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -57404,7 +57555,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01817454&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -67374,7 +67526,8 @@
           "name": "공고서_R26BK01806165(국가_중기간_고시미만_수요기관평가).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01806165&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -80636,7 +80789,9 @@
           "name": "(공고서) 용역_협상_SWO_국가_제한_국내_유지관리_1468_20억미만_공동이행_하도급X_차등3점_온발.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795021&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -81105,7 +81260,8 @@
           "name": "2. 입찰공고 관련 붙임문서.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01795024&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-08"
     },
     {
       "source": "g2b_api",
@@ -159668,39 +159824,39 @@
     }
   ],
   "stats": {
-    "raw": 581,
-    "classified": 530,
-    "stored": 2703,
+    "raw": 63,
+    "classified": 58,
+    "stored": 2704,
     "band": 546,
-    "with_winner": 960,
+    "with_winner": 961,
     "awards": {
-      "fetched": 8783,
-      "updated": 20
+      "fetched": 1162,
+      "updated": 1
     },
     "scope": {
-      "생성형·Agent": 258,
+      "생성형·Agent": 259,
       "AI SW 확대": 2445
     },
     "awards_enrich": {
       "range": {
-        "since": "2026-11-07",
-        "until": "2026-12-07"
+        "since": "2026-11-08",
+        "until": "2026-12-08"
       },
-      "fetched": 15253,
+      "fetched": 15339,
       "updated": 0,
       "lookups": 80,
       "lookup_api_errors": 0
     },
     "with_bidders": 562,
     "bidders_enrich": {
-      "targets": 70,
-      "fetched": 70,
-      "updated": 21,
-      "empty": 49,
+      "targets": 15,
+      "fetched": 15,
+      "updated": 0,
+      "empty": 15,
       "skipped": 0,
       "bootstrap_upserts": 0
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-07T11:38:53Z"
+  "reclassified_at": "2026-12-08T00:33:32Z"
 }
