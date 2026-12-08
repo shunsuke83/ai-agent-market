@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T08:41:00Z",
+  "generated_at": "2026-12-08T13:16:20Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -29117,6 +29117,68 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01880919": {
+      "bid_no": "R26BK01880919",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880919&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880919&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880919&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T13:15:56Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "붙임2. 제안요청서(2026년 울산과학관 AI·로봇 체험 놀이터 제작설치).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880919&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "붙임1. 공고문(2026년 AI.로봇 체험 놀이터 제작 및 설치).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880919&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약일~2027. 2. 10.까지(계약일로부터 50일)",
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 42829,
+      "summary": {
+        "overview": "본 사업은 울산과학관 5층 유휴공간(약 135㎡)에 어린이의 디지털 역량 강화를 위한 AI·로봇 체험 놀이터를 조성하는 사업입니다. 오목, 하키, 화가, 택배, 로봇팔, 감성 로봇 등 6종 이상의 체험 콘텐츠 제작과 융합 공간 연출을 수행합니다. 계약일로부터 2027년 2월 10일까지(약 50일간) 기존 시설 정비부터 콘텐츠 제작·설치, 운영 교육 및 유지보수 체계 구축까지 완료해야 합니다.",
+        "evaluation": "제안서 평가(기술능력 80점, 정량 20점)에서 85점 이상을 얻어 적격자로 확정된 업체 중 예정가격 이하 최저가 입찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "AI·로봇 체험 콘텐츠 6종 이상 제작 및 설치",
+          "기존 시설물 이동 및 공간 정비",
+          "이동식 벽체 및 안전 펜스 등 공간 조성",
+          "홍보물, 안내 사인물 및 설명패널 제작",
+          "운영 매뉴얼 작성 및 관리자 교육 실시",
+          "유지보수 및 원격·방문 지원 체계 구축"
+        ],
+        "tech": [
+          "협동 로봇 팔",
+          "AI 비전 인식",
+          "이미지 생성 AI",
+          "자율주행 로봇 (AGV/LiDAR)",
+          "소셜 반려 로봇",
+          "디지털 디스플레이"
+        ],
+        "requirements": [
+          "나라장터 세부품명번호(8014198801, 전시회기획및대행서비스) 직접생산증명서 보유 업체",
+          "소프트웨어사업자(디지털콘텐츠 개발서비스사업) 신고 필 업체",
+          "중·소기업·소상공인 확인서를 소지한 중소기업자",
+          "입찰참가자격 등록을 필하고 조세포탈 등 부정당업자 제재 대상이 아닌 자"
+        ],
+        "cautions": [
+          "공동수급(공동계약) 및 하도급 투찰 불가 (단독이행만 가능)",
+          "제안서 및 발표자료 작성 시 블라인드 평가 원칙 적용 (업체명, 로고 등 표기 금지)",
+          "규격입찰서(제안서)는 울산과학관 총무부로 직접 방문 제출 필수 (우편/FAX 불가)",
+          "무상 하자보수 기간은 소프트웨어 1년, 전시모형 및 시설물 제작·설치 분야 2년 적용"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01881102": {
       "bid_no": "R26BK01881102",
       "bid_ord": "000",
@@ -29240,6 +29302,65 @@
         ]
       },
       "model": "gemini-3.5-flash",
+      "status": "ok"
+    },
+    "R26BK01881206": {
+      "bid_no": "R26BK01881206",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881206&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291910&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291910&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00291910&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-08T13:15:28Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "입찰공고자료(26G056-H).zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881206&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "‘26년~‘27년 총 2개년 진행(계약일로부터 10개월)",
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 40029,
+      "summary": {
+        "overview": "군 병원 내 단순·반복적인 의료물자 이송 및 시설 안내 업무에 자율주행 로봇 기술을 도입하여 군 의료체계의 효율성을 높이고 환자 중심의 의료 환경을 구축하는 사업입니다. 이송 로봇 4대 및 안내 로봇 1대 납품을 비롯하여 LTE 기반 이기종 로봇 통합관제 systems, 엘리베이터 및 자동문 연동 인프라를 구축하고 실증을 추진합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 평가하며, 기술능력평가 배점한도의 85% 이상인 자를 협상적격자로 선정하는 협상에 의한 계약방식입니다.",
+        "tasks": [
+          "통합관제 시스템 및 DB 서버 구축",
+          "이송 및 안내 로봇 납품 및 설치",
+          "엘리베이터 및 자동문 연동 모듈 설치",
+          "실내 맵핑(SLAM) 및 주행 경로 설정",
+          "표준 API 기반 체계 연동",
+          "시험평가 지원 및 사용자 교육"
+        ],
+        "tech": [
+          "AMR 자율주행",
+          "VSLAM",
+          "LiDAR / 3D 카메라",
+          "LTE 통신망",
+          "표준 API",
+          "통합 대시보드"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업분야, 업종코드 1468) 등록업체",
+          "소프트웨어진흥법에 따른 대기업 참여 제한 및 중소기업 요건 충족 업체",
+          "사업관리자(PM)는 PMP 등 관련 자격증 보유자 또는 유사 프로젝트 3회 이상 관리 경력자",
+          "직접생산확인을 받은 중소기업 제품 공급 (중소기업자간 경쟁품목 포함)"
+        ],
+        "cautions": [
+          "공동수급(공동계약)은 허용되지 않음",
+          "총 10개월 사업으로 1차년도(국방예산) 및 2차년도(출연금 협약) 단계별 분할 집행",
+          "사전 승인 없는 하도급 금지 및 하도급 관련 법령 준수",
+          "국방보안업무훈령에 따른 참여인원 신원조사, 보안교육 및 서약서 제출 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
       "status": "ok"
     },
     "R26BK01882495": {
@@ -32907,6 +33028,60 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01889225": {
+      "bid_no": "R26BK01889225",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889225&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T13:14:43Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "입찰 규격서_GPU.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889225&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 3446,
+      "summary": {
+        "overview": "본 사업은 제주대학교 공과대학에 구축된 기존 연구용 서버의 GPU 연산 자원을 확충하여 AI 모델의 학습 및 추론 성능을 개선하기 위한 사업입니다. 주요 사업 범위는 GPU 및 설치 부속품 납품, 현장 장착, 드라이버 및 연산 런타임 환경 설정, 시운전 및 사용자 교육을 포함합니다.",
+        "evaluation": "",
+        "tasks": [
+          "GPU 및 부속품 납품",
+          "현장 점검 및 장비 장착",
+          "드라이버 및 연산 런타임 설치·설정",
+          "연구용 프레임워크 GPU 연산 구동 및 시운전",
+          "사용자 교육 및 기술지원"
+        ],
+        "tech": [
+          "NVIDIA RTX PRO 6000",
+          "PCIe 5.0 x16",
+          "GDDR7 ECC 메모리",
+          "Windows Server 2025",
+          "ASUS ESC4000-E11 서버",
+          "CUDA / AI 프레임워크"
+        ],
+        "requirements": [
+          "나라장터 그래픽용어댑터(4320140101) 등록 업체",
+          "소기업·소상공인 확인서 보유 업체",
+          "계약 시 정품공급 증명서 및 A/S 확약서 제출 가능 업체",
+          "기존 서버와의 호환성 보장 가능 업체",
+          "물품 납품·설치, 유지보수 및 교육 수행 가능 업체"
+        ],
+        "cautions": [
+          "공동계약(공동수급) 및 하도급 불허",
+          "2026년 12월 28일까지 납품 및 설치 완료 필수",
+          "제안 사양과 동등 이상 제품으로 변경 시 수요기관 사전 승인 필요",
+          "납품일로부터 2년 무상보증 제공"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01889310": {
       "bid_no": "R26BK01889310",
       "bid_ord": "000",
@@ -33028,6 +33203,316 @@
           "입찰 전 수요부서 담당자(END-USER) 사전 규격확인서 서명 필수",
           "투찰 금액의 5% 이상 입찰이행보증증권 전자 발행 및 등록 필수",
           "계약일로부터 14일 이내 납품 완료 및 배송·설치 등 제반 비용 낙찰자 부담"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01889621": {
+      "bid_no": "R26BK01889621",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T13:14:03Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "#과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "#공고문(2027년 인공지능스피커 임차용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "#계약심사 조정내역 및 사유서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889621&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "2027. 1. 1. ~ 2027. 12. 31.(12개월)",
+        "sme_only": true
+      },
+      "chars": 12577,
+      "summary": {
+        "overview": "서대문구 내 취약계층 1인 가구 300가구를 대상으로 인공지능 스피커와 포켓 WiFi를 임차 및 설치하여 스마트 돌봄서비스를 제공하는 사업입니다. 통합관제시스템을 구축해 대상자의 상태를 실시간 모니터링하고 24시간 응급상황 대응, 안부 확인 및 전문 심리상담 서비스를 지원합니다. 이를 통해 1인 가구의 사회적 고립을 예방하고 신속한 위기 대응 체계를 구축하는 것을 목적으로 합니다.",
+        "evaluation": "예정가격 이하로서 낙찰하한율 이상 최저가격 입찰자 순으로 적격심사를 수행하여 종합평점 95점 이상인 자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "AI 스피커 및 포켓 WiFi 납품·설치·유지보수",
+          "통합관제시스템 구축 및 이용자 데이터 관리",
+          "안전·건강·생활 관리 돌봄 콘텐츠 제공",
+          "24시간 365일 응급상황 대응 및 119 연계",
+          "전문 심리상담 서비스 연계 및 제공",
+          "서비스 만족도 조사 및 리포트 제출"
+        ],
+        "tech": [
+          "인공지능(AI) 스피커",
+          "포켓 WiFi(LTE 라우터)",
+          "통합관제시스템(App/Web)",
+          "IoT 기기 연동",
+          "감정 키워드 분석"
+        ],
+        "requirements": [
+          "지방계약법 시행령 제13조에 따른 자격을 갖춘 업체",
+          "소기업, 소상공인, 벤처기업 또는 창업기업 자격 보유자",
+          "단독이행만 허용(공동수급 불가)",
+          "조달청 입찰참가자격 등록 업체",
+          "기기 납품, 관제, 응급대응, 심리상담 체계 등 과업이행 증빙서류 제출 가능 업체"
+        ],
+        "cautions": [
+          "소프트웨어 진흥법에 따라 하도급이 엄격히 금지됩니다.",
+          "단독이행만 가능하며 공동수급은 허용되지 않습니다.",
+          "적격심사 서류 제출 시 발주부서(인생케어과)의 확인을 받은 과업이행 증빙서류를 제출해야 합니다.",
+          "사업 수행 중 취득한 개인정보 및 대상자 자료에 대해 엄격한 보안 유지 의무가 적용됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01889676": {
+      "bid_no": "R26BK01889676",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T13:11:43Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "붙임 2. 제2026-070호 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임 3. 제2026-070호 과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임 1. 제2026-070호 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889676&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 6개월",
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 29583,
+      "summary": {
+        "overview": "본 사업은 하지 보행보조 외골격 로봇 검증을 위한 1단계 기반으로서, 임상·보행 데이터 기반의 합성사용자 생성 및 OpenSim 개인화 Human Digital Twin 변환·검증 환경 구축을 목적으로 합니다. 데이터 적합성 점검부터 생체역학 해석, 후속 Isaac Sim 연계를 위한 표준 규격(API/SDK) 및 DataOps/MLOps 운영 기반을 6개월간 구축합니다.",
+        "evaluation": "기술능력평가(90점)와 입찰가격평가(10점)를 합산하여 기술능력평가 점수가 배점한도의 85% 이상인 적격자 중 고득점순으로 협상하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "임상·보행 데이터 적합성 실사 및 정제",
+          "합성사용자 집단 생성기 구축",
+          "OpenSim 기반 개인화 Human Digital Twin 생성 및 생체역학 해석",
+          "표현형 및 생체역학 타당성·재현성 검증",
+          "OpenSim-Isaac Sim 연계용 표준 스키마 및 API/SDK 개발",
+          "DataOps/MLOps 기반 운영 및 형상관리 체계 구축"
+        ],
+        "tech": [
+          "OpenSim",
+          "Kubernetes",
+          "DataOps / MLOps",
+          "GPU 서버",
+          "API / SDK",
+          "JSON / Parquet"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 신고업체",
+          "중소기업 또는 소상공인확인서 소지업체 (대기업 및 중견기업 참여 제한)",
+          "직접생산확인증명서[정보시스템개발서비스(8111159901)] 소지업체",
+          "국가계약법상 입찰참가자격 결격사유 및 체납 사실이 없는 업체"
+        ],
+        "cautions": [
+          "공동수급은 대표사 포함 2개사 이내 공동이행방식만 허용되며 구성원 모두 참가자격을 갖추어야 함",
+          "과업의 전부 또는 일부에 대한 하도급 금지",
+          "원천데이터 취급 및 폐쇄망 작업은 발주기관 지정 장소에서 수행 필요",
+          "계약일로부터 6개월 과업 수행 및 검수 완료 후 12개월간 무상 하자보수 의무 제공"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01889709": {
+      "bid_no": "R26BK01889709",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-08T13:15:02Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "26-YS105 00. 과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "26-YS105 02. 수의계약안내서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 용역입찰유의서,용역계약일반조건,국가종합전자조달시스템 전자입찰특별유의서.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889709&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약 체결일부터 2026.12.28.일 까지"
+      },
+      "chars": 54380,
+      "summary": {
+        "overview": "본 사업은 AI 및 데이터 중심 연구환경 변화에 대응하여 과학기술정보 AI·컴퓨팅 허브센터의 전용 데이터센터 기획을 위한 최적의 공간운용계획을 수립하는 사업입니다. IT 장비 및 설비 용량 기반의 스페이스 프로그램 수립, 총 연면적 산출, 공간 구성 원칙 제시, 고밀도 GPU 및 양자컴퓨팅 등 미래 수요 대응 확장 전략을 수립합니다.",
+        "evaluation": "예정가격 이하로서 견적서를 제출한 대상자와 수의시담을 통해 낙찰자를 선정합니다.",
+        "tasks": [
+          "데이터센터 스페이스 프로그램 수립",
+          "IT 소요공간 및 총 연면적 산출",
+          "기능별 인접성 및 보안구역 구성 원칙 제시",
+          "기술 변화 대응 단계별 확장 전략 수립",
+          "사업기간 산정 및 통합 공정 구체화"
+        ],
+        "tech": [
+          "고밀도 GPU",
+          "슈퍼컴퓨터",
+          "양자컴퓨터",
+          "클라우드",
+          "액체냉각",
+          "DCIM/BMS"
+        ],
+        "requirements": [
+          "조달청 나라장터 전자입찰 참가자격 등록 업체",
+          "국가계약법상 부정당업자 입찰참가자격 제한을 받지 않는 자",
+          "공직자의 이해충돌 방지법상 수의계약 체결 제한 사유가 없는 업체"
+        ],
+        "cautions": [
+          "공동수급 및 하도급 불가능",
+          "누출금지 대상정보 위규 시 보안 위약금 부과 및 부정당업자 제재",
+          "전자견적 제출 시 산출내역서는 미첨부하며 계약 응답서 작성 시 첨부",
+          "과업 결과물에 대한 저작권 및 소유권은 발주기관에 귀속되며 무단 유출 금지"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01889871": {
+      "bid_no": "R26BK01889871",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889871&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889871&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-08T13:14:23Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "입찰 규격서_GPU서버_노병주_최종.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889871&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 3926,
+      "summary": {
+        "overview": "제주대학교 산학협력단이 연구 데이터 정제·전처리 및 AI·머신러닝 모델 개발을 위해 데이터 분석 및 AI 연구용 GPU 서버 1식을 도입하는 사업입니다. 4U급 랙마운트형 서버 본체, 서버용 CPU 2개, ECC 메모리, NVMe SSD 등을 납품 및 설치하고 OS 및 연구용 소프트웨어 환경을 구성해야 합니다. 본 사업의 구매 대상에서 GPU 카드는 제외됩니다.",
+        "evaluation": "",
+        "tasks": [
+          "4U급 GPU 확장 서버 및 구성품 납품",
+          "Ubuntu 운영체제 및 드라이버 설치",
+          "AI 연구용 소프트웨어 환경구성 지원",
+          "기존 Ceph 저장환경 연동 지원",
+          "기본 정상 작동 확인 및 사용자 교육",
+          "2년간 무상보증 및 기술지원 제공"
+        ],
+        "tech": [
+          "4U 랙마운트 서버",
+          "Ubuntu",
+          "CUDA Toolkit",
+          "cuDNN",
+          "NVIDIA Container Toolkit",
+          "Ceph"
+        ],
+        "requirements": [
+          "나라장터에 컴퓨터서버(4321150102) 입찰참가자격 등록 업체",
+          "컴퓨터서버(4321150102) 직접생산확인증명서 소지자",
+          "유효한 중소기업·소상공인 확인서를 보유한 중소기업자",
+          "제조사 또는 수입총판사의 정품공급 증명서 및 기술지원(A/S) 확약서 제출 가능 업체",
+          "요구규격과 동등 이상의 성능 및 구성품 간 호환성 보장 가능 업체"
+        ],
+        "cautions": [
+          "공동계약(공동수급) 및 하도급 불가",
+          "GPU 카드는 구매 대상에서 제외되며 GPU 연산성능 검수 미요구",
+          "동등 이상 제품으로 변경 납품 시 수요기관의 사전 승인 필요",
+          "2026년 12월 28일까지 납품·설치 완료 및 검수 협조"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01890044": {
+      "bid_no": "R26BK01890044",
+      "bid_ord": "000",
+      "source": "prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286413&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286413&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286413&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-08T13:13:38Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "1 제안요청서 제주형 일방통행 및 AI 공유주차 운영모델 수립 용역 최종.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00286413&fileType=BFDTL&fileSeq=1"
+        }
+      ],
+      "fields": {
+        "period": "착수일로부터 8개월",
+        "presentation": true
+      },
+      "chars": 29751,
+      "summary": {
+        "overview": "본 사업은 제주특별자치도 내 양방향 통행 이면도로의 교행 정체와 주차난 해소를 위해 일방통행 전환 및 도로 공간 재배분 방안을 수립하고, AI 기반의 제주형 공유주차 운영모델을 마련하는 용역이다. 과업 기간은 착수일로부터 8개월이며 소요 예산은 부가가치세를 포함하여 174,696,000원이다.",
+        "evaluation": "기술능력평가 90점(정량 20점, 정성 70점)과 가격평가 10점을 합산하여 기술능력평가 배점한도의 85% 이상인 자 중 고득점순으로 협상을 실시하는 협상에 의한 계약 방식이다.",
+        "tasks": [
+          "이면도로 교통 및 주차 기초현황 DB 구축",
+          "일방통행 전환 후보구간 발굴 및 교통영향 분석",
+          "공간 재배분 및 노상주차장 설계",
+          "제주형 AI 공유주차 시스템 구축방안 수립",
+          "시범사업 대상지 선정 및 기본계획 수립",
+          "성과평가 체계 구축 및 단계별 로드맵 수립"
+        ],
+        "tech": [
+          "AI 영상인식",
+          "차량번호 인식",
+          "실시간 주차면 정보 시스템",
+          "예약·결제 시스템",
+          "GIS 기반 공간분석"
+        ],
+        "requirements": [
+          "입찰공고일 전일 현재 제주특별자치도에 주된 영업소를 둔 업체",
+          "나라장터 학술연구용역(업종코드: 1169) 등록 자격 보유 업체",
+          "건설부문(교통) 엔지니어링활동주체 또는 기술사 사무소 등록 업체",
+          "공동수급 가능(대표사 포함 5개사 이하, 구성원별 최소지분율 5% 이상)"
+        ],
+        "cautions": [
+          "제안서 발표는 제안사의 사업관리자(PM)가 직접 수행해야 하며 발표자 외 참석 불가",
+          "정성적 평가제안서 제출 시 평가용 8부는 업체 인식 표기 금지",
+          "공동수급체 구성원 각각 입찰참가자격을 충족해야 하며 지분율 5% 이상 준수",
+          "제안내용 허위 기재 시 참가자격 박탈 및 관련 규정에 따른 불이익 조치 받음"
         ]
       },
       "model": "gemini-3.6-flash",
