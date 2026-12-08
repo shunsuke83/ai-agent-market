@@ -9,7 +9,7 @@
 | 2 계산·시장 | Stage 2 | 보완 | KOMERI `komeri_sim_ok=true`(정량 이름 보정). DSU 배점 90 |
 | 3 회사 자료 | Stage 4 track_record | 보완 | eligibility·기간·분야. CI `rfp-ledger-check` 경고 |
 | 4 전략 초안 | Stage 3 `draft` | 초안 | 여섯 블록+`needs_confirm`+`source`(프로필→모델 금지) |
-| 5 운영 | D1 decisions·strategy_reviews | 3차 | 공개범위 기본정책·원장 점검·재분석/비용 |
+| 5 운영 | D1 decisions·strategy_reviews | 종료(코드) | 공개범위·원장 점검·재분석/비용. 잔여는 사람 |
 
 ## 저녁 collect 확인 (2026-12-07 schedule)
 
@@ -80,7 +80,17 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47953815256 (`he
 | `company_strategy` / 실적 / 확정·내보내기 | 숨김(`stripCompanyFields`) | 표시 |
 | D1 `/api/*` · decisions | 없음 | 전용 |
 
-Access 로그인(`setup-access.yml`)은 Stage 0에서 제외 — 내부 URL 보호는 별도.
+Access 로그인(`setup-access.yml`)은 Stage 0에서 제외했다가 재시도함(2026-12-08): wrangler OAuth에 Access Write 없음 → **HTTP 403**. API Token에 `Access: Apps and Policies Edit`를 넣은 뒤 `python web/_setup_access.py` 또는 workflow `setup-access` 재실행.
+
+## 플랜 0–5 코드 트랙 종료
+
+코드·문서·골드 관문·Stage 5 운영 UI/API는 `main`에 있다. 내부 Pages는 `0344e5a2`+공개범위 반영분 재배포 완료.
+
+**사람만 남은 일**
+
+1. 원장 실데이터: `track_record_ledger.local.json` 작성 → `rfp-ledger-check` → `gh secret set TRACK_RECORD_LEDGER` (현재 repo secret 목록에 없음) → collect 재분석  
+2. 내부 Access: CF 토큰에 Access Edit 권한 추가 후 `setup-access`  
+3. (선택) Access 통과 후 내부 URL이 비로그인에 막히는지 수동 확인
 
 ## 정정·답변 재분석 절차
 

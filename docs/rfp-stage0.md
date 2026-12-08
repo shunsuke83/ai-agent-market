@@ -12,7 +12,7 @@
 | 표 복원 정답 검사 | 통과 | syhwp가 예시 2건 모두 req·배점 합 일치. [`rfp-extractor-bakeoff.md`](rfp-extractor-bakeoff.md) |
 | 분석 스키마 v1 | 통과(초안) | extra_rows·평가 대분류/정량·요구 name·메타·source_files 보강 |
 | 토큰·모델 | 문서 고정 | heuristic 고정(`method` 반환). A층 Gemini. B층 미정 |
-| 내부 Access | 제외 | Stage 0 범위 밖 |
+| 내부 Access | 보류(권한) | 재시도 403. Token에 Access Edit 후 `setup-access`. [rfp-stages.md](rfp-stages.md) |
 | 실적 원장 담당/형식 | 형식+운영 런북 | 스키마·로더·`rfp-ledger-check`. 실데이터는 local.json→secret. 절차 [rfp-stages.md](rfp-stages.md) |
 | 예시 페이지 공개 범위 | 기본 확정 | 공개=RFP 구조화 · 전략/실적/확정=내부. [rfp-stages.md](rfp-stages.md) |
 
