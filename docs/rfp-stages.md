@@ -42,9 +42,15 @@ Run: https://github.com/shunsuke83/ai-agent-market/actions/runs/47810631919 (`he
 2. 로컬: `track_record_ledger.local.json` (gitignore)
 3. CI: GitHub secret `TRACK_RECORD_LEDGER` (JSON 텍스트)
 
+## 재분석·운영화 (2026-12-08)
+
+- 로컬 `--no-llm` 재분석: KOMERI/DSU 모두 `status=ok` (17/88).
+- CI 수동 collect 재실행: `rfp_bids=R26BK01864570-000,R26BK01849452-000` → Actions에서 Gemini+merge 후 D1 반영.
+- UI 계약 테스트: `collector/tests/test_rfp_ui_contract.py` (추출 완료/미완, draft 6블록, 골드 스모크).
+
 ## 로컬 스모크
 
 ```bash
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
-PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py -q
+PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py -q
 ```
