@@ -59,6 +59,7 @@ def _d1_query(
 def _row(
     n: dict[str, Any],
     *,
+    repo_root: Path,
     rules: dict[str, Any],
     profile: dict[str, Any] | None,
     now: datetime,
@@ -73,6 +74,9 @@ def _row(
     fit_reasons: list[str] = []
     if profile:
         scored = score_policy(n, profile, now, summary=summaries.get(bid), rules=rules)
+        from .rfp_risk_gates import apply_fit_cap
+
+        scored = apply_fit_cap(scored, repo_root, n)
         fit_verdict = scored.get("verdict")
         fit_score = scored.get("score")
         fit_reasons = list(scored.get("reasons") or [])
@@ -170,7 +174,15 @@ def sync_notices_to_d1(
         if not n.get("bid_no"):
             continue
         statements.append(
-            _row(n, rules=rules, profile=profile, now=now, summaries=summaries, updated_at=updated_at)
+            _row(
+                n,
+                repo_root=repo_root,
+                rules=rules,
+                profile=profile,
+                now=now,
+                summaries=summaries,
+                updated_at=updated_at,
+            )
         )
 
     meta_sql = (

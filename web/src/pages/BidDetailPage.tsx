@@ -463,14 +463,20 @@ function RfpAnalysisCard({
           {IS_INTERNAL && a.company_strategy?.verdict ? (
             <Badge
               tone={
-                a.company_strategy.verdict === "GO"
-                  ? "success"
-                  : a.company_strategy.verdict === "NO-GO"
-                    ? "danger"
-                    : "warning"
+                a.company_strategy.verdict === "NO-GO"
+                  ? "danger"
+                  : checks?.incomplete_extraction ||
+                      a.company_strategy.verdict_capped ||
+                      a.company_strategy.verdict !== "GO"
+                    ? "warning"
+                    : "success"
               }
             >
-              전략 {a.company_strategy.verdict}
+              {checks?.incomplete_extraction && a.company_strategy.verdict === "GO"
+                ? "추출 미완 · GO 보류"
+                : a.company_strategy.verdict_capped
+                  ? `전략 ${a.company_strategy.verdict}(캡)`
+                  : `전략 ${a.company_strategy.verdict}`}
               {a.company_strategy.score != null ? ` ${a.company_strategy.score}` : ""}
             </Badge>
           ) : null}

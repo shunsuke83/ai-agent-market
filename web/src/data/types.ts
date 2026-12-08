@@ -128,6 +128,12 @@ export type RfpAnalysisBody = {
       needs_confirm?: string[];
       source?: string;
     };
+    verdict_capped?: boolean;
+    rfp_risk_gates?: {
+      stops?: string[];
+      reviews?: string[];
+      flags?: { id?: string; severity?: string; detail?: string }[];
+    };
   };
   requirements?: RfpRequirement[];
   evaluation?: {

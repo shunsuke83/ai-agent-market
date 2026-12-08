@@ -171,11 +171,27 @@ Get-Content -Raw collector/config/track_record_ledger.local.json | gh secret set
 - `COMPANY_PROFILE`과 원장 혼재
 - 예시 `ex-001`을 실데이터인 척 secret에 넣기
 
+## False GO 차단 · RFP 직접 판정 (2026-12-08)
+
+RFP/공고에 **문자로 있는 치명 신호**는 코드가 잡아 GO를 막는다. 회사 보유·견적·가정 원가는 미확인으로 남긴다.
+
+| 신호 | 직접 판정? | 시스템 | 사람/프로필 |
+|------|------------|--------|-------------|
+| 정보통신공사업 0036 요구 | 요구=예 / 보유=아니오 | 본문·요약 신호 → 게이트 UNKNOWN(명시 확인만 PASS) + risk review | 나라장터 등록 여부 |
+| 지정·협약 대금 비중 | 예(추출·본문 금액) | 합/예산 ≥40% REVIEW, ≥60% stop→NO-GO | 실제 견적·마진 |
+| 적격선(pass_score) | 부분 | 시뮬 최고 < 적격 → stop; 시뮬 없음 → REVIEW | 채점 가정 |
+| 대금·선금 공백 | 부분 | 지급 문구 부재+예산≥3억 → REVIEW | 선금 협상 |
+| 원가·M/M·CONDITIONAL GO | 후속 Stage | 이번 스프린트 밖(가정 원장·역할 모드 필요) | 가정·승인 |
+
+구현: `collector/g2b/rfp_risk_gates.py` → `rfp_strategy` / `sync_d1` / `spa_export` fit 캡. UI는 추출 미완·`verdict_capped` 시 초록 GO 배지 금지.
+
+회귀: `collector/tests/test_rfp_risk_gates.py`. 장학콜봇 `R26BK01878193-000` 재분석 시 strategy verdict ≠ GO.
+
 ## 로컬 스모크
 
 ```bash
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
 PYTHONPATH=collector python -m g2b.collect rfp-cost-check --write
 PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
-PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py -q
+PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py collector/tests/test_rfp_risk_gates.py -q
 ```

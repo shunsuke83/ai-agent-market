@@ -93,15 +93,45 @@ def build_company_strategy(
         summary=entry,
     )
     from .rfp_track_record import build_track_record_check
+    from .rfp_risk_gates import cap_verdict, evaluate_rfp_risk_gates
 
     track = build_track_record_check(notice, analysis, profile, repo_root)
+    body = ""
+    try:
+        from pathlib import Path
+
+        nid = f"{notice.get('bid_no')}-{notice.get('bid_ord') or '000'}"
+        combined = Path(repo_root) / "data" / "rfp_docs" / nid / "combined.md"
+        if combined.is_file():
+            body = combined.read_text(encoding="utf-8", errors="replace")[:200_000]
+    except OSError:
+        body = ""
+    risk = evaluate_rfp_risk_gates(notice, analysis, body=body)
+    analysis_for_cap = dict(analysis)
+    analysis_for_cap["_track"] = track
+    status = "incomplete" if (analysis.get("checks") or {}).get("incomplete_extraction") else None
+    scored = cap_verdict(scored, analysis_for_cap, risk=risk, status=status)
+
     focus = _focus_from_analysis(analysis, scored)
     if track.get("summary"):
         focus = [f"실적 대조: {track['summary']}", *focus][:8]
+    for flag in (risk.get("flags") or [])[:3]:
+        detail = flag.get("detail")
+        if detail and detail not in focus:
+            focus.append(str(detail))
+    focus = focus[:8]
 
     from .rfp_strategy_draft import build_strategy_draft
 
     draft = build_strategy_draft(notice, analysis, scored=scored, track=track)
+    # Merge RFP risk reviews into draft risks (dedupe).
+    risk_lines = list(risk.get("stops") or []) + list(risk.get("reviews") or [])
+    if risk_lines:
+        merged = list(draft.get("risks") or [])
+        for line in risk_lines:
+            if line not in merged:
+                merged.append(line)
+        draft["risks"] = merged[:12]
 
     # Public-safe fields only — no raw profile YAML, no credit numbers beyond gate text.
     return {
@@ -120,6 +150,12 @@ def build_company_strategy(
         "track_record": track,
         "draft": draft,
         "profile_present": True,
+        "verdict_capped": bool(scored.get("verdict_capped")),
+        "rfp_risk_gates": scored.get("rfp_risk_gates") or {
+            "stops": risk.get("stops") or [],
+            "reviews": risk.get("reviews") or [],
+            "flags": risk.get("flags") or [],
+        },
     }
 
 

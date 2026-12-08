@@ -254,6 +254,9 @@ def build_spa_payload(repo_root: Path) -> dict[str, Any]:
         scored = None
         if profile:
             scored = score_policy(n, profile, now, summary=entry, rules=rules)
+            from .rfp_risk_gates import apply_fit_cap
+
+            scored = apply_fit_cap(scored, repo_root, n)
         slim = _slim_notice(n, rules=rules, scored=scored, summary=entry)
         slim_rows.append(slim)
         details[slim["id"]] = _detail(n, slim)

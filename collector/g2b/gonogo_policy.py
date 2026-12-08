@@ -258,13 +258,30 @@ def judge_gates(
     if "eligibility" in gates_cfg:
         groups = _industry_codes(summary)
         own_codes = {str(c) for c in company.get("g2b_industry_codes") or []}
-        groups = groups if own_codes else []
+        # Keep groups even without own_codes so 0036 requirements still surface as UNKNOWN.
         sw_by_code = any(codes & {"1468", "1426"} for codes, _ in groups)
         found = [_qualification(key, label, quals.get(key), text, now, company)
                  for key, label, rx in QUALIFICATION_SIGNALS
                  if rx.search(text) and not (sw_by_code and key == "sw_business_registration")]
         licensed = {str(c) for c in company.get("g2b_registrable_codes") or []}
+        # Explicit confirmation only — g2b_industry_codes alone must not PASS 0036.
+        info_comm_confirmed = bool(
+            quals.get("info_comm")
+            or quals.get("정보통신공사업")
+            or quals.get("info_comm_construction") is True
+        )
         for codes, all_required in groups:
+            needs_0036 = "0036" in codes
+            if needs_0036 and not info_comm_confirmed:
+                found.append((UNKNOWN, "업종 0036(정보통신공사업) — 나라장터 등록 미확인"))
+                codes = set(codes) - {"0036"}
+                if not codes:
+                    continue
+            if not codes:
+                continue
+            if not own_codes:
+                found.append((UNKNOWN, "업종 " + "·".join(sorted(codes)) + " — 보유 업종 미입력"))
+                continue
             ok = codes <= own_codes if all_required else bool(codes & own_codes)
             if ok:
                 found.append((PASS, "업종 " + "·".join(sorted(codes))))
@@ -274,6 +291,14 @@ def judge_gates(
             shown = sorted(missing & licensed) if registrable else sorted(missing)
             label = "업종 " + "·".join(shown) + (" — 면허 보유, 나라장터 업종 등록 필요" if registrable else "")
             found.append((UNKNOWN if registrable else FAIL, label))
+        # Named 정보통신공사업 in summary/notice even without code-line groups
+        if re.search(r"정보통신\s*공사업|(?<!\d)0036(?!\d)", text) and not any(
+            "0036" in (lab or "") for _, lab in found
+        ):
+            if info_comm_confirmed:
+                found.append((PASS, "정보통신공사업(0036) 확인"))
+            else:
+                found.append((UNKNOWN, "정보통신공사업(0036) — 나라장터 등록 미확인"))
         if found:
             statuses = [s for s, _ in found]
             status = FAIL if FAIL in statuses else UNKNOWN if UNKNOWN in statuses else PASS
