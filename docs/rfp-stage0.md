@@ -8,7 +8,7 @@
 | 항목 | 상태 | 메모 |
 |------|------|------|
 | 내부 `/api` 복구 | 반영 | `web/`에서 `dist-internal`→`dist` 배포. soft-fail + 끝 `/api/meta` JSON smoke |
-| 저녁 정기 collect (고친 yml 첫 실행) | 통과 | 2026-12-07 schedule `0a95076f` 성공. `/api/meta` `synced_at=2026-12-07T11:52:18Z`. 상세 [rfp-stages.md](rfp-stages.md) |
+| 저녁 정기 collect (고친 yml 첫 실행) | 통과 | 2026-12-07 schedule `0a95076f` 성공. 이후 수동 재분석 `47953815256` → `synced_at=2026-12-08T00:44:10Z`. 상세 [rfp-stages.md](rfp-stages.md) |
 | 표 복원 정답 검사 | 통과 | syhwp가 예시 2건 모두 req·배점 합 일치. [`rfp-extractor-bakeoff.md`](rfp-extractor-bakeoff.md) |
 | 분석 스키마 v1 | 통과(초안) | extra_rows·평가 대분류/정량·요구 name·메타·source_files 보강 |
 | 토큰·모델 | 문서 고정 | heuristic 고정(`method` 반환). A층 Gemini. B층 미정 |
@@ -18,8 +18,9 @@
 
 ## 관문 확인 (배포)
 
-- 2026-12-07 schedule collect 후 `/api/meta` → JSON, `synced_at=2026-12-07T11:52:18Z`.
-- 예시 상세에 `rfp_analysis` 존재. KOMERI 17/12/100 일치. DSU nightly는 과소추출 → merge 보정 후 로컬 재현 `ok`(다음 재분석에 반영).
+- 수동 재분석 collect `47953815256` 후 `/api/meta` → JSON, `synced_at=2026-12-08T00:44:10Z`.
+- 예시 상세 `/api/notices/<id>`: KOMERI 17/12/100·`komeri_sim_ok`·`status=ok`. DSU-AX 88/9/90·`status=ok`.
+- **Stage 1→2 관문: 통과** (구조·배점·status). 상세 [rfp-stages.md](rfp-stages.md).
 - `collect.yml`: 내부 deploy soft-fail + job 끝 `Smoke internal /api JSON`.
 
 ## `/api` 배포
