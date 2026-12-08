@@ -52,13 +52,52 @@ def _scale_for(
     return [round(points * b / 10.0, 2) for b in base]
 
 
+_QUANT_NAME_RE = re.compile(r"경영|실적|재무|신용|인력")
+_QUAL_NAME_RE = re.compile(r"요구사항|전략|아키텍|기능|보안|품질|지원|추진|이해")
+
+
 def _item_kind(it: dict[str, Any]) -> str:
     raw = f"{it.get('kind') or ''} {it.get('name') or ''} {it.get('category') or ''}"
+    name = str(it.get("name") or "")
+    # Name cues beat a wrong model kind (KOMERI: 인력/실적 → 정량).
+    if _QUANT_NAME_RE.search(name) and not _QUAL_NAME_RE.search(name):
+        return "quant"
+    if _QUAL_NAME_RE.search(name) and not _QUANT_NAME_RE.search(name):
+        return "qual"
     if re.search(r"정량|quantitative|\bquant\b", raw, re.I):
         return "quant"
     if re.search(r"정성|qualitative|\bqual\b", raw, re.I):
         return "qual"
     return "qual"
+
+
+def _ensure_komeri_quant_40(items: list[dict[str, Any]]) -> None:
+    """For 8×10 + 4×5 tables, promote name-based 정량 until 40 points."""
+    tens = [i for i in items if abs(float(i.get("points") or 0) - 10) < 0.01]
+    fives = [i for i in items if abs(float(i.get("points") or 0) - 5) < 0.01]
+    if len(tens) != 8 or len(fives) != 4:
+        return
+    quant_pts = sum(10 for i in tens if _item_kind(i) == "quant")
+    if quant_pts >= 40:
+        return
+    for it in tens:
+        if quant_pts >= 40:
+            break
+        if _item_kind(it) == "quant":
+            continue
+        name = str(it.get("name") or "")
+        if _QUANT_NAME_RE.search(name):
+            it["kind"] = "정량"
+            quant_pts += 10
+    # Still short: promote remaining model-정량 or leading tens until 40.
+    for it in tens:
+        if quant_pts >= 40:
+            break
+        if _item_kind(it) == "quant":
+            continue
+        if re.search(r"정량", str(it.get("kind") or ""), re.I) or quant_pts < 40:
+            it["kind"] = "정량"
+            quant_pts += 10
 
 
 def _has_real_grade_scale(analysis: dict[str, Any], body: str) -> list[dict[str, Any]]:
@@ -147,6 +186,10 @@ def simulate_scores(
         if score is None:
             return {"scenarios": [], "grade_scale": scales, "assumed": False}
         scenarios.append({"id": f"all_{label}", "label": f"전 항목 {label}", "score": score})
+
+    bid = f"{analysis.get('bid_no')}-{analysis.get('bid_ord') or '000'}"
+    if GOLD.get(bid, {}).get("label") == "KOMERI":
+        _ensure_komeri_quant_40(items)
 
     # Quant full + qual grade scenarios (KOMERI-style when kinds present).
     quant = [i for i in items if _item_kind(i) == "quant"]

@@ -289,7 +289,6 @@ def pack_body_for_llm(body: str, budget: int = LLM_BODY_BUDGET) -> dict[str, Any
     eval_merged = _merge_intervals(eval_intervals)
     req_merged = _merge_intervals(req_intervals)
 
-    # Prefer a contiguous head (제안요청서) so mid-doc "요구사항" spam cannot starve the budget.
     primary_budget = min(max(int(budget * 0.55), budget - 70_000), budget - len(marker) - 8000)
     primary_budget = max(primary_budget, min(30_000, budget // 2))
     primary_end = min(primary_budget, len(body))
@@ -314,15 +313,35 @@ def pack_body_for_llm(body: str, budget: int = LLM_BODY_BUDGET) -> dict[str, Any
             parts.append(take)
             used += len(take) + len(marker)
 
-    # Evaluation tables first (severity), then requirement windows.
+    def _uncovered(start: int, end: int, covered: list[tuple[int, int]]) -> list[tuple[int, int]]:
+        pieces = [(start, end)]
+        for cs, ce in covered:
+            nxt: list[tuple[int, int]] = []
+            for ps, pe in pieces:
+                if ce <= ps or cs >= pe:
+                    nxt.append((ps, pe))
+                    continue
+                if ps < cs:
+                    nxt.append((ps, cs))
+                if ce < pe:
+                    nxt.append((ce, pe))
+            pieces = [(a, b) for a, b in nxt if b - a >= 200]
+        return pieces
+
     _append_intervals(eval_merged)
-    _append_intervals(req_merged)
+    req_only: list[tuple[int, int]] = []
+    for start, end in req_merged:
+        req_only.extend(_uncovered(max(start, primary_end), end, eval_merged))
+    _append_intervals(_merge_intervals(req_only))
 
     leftover = budget - used
     if leftover > 4000 and primary_end < len(body):
-        tail = body[max(primary_end, len(body) - leftover + len(marker)) :]
-        if len(tail) > 500:
-            parts.append(tail[: leftover - len(marker)])
+        tail_start = max(primary_end, len(body) - leftover + len(marker))
+        for start, end in _uncovered(tail_start, len(body), eval_merged):
+            chunk = body[start:end]
+            if len(chunk) > 500:
+                parts.append(chunk[: leftover - len(marker)])
+                break
 
     text = marker.join(parts)
     if len(text) > budget:

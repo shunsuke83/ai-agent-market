@@ -44,6 +44,35 @@ def test_komeri_grade_sim_86_84_83() -> None:
     assert komeri_sim_ok({**analysis, "score_simulation": sim}) is True
 
 
+def test_komeri_sim_from_production_like_kinds() -> None:
+    """Nightly Gemini labeled only 30pt 정량; name cues must still yield 86/84/83."""
+    body = (FIXTURES / "R26BK01864570-000" / "gold_body.md").read_text(encoding="utf-8")
+    scales = extract_grade_scales(body)
+    items = [
+        {"id": "EVAL-001", "name": "인력․조직 관리․기술", "kind": "정성", "points": 10},
+        {"id": "EVAL-002", "name": "경영상태", "kind": "정량", "points": 10},
+        {"id": "EVAL-003", "name": "업체실적", "kind": "정량", "points": 10},
+        {"id": "EVAL-004", "name": "보유 기술 실적", "kind": "정량", "points": 10},
+        {"id": "EVAL-005", "name": "플랫폼 아키텍처 및 확장성", "kind": "정성", "points": 10},
+        {"id": "EVAL-006", "name": "AI 서비스 기능 완성도", "kind": "정성", "points": 10},
+        {"id": "EVAL-007", "name": "데이터 관리 및 보안체계", "kind": "정성", "points": 10},
+        {"id": "EVAL-008", "name": "시스템 안정성 및 운영성", "kind": "정성", "points": 10},
+        {"id": "EVAL-009", "name": "사업 수행전략 및 추진체계", "kind": "정성", "points": 5},
+        {"id": "EVAL-010", "name": "요구사항 및 기술 적합성", "kind": "정성", "points": 5},
+        {"id": "EVAL-011", "name": "품질보증 및 유지관리 계획", "kind": "정성", "points": 5},
+        {"id": "EVAL-012", "name": "기술지원 및 운영지원 계획", "kind": "정성", "points": 5},
+    ]
+    analysis = {
+        "bid_no": "R26BK01864570",
+        "bid_ord": "000",
+        "evaluation": {"items": items, "grade_scale": scales, "total_points": 100},
+    }
+    sim = simulate_scores(analysis, body=body)
+    by_id = {s["id"]: s for s in sim["scenarios"]}
+    assert by_id["komeri_86"]["score"] == 86.0
+    assert komeri_sim_ok({**analysis, "score_simulation": sim}) is True
+
+
 def test_no_scenarios_without_grade_table() -> None:
     analysis = {
         "bid_no": "X",

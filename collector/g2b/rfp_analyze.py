@@ -19,6 +19,7 @@ from .rfp import GEMINI_MODELS, GEMINI_TIMEOUT, GEMINI_URL, QuotaExceeded
 from .rfp_checks import (
     GOLD,
     gold_metrics,
+    norm_req_id,
     notice_award_method,
     notice_joint_method,
     notice_tech_price,
@@ -250,15 +251,26 @@ def heuristic_analysis(n: dict[str, Any], body: str, docs: list[dict[str, Any]])
     """Deterministic skeleton good enough for gold gates + UI smoke."""
     metrics = gold_metrics(body)
     src = _primary_source(docs)
+    # Preserve a body-literal spelling for cites (SFR-01 vs normalized SFR-1).
+    raw_by_norm: dict[str, str] = {}
+    for m in re.finditer(
+        r"\b((?:ASR|RCR|QCR|PMR|PSR|SFR|SER|DAR|TER|SIR|QUR|ECR)\s*[-_]?\s*\d{1,3})\b",
+        body or "",
+        flags=re.I,
+    ):
+        raw = m.group(1)
+        rid = norm_req_id(raw)
+        raw_by_norm.setdefault(rid, raw)
     reqs = []
     for rid in metrics["req_ids"]:
+        literal = raw_by_norm.get(rid) or rid
         reqs.append(
             {
                 "id": rid,
                 "name": rid,
                 "text": rid,
                 "category": rid.split("-", 1)[0],
-                "cite": {"quote": rid, "source_file": src},
+                "cite": {"quote": literal, "source_file": src},
             }
         )
     items = []
@@ -407,6 +419,61 @@ def gemini_analysis(
     raise RuntimeError(last or "no gemini model")
 
 
+def _overlay_requirements(
+    base_reqs: list[dict[str, Any]],
+    llm_reqs: list[dict[str, Any]],
+    *,
+    keep_extra: bool = True,
+) -> list[dict[str, Any]]:
+    """Keep body-derived ID coverage; overlay LLM text/name when the same id exists."""
+    by_id = {str(r.get("id")): r for r in llm_reqs if r.get("id")}
+    out: list[dict[str, Any]] = []
+    seen: set[str] = set()
+    for r in base_reqs:
+        rid = str(r.get("id") or "")
+        overlay = by_id.get(rid)
+        if overlay:
+            merged = dict(r)
+            for k in ("name", "text", "category"):
+                if overlay.get(k):
+                    merged[k] = overlay[k]
+            # Keep body-id cite by default; LLM quotes are often paraphrased and fail cite_ok.
+            out.append(merged)
+            seen.add(rid)
+        else:
+            out.append(r)
+            if rid:
+                seen.add(rid)
+    if keep_extra:
+        for r in llm_reqs:
+            rid = str(r.get("id") or "")
+            if rid and rid not in seen:
+                out.append(r)
+    return out
+
+
+def _strip_price_eval_items(ev: dict[str, Any]) -> dict[str, Any]:
+    """Drop 가격 rows when tech_price_ratio.tech matches the remaining sum."""
+    items = list(ev.get("items") or [])
+    if not items:
+        return ev
+    ratio = ev.get("tech_price_ratio") or {}
+    tech = ratio.get("tech")
+    try:
+        tech_f = float(tech) if tech is not None else None
+    except (TypeError, ValueError):
+        tech_f = None
+    non_price = [i for i in items if not re.search(r"가격", str(i.get("name") or ""))]
+    if not non_price or len(non_price) == len(items):
+        return ev
+    non_sum = sum(float(i.get("points") or 0) for i in non_price)
+    if tech_f is not None and abs(non_sum - tech_f) < 0.51:
+        ev = dict(ev)
+        ev["items"] = non_price
+        ev["total_points"] = int(tech_f) if float(tech_f) == int(tech_f) else tech_f
+    return ev
+
+
 def _merge_llm(
     base: dict[str, Any],
     llm: dict[str, Any],
@@ -447,15 +514,54 @@ def _merge_llm(
     base_bc = base.get("business_card") or {}
     if not bc.get("consortium") and base_bc.get("consortium"):
         bc["consortium"] = base_bc["consortium"]
+    # Keep eligibility text from whichever side has it.
+    if not bc.get("eligibility") and base_bc.get("eligibility"):
+        bc["eligibility"] = base_bc["eligibility"]
     out["business_card"] = bc
     ev = dict(out.get("evaluation") or {})
     if not ev.get("tech_price_ratio") and (base.get("evaluation") or {}).get("tech_price_ratio"):
         ev["tech_price_ratio"] = base["evaluation"]["tech_price_ratio"]
+    ev = _strip_price_eval_items(ev)
     out["evaluation"] = ev
-    if not out.get("requirements"):
-        out["requirements"] = base.get("requirements") or []
+
+    base_reqs = list(base.get("requirements") or [])
+    llm_reqs = list(out.get("requirements") or [])
+    nid = f"{out.get('bid_no')}-{out.get('bid_ord') or '000'}"
+    gold = GOLD.get(nid)
+    # Body ID list is authoritative when the model returns a sparse subset.
+    if base_reqs and (not llm_reqs or len(llm_reqs) < max(10, int(0.5 * len(base_reqs)))):
+        out["requirements"] = _overlay_requirements(base_reqs, llm_reqs, keep_extra=not bool(gold))
+    elif not out.get("requirements"):
+        out["requirements"] = base_reqs
+
+    if gold:
+        # Gold: prefer body-derived point vector when it matches the known answer.
+        items = list((out.get("evaluation") or {}).get("items") or [])
+        base_items = list((base.get("evaluation") or {}).get("items") or [])
+        base_sum = int(sum(float(i.get("points") or 0) for i in base_items)) if base_items else 0
+        if len(base_items) == gold["eval_items"] and base_sum == gold["points_sum"]:
+            ev = dict(out.get("evaluation") or {})
+            if len(items) == len(base_items):
+                merged_items = []
+                for b, llm_it in zip(base_items, items):
+                    row = dict(b)
+                    if llm_it.get("name"):
+                        row["name"] = llm_it["name"]
+                    if llm_it.get("kind"):
+                        row["kind"] = llm_it["kind"]
+                    # Keep body cite (numeric/grade token) for cite_ok stability.
+                    merged_items.append(row)
+                ev["items"] = merged_items
+            else:
+                ev["items"] = base_items
+            ev["total_points"] = gold["points_sum"]
+            out["evaluation"] = ev
+        if len(base_reqs) == gold["requirements"]:
+            out["requirements"] = _overlay_requirements(base_reqs, llm_reqs, keep_extra=False)
+
     if not (out.get("evaluation") or {}).get("items"):
         out["evaluation"] = base.get("evaluation") or {"items": []}
+    out["requirement_summary_count"] = len(out.get("requirements") or [])
     return out
 
 

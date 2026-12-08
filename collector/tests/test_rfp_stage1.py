@@ -180,6 +180,19 @@ def test_pack_body_merges_overlap_and_keeps_eval() -> None:
     assert "제안요청서 본문" in packed["text"]
 
 
+def test_pack_body_long_doc_keeps_single_eval() -> None:
+    from g2b.rfp_checks import pack_body_for_llm
+
+    head = "제안요청서 " + ("본문내용 " * 20000)
+    spam = "".join(f"\n요구사항 {i} " + ("상세 " * 100) for i in range(80))
+    evalt = "\n\n평가항목 및 배점\n|항목|배점|\n|---|---|\n|A|20|\n|B|30|\n"
+    tail = "부록 " * 30000
+    packed = pack_body_for_llm(head + spam + evalt + tail)
+    assert packed["truncated"] is True
+    assert "평가항목 및 배점" in packed["text"]
+    assert packed["text"].count("평가항목 및 배점") == 1
+
+
 def test_notice_meta_helpers_prefer_top_level() -> None:
     from g2b.rfp_checks import notice_award_method, notice_joint_method, notice_tech_price
 
@@ -291,6 +304,39 @@ def test_checks_quote_and_incomplete() -> None:
     out = run_checks(analysis, body, {})
     assert out["checks"]["cite_found"][0]["ok"] is True
     assert out["checks"]["points_sum_ok"] is True
+
+
+def test_merge_llm_recovers_sparse_requirements() -> None:
+    from g2b.rfp_analyze import _merge_llm
+
+    base_reqs = [{"id": f"SFR-{i:03d}", "text": f"SFR-{i:03d}", "name": f"SFR-{i:03d}"} for i in range(1, 89)]
+    base = {
+        "bid_no": "R26BK01849452",
+        "bid_ord": "000",
+        "requirements": base_reqs,
+        "evaluation": {
+            "items": [{"id": f"E{i}", "name": f"n{i}", "points": p} for i, p in enumerate([5, 5, 30, 15, 5, 10, 10, 5, 5], 1)],
+            "total_points": 90,
+            "tech_price_ratio": {"tech": 90, "price": 10},
+        },
+        "business_card": {},
+    }
+    llm = {
+        "requirements": base_reqs[:5],
+        "evaluation": {
+            "items": [
+                *[{"id": f"E{i}", "name": f"n{i}", "points": p} for i, p in enumerate([5, 5, 30, 15, 5, 10, 10, 5, 5], 1)],
+                {"id": "E10", "name": "가격제안", "points": 10},
+            ],
+            "total_points": 100,
+            "tech_price_ratio": {"tech": 90, "price": 10},
+        },
+    }
+    out = _merge_llm(base, llm, "gemini-3.6-flash")
+    assert len(out["requirements"]) == 88
+    items = (out.get("evaluation") or {}).get("items") or []
+    assert len(items) == 9
+    assert sum(float(i.get("points") or 0) for i in items) == 90
 
 
 def test_non_gold_points_use_declared_total_not_paren() -> None:
