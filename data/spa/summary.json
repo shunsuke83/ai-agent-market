@@ -1,13 +1,13 @@
 {
-  "generated_at": "데이터 기준 2026-12-08 10:52 KST · D1 동기화 · CF 미러 동기화",
-  "generated_at_iso": "2026-12-08T11:02:04.270742+09:00",
+  "generated_at": "데이터 기준 2026-12-08 11:28 KST · D1 동기화 · CF 미러 동기화",
+  "generated_at_iso": "2026-12-08T11:38:12.111721+09:00",
   "has_fit": true,
-  "total_notices": 1042,
-  "open_notices": 113,
-  "new_notices": 71,
+  "total_notices": 1044,
+  "open_notices": 115,
+  "new_notices": 73,
   "go_count": 0,
-  "review_count": 23,
-  "closing_soon": 95,
+  "review_count": 22,
+  "closing_soon": 97,
   "band_count": 16,
   "new": [
     {
@@ -731,8 +731,8 @@
       "hw_included": true,
       "soft_excluded": false,
       "exclude_reason": null,
-      "fit_verdict": "REVIEW",
-      "fit_score": 92,
+      "fit_verdict": "NO-GO",
+      "fit_score": 85,
       "fit_reasons": [
         "RFP 추출 미완 — GO 불가",
         "정보통신공사업(0036) 등록 요구 — 미확인 시 입찰 불가",
@@ -740,6 +740,7 @@
         "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
         "솔루션 GenOS(S) · 생성형, LLM, sLLM, SLLM",
         "사업유형 구축·개발",
+        "지역 미충족 (대구 소재 제한)",
         "자격 미확인 (업종 0036(정보통신공사업) — 나라장터 등록 미확인)",
         "기존 고객 기관",
         "예산 8.0억 주력 (공공 낙찰 실적 구간)"
@@ -777,37 +778,36 @@
       "rfp_summary": {
         "status": "ok",
         "source": "notice",
-        "updated_at": "2026-12-08T01:48:25Z",
+        "updated_at": "2026-12-08T02:24:46Z",
         "model": "gemini-3.6-flash",
-        "overview": "한국장학재단의 대고객 상담 서비스 강화를 위해 sLLM 및 RAG 기반의 생성형 AI 콜봇 고도화 시스템을 구축하는 사업입니다. 콜봇 35채널 증설 및 이중화 구성을 통해 24시간 365일 응대 체계를 확보하고, 국가장학금 및 학자금대출 등 다빈도 상담 업무 전반으로 안내 범위를 확대합니다.",
+        "overview": "한국장학재단의 대고객 상담 서비스 혁신을 위해 sLLM 및 RAG 기술 기반의 생성형 AI 콜봇 고도화 시스템을 구축하는 사업입니다. 콜봇 35채널 증설, 서버 이중화, KMS 연계 벡터DB 구축을 통해 24시간 365일 무중단 상담 가용성을 확보합니다. 국가장학금 및 학자금대출 등 다빈도 상담 업무 전반으로 콜봇 응대 범위를 확대하여 상담 완결률을 높입니다.",
         "tasks": [
-          "콜봇 35채널 증설 및 서버 이중화 구성",
-          "RAG 및 sLLM 기반 생성형 AI 대화엔진 구축",
-          "시나리오 및 생성형 결합 하이브리드 콜봇 구현",
-          "지식관리시스템(KMS) 및 기간계 시스템 연동",
-          "통합 콜봇 관리시스템 및 대시보드 구축",
-          "TTS 및 STT 연동을 통한 발화 품질 개선"
+          "AI 콜봇 35채널 증설 및 이중화",
+          "sLLM 및 RAG 기반 대화엔진 구축",
+          "KMS 연계 및 벡터DB 구축",
+          "국가장학금·학자금대출 상담업무 확대",
+          "기간계 및 STT/TTS 시스템 연동",
+          "통합 관리자 GUI 및 모니터링 구축"
         ],
         "tech": [
           "sLLM",
-          "RAG (벡터DB)",
+          "RAG",
+          "벡터DB",
           "GPU 서버",
-          "NLU/NLP",
           "STT/TTS",
-          "CTI/IVR"
+          "NLU/NLP"
         ],
         "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업, 코드 1468) 등록 업체",
-          "정보통신공사업(코드 0036) 등록 업체",
-          "중소 소프트웨어 사업자(대기업 및 중견기업 참여 불가)",
-          "국가계약법상 경쟁입찰 참가자격 충족 및 부정당업자 미제재 업체"
+          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 모두 등록 업체",
+          "중소 소프트웨어 사업자(대기업, 중견기업, 상호출자제한기업집단 참여 불가)",
+          "국가계약법 시행령 제12조 자격 및 부정당업자 제재 이력이 없는 업체"
         ],
-        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약 방식으로, 기술평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약 체결 방식이며, 기술평가 순위 간 3점 차등점수제가 적용됩니다.",
         "cautions": [
-          "공동수급(공동이행방식, 5인 이하, 최소 지분율 10% 이상) 허용",
-          "하도급 사전 승인 필요 및 하도급지킴이 시스템 이용 필수",
-          "모든 시스템 및 데이터는 재단 내부망(온프레미스) 내 구축 및 운영 필수",
-          "국가·공공기관 AI 보안 가이드북 등 공공 보안 규정 준수 및 보안서약 제출"
+          "공동수급(공동이행, 5인 이하, 최소지분율 10% 이상) 허용 및 대기업 참여 제한",
+          "하도급 시 사전 승인 필요, 소프트웨어사업 금액의 50% 초과 금지 및 하도급지킴이 이용",
+          "내부망 온프레미스 구축 및 국가·공공기관 AI 보안 가이드북 등 보안 규정 준수",
+          "사업기간은 계약일로부터 6.5개월이며 입찰서류는 대구 본사 직접 방문 제출 필수"
         ],
         "period": "계약체결일로부터 6.5개월(구축 5.5개월, 안정화·검수 1개월)",
         "condition_flags": [
@@ -824,7 +824,10 @@
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           }
         ]
-      }
+      },
+      "fit_stops": [
+        "지역 미충족 (대구 소재 제한)"
+      ]
     },
     {
       "id": "R26BK01885223-000",
@@ -1355,131 +1358,6 @@
           {
             "name": "(붙임1)입찰공고문_필리핀+Pasay+360_FS.hwp",
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01856322&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          }
-        ]
-      }
-    },
-    {
-      "id": "R26BK01878193-000",
-      "bid_no": "R26BK01878193",
-      "bid_ord": "000",
-      "title": "AI 콜봇 고도화 사업",
-      "org": "한국장학재단",
-      "scope": "생성형·Agent",
-      "nature": "시스템 구축·고도화",
-      "fields": [
-        "음성·언어·문서"
-      ],
-      "budget_eok": 8.01,
-      "notice_date": "2026-12-03",
-      "close_at": "2027-01-13 11:00",
-      "open_date": "2027-01-13",
-      "open_at": "2027-01-13 12:00",
-      "contract_method": "제한경쟁",
-      "ntce_kind": "등록공고",
-      "winner": null,
-      "first_rank": null,
-      "second": null,
-      "status": null,
-      "bid_count": null,
-      "award_amount_eok": null,
-      "award_to_budget_pct": null,
-      "win_rate_pct": null,
-      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01878193&bidPbancOrd=000",
-      "hw_included": true,
-      "soft_excluded": false,
-      "exclude_reason": null,
-      "fit_verdict": "REVIEW",
-      "fit_score": 92,
-      "fit_reasons": [
-        "RFP 추출 미완 — GO 불가",
-        "정보통신공사업(0036) 등록 요구 — 미확인 시 입찰 불가",
-        "적격선 85점 — 등급 시뮬 불가, GO 보류",
-        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
-        "솔루션 GenOS(S) · 생성형, LLM, sLLM, SLLM",
-        "사업유형 구축·개발",
-        "자격 미확인 (업종 0036(정보통신공사업) — 나라장터 등록 미확인)",
-        "기존 고객 기관",
-        "예산 8.0억 주력 (공공 낙찰 실적 구간)"
-      ],
-      "payload": {
-        "notice_files": [
-          {
-            "name": "입찰공고문(안).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문(안).pdf",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
-          },
-          {
-            "name": "제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          }
-        ],
-        "price_rate": 10.0,
-        "tech_rate": 90.0,
-        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
-        "industry_limit": true,
-        "participation_limit": false,
-        "record_limit": false,
-        "joint_method": "(전자)공동이행",
-        "prespec_no": "R26BD00307108",
-        "plan_no": "R26DD20559083",
-        "biz": "servc",
-        "asign_budget_eok": 8.01,
-        "presmpt_eok": 7.2818,
-        "budget_kind": "배정예산",
-        "source": "g2b_api"
-      },
-      "rfp_summary": {
-        "status": "ok",
-        "source": "notice",
-        "updated_at": "2026-12-08T01:48:25Z",
-        "model": "gemini-3.6-flash",
-        "overview": "한국장학재단의 대고객 상담 서비스 강화를 위해 sLLM 및 RAG 기반의 생성형 AI 콜봇 고도화 시스템을 구축하는 사업입니다. 콜봇 35채널 증설 및 이중화 구성을 통해 24시간 365일 응대 체계를 확보하고, 국가장학금 및 학자금대출 등 다빈도 상담 업무 전반으로 안내 범위를 확대합니다.",
-        "tasks": [
-          "콜봇 35채널 증설 및 서버 이중화 구성",
-          "RAG 및 sLLM 기반 생성형 AI 대화엔진 구축",
-          "시나리오 및 생성형 결합 하이브리드 콜봇 구현",
-          "지식관리시스템(KMS) 및 기간계 시스템 연동",
-          "통합 콜봇 관리시스템 및 대시보드 구축",
-          "TTS 및 STT 연동을 통한 발화 품질 개선"
-        ],
-        "tech": [
-          "sLLM",
-          "RAG (벡터DB)",
-          "GPU 서버",
-          "NLU/NLP",
-          "STT/TTS",
-          "CTI/IVR"
-        ],
-        "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업, 코드 1468) 등록 업체",
-          "정보통신공사업(코드 0036) 등록 업체",
-          "중소 소프트웨어 사업자(대기업 및 중견기업 참여 불가)",
-          "국가계약법상 경쟁입찰 참가자격 충족 및 부정당업자 미제재 업체"
-        ],
-        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하는 협상에 의한 계약 방식으로, 기술평가 배점한도의 85% 이상인 자를 협상적격자로 선정합니다.",
-        "cautions": [
-          "공동수급(공동이행방식, 5인 이하, 최소 지분율 10% 이상) 허용",
-          "하도급 사전 승인 필요 및 하도급지킴이 시스템 이용 필수",
-          "모든 시스템 및 데이터는 재단 내부망(온프레미스) 내 구축 및 운영 필수",
-          "국가·공공기관 AI 보안 가이드북 등 공공 보안 규정 준수 및 보안서약 제출"
-        ],
-        "period": "계약체결일로부터 6.5개월(구축 5.5개월, 안정화·검수 1개월)",
-        "condition_flags": [
-          "중소기업 제한 언급",
-          "제안 발표 있음"
-        ],
-        "files": [
-          {
-            "name": "제안요청서.hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
-          },
-          {
-            "name": "입찰공고문(안).hwpx",
-            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01878193&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           }
         ]
       }
@@ -2744,6 +2622,126 @@
           {
             "name": "1. 입찰공고문.hwp",
             "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819132&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          }
+        ]
+      }
+    },
+    {
+      "id": "R26BK01883728-000",
+      "bid_no": "R26BK01883728",
+      "bid_ord": "000",
+      "title": "2026년(2차년도) AI 기반의 학생역량관리(SCM)시스템 고도화 구축 계약",
+      "org": "신안산대학교 산학협력단",
+      "scope": "AI SW 확대",
+      "nature": "시스템 구축·고도화",
+      "fields": [
+        "AI 일반"
+      ],
+      "budget_eok": 3.0,
+      "notice_date": "2026-12-07",
+      "close_at": "2026-12-18 14:00",
+      "open_date": "2026-12-23",
+      "open_at": "2026-12-23 14:00",
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "winner": null,
+      "first_rank": null,
+      "second": null,
+      "status": null,
+      "bid_count": null,
+      "award_amount_eok": null,
+      "award_to_budget_pct": null,
+      "win_rate_pct": null,
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01883728&bidPbancOrd=000",
+      "hw_included": false,
+      "soft_excluded": false,
+      "exclude_reason": null,
+      "fit_verdict": "REVIEW",
+      "fit_score": 83,
+      "fit_reasons": [
+        "대금·선금·계약보증 조건 미기재 — 운전자금 위험",
+        "솔루션 GenOS(S) · 생성형, LLM",
+        "사업유형 구축·개발",
+        "예산 3.0억 소규모·레퍼런스 — 구간 기본 REVIEW"
+      ],
+      "payload": {
+        "notice_files": [
+          {
+            "name": "2026년(2차년도) 혁신지원사업「AI 기반의 학생역량관리(SCM)시스템 고도화 구축」 용역-입찰공고문.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          },
+          {
+            "name": "신안산대학교_AI 기반의 학생역량관리(SCM)시스템 고도화 구축_제안요청서.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "입찰참가 제출서류 서식.hwp",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          }
+        ],
+        "price_rate": 10.0,
+        "tech_rate": 90.0,
+        "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+        "industry_limit": false,
+        "participation_limit": false,
+        "record_limit": false,
+        "joint_method": "(없음)공동수급불허",
+        "prespec_no": "R26BD00309397",
+        "plan_no": "R26DD20952506",
+        "biz": "servc",
+        "asign_budget_eok": 3.0,
+        "presmpt_eok": 2.7273,
+        "budget_kind": "배정예산",
+        "source": "g2b_api"
+      },
+      "rfp_summary": {
+        "status": "ok",
+        "source": "notice",
+        "updated_at": "2026-12-07T11:46:38Z",
+        "model": "gemini-3.6-flash",
+        "overview": "노후화된 학생역량관리(SCM) 시스템을 진로설계·역량진단·비교과·취업·상담·중도탈락 방지 등이 통합된 단일 플랫폼으로 전면 고도화하는 사업입니다. 핵심역량 진단 및 비교과 프로그램 연계를 통한 PDCA 기반 성과관리 체계를 구축하고 데이터 기반 맞춤형 지원을 강화합니다. 또한 생성형 AI 기반 학생용 AI 에이전트(가상 선배 멘토)와 적응 및 중도탈락 위험경보 체계를 도입합니다.",
+        "tasks": [
+          "SCM 기반 플랫폼 전면 고도화 구축",
+          "핵심역량진단 온라인 검사 시스템 구축",
+          "통합 비교과 운영 및 성과환류 시스템 구축",
+          "오픈배지 운영관리 시스템 구축",
+          "AI 기반 교육혁신 및 위험경보 체계 구축",
+          "학생용 AI 에이전트 시스템 구축"
+        ],
+        "tech": [
+          "생성형 AI (LLM)",
+          "머신러닝 (ML)",
+          "데이터마이닝",
+          "오픈배지 (Open Badges 3.0)",
+          "반응형 웹",
+          "SSO 및 학사/종합정보 DB 연동"
+        ],
+        "requirements": [
+          "「소프트웨어진흥법」에 의한 소프트웨어사업자 등록업체",
+          "개별 시스템 및 검사 등에 대한 저작권을 직접 소유한 업체",
+          "국가계약법 시행령 제12조 자격 충족 및 제76조 입찰참가 제한 조치가 없는 업체",
+          "공고일 기준 최근 3년 이내 유사분야 단일 1억원 이상 구축 실적 보유",
+          "사업총괄책임자는 제안사 소속 3년 이상 재직자"
+        ],
+        "evaluation": "기술평가 90점과 가격평가 10점을 합산한 종합평가로 진행되며, 기술평가 배점의 85% 이상을 득한 업체를 대상으로 우선협상을 진행합니다.",
+        "cautions": [
+          "공동도급(컨소시엄) 및 하도급 투입 절대 불가",
+          "가격입찰서는 나라장터 전자제출, 제안서 및 입찰서류는 방문/우편 서면 제출 (2026.12.18 14:00 마감)",
+          "제안서 평가회 발표 없이 제출된 제안서 기반 서면 평가 진행",
+          "누출금지대상 정보 유출 금지 및 보안위규 처리기준 strict 준수"
+        ],
+        "period": "계약일로부터 2027년 2월 19일 이내",
+        "condition_flags": [
+          "하도급 제한 언급"
+        ],
+        "files": [
+          {
+            "name": "신안산대학교_AI 기반의 학생역량관리(SCM)시스템 고도화 구축_제안요청서.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          },
+          {
+            "name": "2026년(2차년도) 혁신지원사업「AI 기반의 학생역량관리(SCM)시스템 고도화 구축」 용역-입찰공고문.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
           }
         ]
       }
