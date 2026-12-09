@@ -1,11 +1,189 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:10:56Z",
+  "generated_at": "2026-12-09T14:47:43Z",
   "range": {
-    "since": "2026-12-05",
-    "until": "2026-12-08"
+    "since": "2026-12-06",
+    "until": "2026-12-09"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00314208",
+      "title": "우즈벡 AI활용 농경지 황폐화 관리 및 역량강화 사업 예비타당성 조사",
+      "org": "농림수산식품교육문화정보원",
+      "order_org": "농림수산식품교육문화정보원",
+      "registered_at": "2026-12-09 17:39",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 0.37,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314208&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00314155",
+      "title": "스타트업 연계 AI 마케팅 컨설팅 프로젝트 운영 용역",
+      "org": "가톨릭대학교 산학협력단",
+      "order_org": "가톨릭대학교 산학협력단",
+      "registered_at": "2026-12-09 16:45",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 1.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314155&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00314126",
+      "title": "부산대학교 농생명 데이터 허브(MAD Hub) 연계 Physical AI를 위한 서버 인프라 구축 사업",
+      "org": "부산대학교",
+      "order_org": "조달청 부산지방조달청",
+      "registered_at": "2026-12-09 16:20",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 10.5481,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=3",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=4"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00314051",
+      "title": "AI 디브리핑 연계 시뮬레이션 실습교육을 위한 디브리핑 및 평가시스템",
+      "org": "송원대학교",
+      "order_org": "송원대학교",
+      "registered_at": "2026-12-09 14:42",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 0.798,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314051&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00313947",
+      "title": "한림대학교 글로컬대학 사업 관련 저널리즘 교육 특화 H-LLM 기반 기사 쓰기 실습 서비스 개발 업체 선정",
+      "org": "한림대학교",
+      "order_org": "한림대학교",
+      "registered_at": "2026-12-09 12:57",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 0.4,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [
+        "R26BK01891448"
+      ],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00313929",
+      "title": "(혁신) 삼육대학교 AI기반 행정플랫폼(AION) 통합 성과관리 체계 고도화 및 개발 멘토링 용역(2차년도 고도화 사업)",
+      "org": "삼육대학교",
+      "order_org": "삼육대학교",
+      "registered_at": "2026-12-09 11:41",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 10:00",
+      "asign_budget_eok": 0.5,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313929&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00313878",
+      "title": "입학 전 & 전교생 대상 AI 역량 강화를 위한 UAIC 1·2단계 인증 콘텐츠 개발 및 운영 용역",
+      "org": "울산대학교 산학협력단",
+      "order_org": "울산대학교 산학협력단",
+      "registered_at": "2026-12-09 10:42",
+      "registered_date": "2026-12-09",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 0.49,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313878&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313878&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313878&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00313753",
+      "title": "AI를 활용한 VOC 빅데이터 구축 분석을 통한 제도 및 정책 개선과제 발굴용역",
+      "org": "한국토지주택공사",
+      "order_org": "한국토지주택공사",
+      "registered_at": "2026-12-08 23:40",
+      "registered_date": "2026-12-08",
+      "opinion_close_at": "2026-12-11 13:22",
+      "asign_budget_eok": 2.5287,
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00313463",
       "title": "(긴급)강원도립대학교 AI 학생지원통합역량시스템 구축 사업",

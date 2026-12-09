@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T13:16:20Z",
+  "generated_at": "2026-12-09T14:56:15Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -29363,6 +29363,69 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01881997": {
+      "bid_no": "R26BK01881997",
+      "bid_ord": "001",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881997&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881997&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881997&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-09T14:55:09Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "과업지시서(2027년 고양시 지능형교통체계(ITS) 유지보수용역)(상용SW직접구매 적용 포함).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881997&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "[공고문] 2027년 고양시 지능형교통체계(ITS) 시설물 유지보수 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01881997&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "2027. 1. 1 ~ 2027. 12. 31 (12개월)",
+        "sme_only": true,
+        "subcontract_limit": true
+      },
+      "chars": 47857,
+      "summary": {
+        "overview": "고양시 교통정보센터 운영시스템과 현장 교통시설물(CCTV, VMS, VDS 등)의 안정적인 운영을 위한 2027년도 유지보수 용역입니다. 센터 및 현장 장비의 정기 예방점검, 신속한 장애 복구체계 구축, DB 튜닝 및 응용 S/W 기능 개선 업무를 수행합니다.",
+        "evaluation": "경기도 소프트웨어용역 적격심사 세부기준에 따라 예정가격 대비 낙찰하한율 85.495% 이상 최저가 투찰자 순으로 심사하여 종합평점 95점 이상인 자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "센터 전산·통신 장비 및 운영단말 유지관리",
+          "현장 시설물(CCTV, VMS, VDS 등) 점검 및 복구",
+          "교통자가통신망 및 광장비 관리",
+          "교통정보 DB 튜닝 및 응용 S/W 기능 개선",
+          "정보시스템 보안성 점검 및 개인정보 보호조치",
+          "장애 대응 및 현장 민원 처리 지원"
+        ],
+        "tech": [
+          "CCTV",
+          "VMS",
+          "VDS",
+          "DSRC",
+          "GIS",
+          "자가통신망"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 등록업체",
+          "중·소기업·소상공인 확인서 소지업체 (대기업/중견기업 참여 불가)",
+          "직접생산확인증명서(정보시스템유지관리서비스) 소지자",
+          "최근 5년 이내 ITS 시설물 유지보수 용역 이행실적(883,606,363원 기준) 보유",
+          "상주 인력 7명 이상 투입 (센터 3명, 현장 4명)"
+        ],
+        "cautions": [
+          "회계연도 개시 전 계약으로 예산 미확정 시 계약이 미체결되거나 취소될 수 있음",
+          "공동수급(공동이행방식)은 2개사 이하로 구성 가능 (최소 지분율 5% 이상)",
+          "하도급 시 사전 승인이 필수이며 소프트웨어 사업금액의 50%를 초과할 수 없음",
+          "장애 발생 후 24시간 이내 미복구 또는 근무수칙 미준수 시 지체 감액 적용"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01882495": {
       "bid_no": "R26BK01882495",
       "bid_ord": "000",
@@ -31475,24 +31538,24 @@
     },
     "R26BK01885799": {
       "bid_no": "R26BK01885799",
-      "bid_ord": "000",
+      "bid_ord": "001",
       "source": "notice",
       "source_urls": [
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=03"
       ],
-      "updated_at": "2026-12-07T11:45:27Z",
+      "updated_at": "2026-12-09T14:54:11Z",
       "attempts": 0,
       "files": [
         {
           "name": "2. 2027 시설·미화관리 과업지시서(수정).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
         },
         {
-          "name": "1. 2027 시설·미화관리 입찰공고문_261207(최종).pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          "name": "1. 2027 시설·미화관리 입찰공고문_261209.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885799&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
       ],
       "fields": {
@@ -31500,38 +31563,38 @@
         "sme_only": true,
         "subcontract_limit": true
       },
-      "chars": 47249,
+      "chars": 47068,
       "summary": {
-        "overview": "본 사업은 서울 AI 허브 7개 건물(총 연면적 22,192.54㎡)의 시설 및 미화 업무를 전문 용역업체에 위탁하여 쾌적하고 안정적인 환경과 인프라를 유지 및 운영하기 위해 추진됩니다. 용역 기간은 2027년 1월 1일부터 2027년 12월 31일까지 12개월입니다.",
-        "evaluation": "예정가격 대비 87.745% 이상 최저가 입찰자 순으로 서울특별시 일반용역 적격심사를 거쳐 종합평점 95점 이상인 자를 낙찰자로 결정합니다.",
+        "overview": "서울 AI 허브 총 7개 건물(연면적 22,192.54㎡)의 시설 및 미화 관리를 도급하여 쾌적하고 안정적인 환경과 최적의 인프라를 운영하기 위한 사업입니다. 계약기간은 2027년 1월 1일부터 12월 31일까지 12개월이며, 시설 7명 및 미화 10명 등 총 17명의 인원을 투입하여 365일 24시간 상시 대응 체계로 과업을 수행합니다.",
+        "evaluation": "예정가격 이하로서 예정가격 대비 87.745% 이상 최저가 입찰자부터 순서대로 서울특별시 일반용역 적격심사를 진행하여 종합평점이 95점 이상인 자를 낙찰자로 결정합니다.",
         "tasks": [
-          "건축 및 시설물 점검·보수",
-          "기계·전기·소방·통신 설비 운전 및 관리",
-          "건물 내·외부 미화 및 정기 대청소",
-          "조경 관리 및 동절기 제설 작업",
-          "법정 안전관리자 선임 지원 및 법정점검",
-          "입주기업 입·퇴거 지원 및 행사 시설 지원"
+          "건축·기계·전기·소방 설비 점검 및 유지보수",
+          "365일 24시간 통합관제실 운영 및 비상 대응",
+          "건물 옥내외 미화 작업 및 폐기물 분리수거",
+          "실내외 수목·잔디 등 조경 관리",
+          "법정 안전관리자 선임 지원 및 법정점검 기술 지원",
+          "입주기업 입·퇴거 점검 및 주요 행사 지원"
         ],
         "tech": [
-          "GHP/EHP 냉난방설비",
-          "태양광 발전 및 ESS",
-          "UPS(무정전전원장치)",
+          "GHP/EHP 기계설비",
+          "수배전반 및 UPS·ESS 설비",
+          "태양광 발전설비",
           "CCTV 및 출입통제 시스템",
-          "주차관제 시스템",
-          "방재 및 조명 제어 시스템"
+          "주차관제 설비",
+          "방재 및 자동제어 설비"
         ],
         "requirements": [
-          "건물(시설)관리용역(1260) 및 건물위생관리업(1162) 등록 업체",
-          "전기안전관리업무 전문자(4636) 또는 시설물관리 전문자(7144) 등록 업체",
-          "산업위생관련서비스(761115) 직접생산확인증명서를 보유한 중소기업",
-          "시설 관리 관련 필수 자격증(전기, 기계, 소방, 가스 등) 소지자 배치",
-          "시설 감시·단속적 근로자에 대한 고용노동부장관 승인 득필"
+          "나라장터에 건물(시설)관리용역(1260) 및 건물위생관리업(1162)을 모두 등록한 업체",
+          "전기안전관리업무 전문자(4636) 또는 시설물관리 전문자(7144)로 등록한 업체",
+          "산업위생관련서비스(761115) 직접생산확인증명서를 보유한 중소기업자",
+          "공고일 기준 최근 5년 이내 업무시설 건물(시설) 관리용역 이행실적 보유 업체",
+          "전기, 기계, 소방, 가스 등 법정 자격증 소지자 및 현장대리인 상주 배치"
         ],
         "cautions": [
-          "분담이행 방식의 공동수급(5개사 이내)은 허용되나 포괄적 하도급 및 기계·전기 핵심설비 하도급은 금지됩니다.",
-          "국민건강보험료, 국민연금, 퇴직급여충당금 등은 기초금액 발표값을 조정 없이 반영하여 사후정산해야 합니다.",
-          "특별한 사정이 없는 한 기존 용역근로자의 고용을 포괄적으로 승계·유지해야 합니다.",
-          "입주기관 전용공간 출입·촬영 기준을 준수해야 하며 수집된 정보 및 보안 사항을 외부에 누설할 수 없습니다."
+          "공동수급(공동이행 및 분담이행)은 허용되지 않으며 단독 입찰만 가능합니다.",
+          "원칙적으로 하도급이 금지되며 사전 승인된 조경·승강기·법정점검 외 핵심설비 하도급은 불가합니다.",
+          "특별한 사정이 없는 한 기존 용역근로자에 대한 고용을 포괄적으로 승계·유지해야 합니다.",
+          "국민건강보험료, 국민연금보험료, 퇴직급여충당금 등은 대가 지급 시 사후정산 대상입니다."
         ]
       },
       "model": "gemini-3.6-flash",
@@ -32726,28 +32789,28 @@
     },
     "R26BK01888028": {
       "bid_no": "R26BK01888028",
-      "bid_ord": "001",
+      "bid_ord": "002",
       "source": "notice",
       "source_urls": [
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=4&prcmBsneSeCd=03"
       ],
-      "updated_at": "2026-12-08T08:38:50Z",
+      "updated_at": "2026-12-09T14:55:47Z",
       "attempts": 0,
       "files": [
         {
-          "name": "AI&RPA 도입 에이젠틱 오토메이션 구축 제안요청서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+          "name": "AI&RPA 도입 에이젠틱 오토메이션 구축 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=03"
         },
         {
           "name": "AI&RPA도입 에이젠틱 오토메이션 구축 사업_입찰공고서.hwpx",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=2&prcmBsneSeCd=03"
         },
         {
           "name": "긴급입찰사유서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01888028&bidPbancOrd=002&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
       "fields": {
@@ -32755,38 +32818,38 @@
         "sme_only": true,
         "presentation": true
       },
-      "chars": 50514,
+      "chars": 50515,
       "summary": {
-        "overview": "기존 RPA 시스템의 안정적 운영을 위한 라이선스 갱신 및 확장과 함께 대학 행정 업무의 효율성을 높이기 위한 사업입니다. 신규 자동화 과제 10개 이상을 개발하고 AI 기술을 연계하여 문서 이해 및 판단 지원 등 에이젠틱 오토메이션 기반 체계를 구축합니다. 개발·운영 환경 구축, 실시간 모니터링 대시보드 제공, 사용자 교육 및 안정화 지원을 포함합니다.",
-        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하여 종합평가점수 고득점자 순으로 협상을 진행하는 협상에 의한 계약 체결 방식입니다.",
+        "overview": "본 사업은 기 구축된 RPA 시스템(Brity Automation)의 라이선스 연장 및 안정적 운영을 바탕으로 신규 업무 자동화 과제 10개 이상을 발굴·개발하고 AI 연계 에이젠틱 오토메이션 구축을 추진하는 사업입니다. 단순·반복 업무의 수작업을 줄이고 문서 이해 및 예외 처리 등 고차원 업무까지 자동화 범위를 확장하여 대학 행정 생산성과 효율성을 강화하는 것을 목적으로 합니다. 사업 예산은 3억 원(VAT 포함)이며, 사업 기간은 계약일로부터 3개월(120일) 이내입니다.",
+        "evaluation": "기술능력평가(90%)와 입찰가격평가(10%)를 합산하여 종합평가점수 고득점자 순으로 협상을 진행하는 협상에 의한 계약 방식입니다.",
         "tasks": [
-          "기존 RPA SW 라이선스 갱신 및 실행봇 1식 추가",
-          "신규 업무자동화 과제(10개 이상) 분석 및 개발",
-          "AI 연계 End-to-End 자동화 과제 구축",
-          "VDI 기반 개발·테스트 및 운영 환경 구축",
-          "관리자 및 사용자 모니터링 대시보드 구축",
-          "시스템 안정화 지원, 매뉴얼 제작 및 현업 교육"
+          "기 운영 RPA SW 라이선스 갱신 및 추가",
+          "신규 자동화 업무 발굴 및 10개 이상 개발",
+          "개발·테스트 및 온프레미스 운영 환경 구축",
+          "실시간 봇 모니터링 대시보드 구축",
+          "상세 업무 절차 및 운영 최적화 컨설팅",
+          "시스템 운영자 및 현업 사용자 교육 지원"
         ],
         "tech": [
-          "RPA (Brity Automation v4.1)",
-          "Agentic Automation (AI 연계)",
-          "VDI (가상 데스크톱)",
+          "RPA",
+          "Brity Automation v4.1",
+          "AI (에이젠틱 오토메이션)",
+          "VDI",
           "RESTful API",
-          "DB 암호화 솔루션",
-          "형상관리 시스템"
+          "DB 암호화 솔루션"
         ],
         "requirements": [
-          "소프트웨어사업자(컴퓨터관련서비스사업, 1468) 등록 업체",
-          "직접생산확인증명서(정보시스템개발서비스, 8111159901) 소지 업체",
-          "중소기업·소상공인확인서 소지 업체 (대기업 및 상출집단 참여 불가)",
-          "계약 후 10일 이내 브리티 RPA 물품공급 및 기술지원확약서 제출 가능 업체",
-          "주사업자 소속의 사업관리 책임자(PM) 지정 필수"
+          "소프트웨어사업자(컴퓨터관련서비스사업, 코드 1468) 등록 업체",
+          "정보시스템개발서비스 직접생산확인증명서 소지자",
+          "중소기업·소상공인 확인서 소지자 (대기업 및 상출집단 참여 제한)",
+          "최근 3년 이내 업무자동화(RPA) 개발용역 수행실적 보유",
+          "계약 후 10일 이내 Brity RPA 물품공급 및 기술지원확약서 제출 가능 업체"
         ],
         "cautions": [
-          "계약 후 10일 이내 브리티 RPA(Brity RPA) 물품공급 및 기술지원확약서를 미제출 시 계약이 해제될 수 있습니다.",
-          "사업기간이 계약 후 3개월 이내('27.2.28까지)인 긴급입찰 사업으로 엄격한 일정 관리가 필요합니다.",
-          "입찰공고상 하도급이 불허되며, 공동이행방식 참여 시 참가 자격 및 지분율 요건을 준수해야 합니다.",
-          "전남대학교 내부 IP, 망구성도, 소스코드 등 누출금지 대상 정보 유출 시 부정당업자 제재를 받습니다."
+          "본 사업은 하도급이 불허되며 예산 조기집행에 따른 긴급입찰 건으로 과업 기간 준수가 필수적임",
+          "낙찰 후 10일 이내 Brity RPA 물품공급 및 기술지원확약서 미제출 시 계약 해제 및 제재 대상이 될 수 있음",
+          "학내 망 구성도, 개인정보, 계정 정보 등 누출금지 대상 정보의 대외 유출 엄금",
+          "공동수급체 구성 시 공동이행방식만 허용되며 구성원별 최소 지분율 10% 이상 준수 필요"
         ]
       },
       "model": "gemini-3.6-flash",
@@ -33513,6 +33576,324 @@
           "정성적 평가제안서 제출 시 평가용 8부는 업체 인식 표기 금지",
           "공동수급체 구성원 각각 입찰참가자격을 충족해야 하며 지분율 5% 이상 준수",
           "제안내용 허위 기재 시 참가자격 박탈 및 관련 규정에 따른 불이익 조치 받음"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01890724": {
+      "bid_no": "R26BK01890724",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01890724&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300927&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300927&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300927&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-09T14:55:29Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(붙임2) 제안요청서_한경국립대 AI 교육·연구 지원을 위한 GPU 인프라 구축 사업.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00300927&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "재공고문(한경국립대 AI 교육·연구 지원을 위한 GPU 인프라 구축 사업).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01890724&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 90일 이내",
+        "sme_only": true
+      },
+      "chars": 44810,
+      "summary": {
+        "overview": "한경국립대학교의 AI 교육·연구 지원 및 학내 AI 서비스 기반 조성을 위하여 고성능 GPU 인프라를 구축하는 사업입니다. GPU 서버 2식과 서버랙, PDU, GPU 자원관리 SW를 도입하여 운영환경을 구성합니다. 하드웨어 설치, AI 모델 서빙 환경 구축, 시험·시운전, 교육 및 기술지원을 수행합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 고득점순으로 협상적격자를 선정하는 협상에 의한 계약입니다.",
+        "tasks": [
+          "GPU 서버 및 서버랙·PDU 납품·설치",
+          "OS 및 CUDA·컨테이너 운영환경 구성",
+          "GPU 자원관리 SW 도입 및 자원 할당 체계 구축",
+          "AI 모델 서빙(LLM) 환경 구성",
+          "성능·기능 시험 및 14일 이상 시운전",
+          "운영자·사용자 교육 및 기술이전"
+        ],
+        "tech": [
+          "GPU 서버",
+          "GPU 자원관리 SW",
+          "CUDA Toolkit",
+          "Docker",
+          "vLLM",
+          "NVMe SSD"
+        ],
+        "requirements": [
+          "나라장터 컴퓨터서버(4321150102) 공급물품 등록업체",
+          "정보통신공사업 등록업체",
+          "중·소기업 또는 소상공인 확인서 소지업체",
+          "최근 3년 이내 유사 GPU 인프라 구축 실적 보유업체",
+          "제조사 제품공급 및 기술지원확약서 제출 가능 업체"
+        ],
+        "cautions": [
+          "공동수급이 불허되는 단독입찰 사업입니다.",
+          "제조사 및 SW 공급사의 제품공급·기술지원확약서를 제출해야 합니다.",
+          "서버실 세부 현황은 보안서약서 제출 후 제안서 제출마감 1일 전까지 열람 가능합니다.",
+          "72시간 연속 GPU 부하 시험 및 14일 이상의 시운전 과정을 이행해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01891066": {
+      "bid_no": "R26BK01891066",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-09T14:53:22Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "과업내용서(GPU서버 구매 및 설치)_수정.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰 공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "상생결제제도 안내자료.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일부터 90일 이내",
+        "sme_only": true
+      },
+      "chars": 35801,
+      "summary": {
+        "overview": "본 사업은 공무원연금공단의 생성형 AI 플랫폼 인프라 확대를 위해 GPU 서버 및 부속품을 구매하고 설치하는 사업입니다. 계약 체결일로부터 90일 이내에 서버 랙 장착, OS 및 NVIDIA 구동 스택 설치, 하드웨어 부하시험, 기술이전을 완료해야 합니다. 검수 완료일로부터 3년간 무상보증 및 장애 대응 안정화 지원을 제공해야 합니다.",
+        "evaluation": "규격·가격 동시입찰 방식으로 규격평가 85점 이상을 받은 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "GPU 서버 및 부속품 정품 공급 및 설치",
+          "전원·냉각·네트워크 연결 및 펌웨어 설정",
+          "OS 및 NVIDIA GPU 구동 스택 설치",
+          "하드웨어 진단 및 GPU 부하시험",
+          "운영자 교육 및 기술이전",
+          "3년간 무상보증 및 장애 대응 지원"
+        ],
+        "tech": [
+          "NVIDIA H200 NVL 141GB",
+          "Linux 서버 OS (Rocky Linux 9 등)",
+          "CUDA Toolkit",
+          "cuDNN",
+          "NVIDIA DCGM",
+          "NVIDIA Container Toolkit"
+        ],
+        "requirements": [
+          "컴퓨터서버(세부품명번호 4321150102) 제조 또는 공급 물품 입찰참가자격 등록 업체",
+          "중소기업 또는 소상공인 확인서 소지 업체",
+          "컴퓨터서버 직접생산확인증명서 소지 업체",
+          "국가계약법상 부정당업자 입찰참가자격 제한을 받지 아니한 자",
+          "조세포탈 등으로 유죄판결 확정 후 2년 미경과자에 해당하지 않는 자"
+        ],
+        "cautions": [
+          "공동수급 및 하도급 투찰 불가",
+          "가격입찰서와 제안서(규격입찰서) 중 하나라도 미제출 시 입찰 무효 처리",
+          "서버 제조사 정품 공급 증명 및 3년 이상 기술지원 확약 서류 제출 필수",
+          "사이버보안 규정 위반 시 위약금 부과 및 부정당업자 제재 조치 적용"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01891448": {
+      "bid_no": "R26BK01891448",
+      "bid_ord": "001",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891448&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891448&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891448&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-09T14:53:52Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891448&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891448&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 2027년 2월 10일까지",
+        "presentation": true
+      },
+      "chars": 42676,
+      "summary": {
+        "overview": "본 사업은 대학 언론 전공 수업에서 활용 가능한 저널리즘 교육 특화 H-LLM(JournalismEdu-LLM) 및 기사 쓰기 실습 서비스를 구축하는 용역입니다. 스트레이트 기사 작성 과정을 육하원칙 정리부터 코칭, 사실 대조까지 단계별로 실습하는 도구를 개발하고 교내 시스템 연동 및 KELI 플랫폼 탑재를 추진합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하여 고득점 순으로 협상을 진행하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "JournalismEdu-LLM 미세조정 개발",
+          "단계별 기사 쓰기 실습 모듈 개발",
+          "교수자 실습 세트 및 관리자 화면 구축",
+          "독립 평가셋(Bench) 기반 모델 비교 평가",
+          "교내 SSO 및 학사 시스템 연동",
+          "리빙랩 기반 교육 실증 및 재학습 반영"
+        ],
+        "tech": [
+          "LLM 미세조정",
+          "GPU 서버 (H200 등)",
+          "GitHub Actions (CI/CD)",
+          "SSO (OIDC/SAML/OAuth)",
+          "REST API 및 웹 임베드",
+          "RAG"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "최근 3년간 AI 모델 개발·미세조정 또는 AI 기반 서비스 개발 실적 2건 이상",
+          "시스템 개발 및 유사 사업 경험 3년 이상인 주관 사업자 소속 PM 투입",
+          "국가계약법상 경쟁입찰 참가 자격을 갖추고 부정당업자 제재 기간 중에 있지 않은 업체"
+        ],
+        "cautions": [
+          "공동도급(공동수급) 참여 불가",
+          "사업 기간 중 외부 유료 서비스(비교 평가용 상용 LLM API 등) 사용료는 수행사 부담",
+          "개발된 산출물, 소스코드 및 미세조정 모델 가중치의 저작재산권은 한림대학교에 귀속",
+          "발주기관 제공 저장소에 소스코드 및 관련 문서를 주 1회 이상 주기적으로 업로드 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01891669": {
+      "bid_no": "R26BK01891669",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-09T14:54:37Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(붙임)2027 AI 활용 수출 통합 정보 제공 및 관리 사업 과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(붙임)2027 AI 활용 수출 통합 정보 제공 및 관리 사업 공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(붙임)2024 용역사업 계약 편람.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891669&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 60142,
+      "summary": {
+        "overview": "국가별 화장품 원료 규제 및 안전성 정보(CIS·CSRS)를 통합·표준화하고 최신 AI 기술 기반 대화형 플랫폼을 구축하는 2차년도 사업입니다. 수출 서류, 인허가, 라벨링 검토, 시장 분석 등 화장품 기업의 해외 진출 지원 AI 서비스를 확장 및 고도화하는 것을 목적으로 합니다.",
+        "evaluation": "기술능력평가(90점, 차등점수제 3점 적용)와 입찰가격평가(10점)를 합산하여 고득점 순으로 협상을 진행하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "AI 에이전트 및 sLLM 미세조정 고도화",
+          "CIS·CSRS DB 흡수 통합 및 데이터 전환",
+          "화장품산업 통합정보 지도 서비스 구축",
+          "국가별 규제성분 및 수출입 정보 확대",
+          "표시사항(라벨) AI 검토 서비스 고도화",
+          "민원대응 AI 서비스 기반 마련 및 관리자 기능 고도화"
+        ],
+        "tech": [
+          "sLLM",
+          "Agentic RAG",
+          "GPU 학습 인프라",
+          "RDBMS 및 벡터 DB",
+          "OCR",
+          "전자정부 표준프레임워크"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조 및 시행규칙 제14조 자격 충족자",
+          "입찰 시점 기준 부정당업체 제재를 받지 아니한 자",
+          "연구 책임자는 정규 연구인력이어야 함 (비정규 시 임용확약서 제출 필수)",
+          "현지 지역 전문가를 참여 인력에 포함"
+        ],
+        "cautions": [
+          "전자입찰 접수와 별도로 제안서 서류 원본은 마감 시한 전까지 우편/방문 제출 필수",
+          "컨소시엄 구성원은 동일 사업의 타 컨소시엄 중복 참여 불가",
+          "면세업체 여부와 상관없이 부가가치세 포함 금액으로 가격 입찰 제출",
+          "검수완료일로부터 12개월간 무상 하자보수 수행 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01892651": {
+      "bid_no": "R26BK01892651",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01892651&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01892651&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01892651&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-09T14:53:02Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서_송원대 AI 플랫폼 서비스.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01892651&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서_AI플랫폼 구축.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01892651&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약후 1년",
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 23234,
+      "summary": {
+        "overview": "본 사업은 송원대학교의 디지털 교육 환경 구축 및 AX/DX 역량 강화를 위해 Google for Education 서비스 연장 및 AI 플랫폼을 구축하는 사업입니다. Google Workspace 및 Google AI 관련 라이선스를 도입하고 관리형 서비스(Managed Service)와 연수 지원을 제공합니다. 이를 통해 구글 기반의 교육 환경을 조성하고 'Google 공식 인증 고등 교육기관' 지정을 위한 컨설팅을 진행합니다.",
+        "evaluation": "기술능력평가 80%와 가격평가 20%를 합산하여 기술평가 배점의 85% 이상인 자를 협상적격자로 선정하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "Google 서비스 라이선스 공급",
+          "Google Cloud 테넌트 설정 및 에이전트 구축",
+          "Google Workspace 현황 컨설팅 및 핫라인 운영",
+          "구글 공인 교육전문가 연수 지원",
+          "구글 공식 인증 고등 교육기관 지정 컨설팅"
+        ],
+        "tech": [
+          "Google Workspace for Education Plus",
+          "Google AI Pro for Education",
+          "Gemini Enterprise for Education",
+          "Google Cloud",
+          "생성형 AI"
+        ],
+        "requirements": [
+          "소프트웨어사업자(업종코드: 1426) 등록 업체",
+          "중·소기업 또는 소상공인 확인서 소지 업체",
+          "전자입찰서 및 제안서(방문제출)를 모두 제출한 업체",
+          "조세포탈 등으로 유죄판결 확정 후 2년이 지나지 아니한 자 제외"
+        ],
+        "cautions": [
+          "공동수급(공동계약) 불가",
+          "제안서 및 관련 서류는 직접 방문 제출만 가능 (우편, 택배, 이메일 접수 불가)",
+          "전자입찰서와 제안서 중 어느 하나라도 미제출 시 입찰 무효 처리",
+          "제안서 평가용 사본에는 업체명, 로고 등 업체를 인지할 수 있는 표기 금지"
         ]
       },
       "model": "gemini-3.6-flash",
