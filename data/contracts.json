@@ -1,7 +1,106 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T14:52:38Z",
+  "generated_at": "2026-12-10T16:54:55Z",
   "contracts": [
+    {
+      "contract_no": "R26TA02107249",
+      "title": "행정지원 AI 에이전트 구축",
+      "org": "서울특별시",
+      "contract_org": "서울특별시",
+      "signed_date": "2026-12-10",
+      "period_text": "금차 153일, 총차 153일",
+      "end_date": "2027-01-30",
+      "amount_eok": 17.96,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)가온아이",
+          "role": "도급업체",
+          "share": 26.95,
+          "bizno": "2118697088"
+        },
+        {
+          "name": "주식회사 클라이온",
+          "role": "주계약업체",
+          "share": 73.05,
+          "bizno": "6308702251"
+        }
+      ],
+      "bid_no": "R26BK01606766",
+      "registered_at": "2026-12-10 16:45",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02107249&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 에이전트"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02513339",
+      "title": "국민연금 지능형 연금복지 통합플랫폼(기금부문) 운영 및 유지관리 사업",
+      "org": "국민연금공단",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-10",
+      "period_text": "2029/12/31",
+      "end_date": "2029-12-31",
+      "amount_eok": 66.1879,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 에이다루트",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1138643065"
+        }
+      ],
+      "bid_no": "R25BK00821036",
+      "registered_at": "2026-12-10 11:28",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02513339&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02527963",
+      "title": "지능형센서 Spin-on 군 적합성 검증 기술지원센터 건립공사 설계용역",
+      "org": "한국산업기술시험원",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-10",
+      "period_text": "금차 270일, 총차 270일",
+      "end_date": "2027-09-11",
+      "amount_eok": 4.2693,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 아이에스피건축사사무소",
+          "role": "주계약업체",
+          "share": 0.0,
+          "bizno": "4098615529"
+        },
+        {
+          "name": "주식회사 형진이앤씨",
+          "role": "도급업체",
+          "share": 0.0,
+          "bizno": "6428701070"
+        }
+      ],
+      "bid_no": "R26BK01778559",
+      "registered_at": "2026-12-10 09:48",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02527963&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
     {
       "contract_no": "R26TA02382077",
       "title": "2026년 AI 청년창업기업 동반성장 바우처 사업  클라우드형 GPU서비스 임차",
@@ -154,6 +253,35 @@
       "nature": "시스템 구축·고도화"
     },
     {
+      "contract_no": "R26TA02526037",
+      "title": "2027년 AI·데이터기반행정 역량강화 시스템 유지보수 사업",
+      "org": "한국지능정보사회진흥원",
+      "contract_org": "조달청 대구지방조달청",
+      "signed_date": "2026-12-09",
+      "period_text": "2027/12/31",
+      "end_date": "2027-12-31",
+      "amount_eok": 1.7872,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 케이브레인컴퍼니",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1298650144"
+        }
+      ],
+      "bid_no": "R26BK01804339",
+      "registered_at": "2026-12-10 09:24",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02526037&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
       "contract_no": "R26TA02517326",
       "title": "2027년 AI홍수예보시스템 유지보수",
       "org": "기후에너지환경부 한강홍수통제소",
@@ -268,6 +396,59 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02484219",
+      "title": "(연구용역) 동물용의약품등의 급성 독성 예측 인공지능(AI)모델 개발 검증 및 급성독성 대체시험법 개발 연구 (R&D) (2/3차)",
+      "org": "농림축산식품부 농림축산검역본부",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-08",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 39.0,
+      "long_term": "장기",
+      "method": "수의계약",
+      "joint": true,
+      "firms": [
+        {
+          "name": "건국대학교 산학협력단",
+          "role": "도급업체",
+          "share": 15.38,
+          "bizno": "2068207325"
+        },
+        {
+          "name": "강원대학교산학협력단",
+          "role": "도급업체",
+          "share": 15.38,
+          "bizno": "2218210213"
+        },
+        {
+          "name": "한국화학연구원",
+          "role": "주계약업체",
+          "share": 42.32,
+          "bizno": "3148200884"
+        },
+        {
+          "name": "덕성여자대학교 산학협력단",
+          "role": "도급업체",
+          "share": 11.54,
+          "bizno": "2108208681"
+        },
+        {
+          "name": "코아스템켐온(주) 양지지점",
+          "role": "도급업체",
+          "share": 15.38,
+          "bizno": "1338515440"
+        }
+      ],
+      "bid_no": "R26BK01620533",
+      "registered_at": "2026-12-10 11:10",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02484219&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "연구·교육·행사"
     },
     {
       "contract_no": "R26TA02516411",
@@ -14635,41 +14816,6 @@
         "데이터·예측"
       ],
       "nature": "운영·유지보수"
-    },
-    {
-      "contract_no": "R26TA02107249",
-      "title": "행정지원 AI 에이전트 구축",
-      "org": "서울특별시",
-      "contract_org": "서울특별시",
-      "signed_date": "2026-07-31",
-      "period_text": "금차 153일, 총차 153일",
-      "end_date": "2026-12-30",
-      "amount_eok": 17.96,
-      "long_term": "신규",
-      "method": "제한경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "(주)가온아이",
-          "role": "도급업체",
-          "share": 26.95,
-          "bizno": "2118697088"
-        },
-        {
-          "name": "주식회사 클라이온",
-          "role": "주계약업체",
-          "share": 73.05,
-          "bizno": "6308702251"
-        }
-      ],
-      "bid_no": "R26BK01606766",
-      "registered_at": "2026-09-14 09:06",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02107249&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "생성형·Agent",
-      "fields": [
-        "AI 에이전트"
-      ],
-      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA02103625",
