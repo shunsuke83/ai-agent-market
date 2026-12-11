@@ -435,6 +435,8 @@ def _bidders_payload(repo_root: Path) -> dict[str, Any]:
         shares: list[float] = []
         history: list[dict[str, Any]] = []
         faced: dict[str, dict[str, int]] = {}
+        latest_bid_date = ""
+        latest_win: dict[str, Any] | None = None
 
         for h in hist:
             if not isinstance(h, list) or not h:
@@ -446,6 +448,9 @@ def _bidders_payload(repo_root: Path) -> dict[str, Any]:
             if idx < 0 or idx >= len(notices):
                 continue
             notice = notices[idx]
+            ndate = str(notice.get("date") or "")
+            if ndate and ndate > latest_bid_date:
+                latest_bid_date = ndate
             winner_bz = str(notice.get("winner_bizno") or "")
             try:
                 rank = int(h[1]) if len(h) > 1 and h[1] not in (None, "") else None
@@ -480,6 +485,15 @@ def _bidders_payload(repo_root: Path) -> dict[str, Any]:
             won = winner_bz == bz
             if won:
                 wins += 1
+                if latest_win is None or ndate > str(latest_win.get("date") or ""):
+                    latest_win = {
+                        "id": notice.get("id") or None,
+                        "title": notice.get("title") or None,
+                        "org": notice.get("org") or None,
+                        "date": ndate or None,
+                        "budget_eok": budget,
+                        "amount_eok": amount,
+                    }
                 # Prefer amount/budget (true 낙찰률). hist rate is often a 10-pt price score.
                 rate = None
                 try:
@@ -564,6 +578,10 @@ def _bidders_payload(repo_root: Path) -> dict[str, Any]:
         if med_share is not None:
             entry["median_budget_share"] = round(med_share, 1)
             entry["budget_share_n"] = len(shares)
+        if latest_bid_date:
+            entry["latest_bid_date"] = latest_bid_date
+        if latest_win is not None:
+            entry["latest_win"] = latest_win
         firms.append(entry)
         total_bids += len(history)
         total_wins += wins

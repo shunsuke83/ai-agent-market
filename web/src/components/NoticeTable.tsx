@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Badge, DataTable, EmptyState, type DataTableColumn } from "@genonai/admin-design-system";
+import { Badge, DataTable, EmptyState, Text, type DataTableColumn } from "@genonai/admin-design-system";
 import type { NoticeListItem } from "../data/types";
 import { ddayLabel } from "../lib/dday";
 import { fmtDateTime, fmtEok } from "../lib/format";
@@ -18,17 +18,24 @@ export default function NoticeTable({
     { key: "fit", header: "적합도", render: (n) => <FitBadge verdict={n.fit_verdict} score={n.fit_score} /> },
     {
       key: "close_at",
-      header: "마감",
+      header: "마감 · 게시",
       render: (n) => (
-        <span>
-          {fmtDateTime(n.close_at)}
-          {showDday && ddayLabel(n.close_at) ? (
-            <>
-              {" "}
-              <Badge tone="warning">{ddayLabel(n.close_at)}</Badge>
-            </>
+        <div style={{ display: "grid", gap: 2 }}>
+          <span>
+            {fmtDateTime(n.close_at)}
+            {showDday && ddayLabel(n.close_at) ? (
+              <>
+                {" "}
+                <Badge tone="warning">{ddayLabel(n.close_at)}</Badge>
+              </>
+            ) : null}
+          </span>
+          {n.notice_date ? (
+            <Text variant="muted" className="ds-text--caption">
+              게시 {n.notice_date}
+            </Text>
           ) : null}
-        </span>
+        </div>
       ),
     },
     { key: "org", header: "발주기관", render: (n) => n.org ?? "-" },
@@ -46,6 +53,11 @@ export default function NoticeTable({
           ) : null}
         </span>
       ),
+    },
+    {
+      key: "method",
+      header: "계약방법",
+      render: (n) => n.contract_method ?? "-",
     },
     { key: "budget_eok", header: "예산", align: "right", render: (n) => fmtEok(n.budget_eok) },
   ];

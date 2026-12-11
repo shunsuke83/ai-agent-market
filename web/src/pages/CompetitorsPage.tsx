@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import { Link } from "react-router-dom";
 import {
   Alert,
   Card,
@@ -22,7 +23,7 @@ const FIRM_COLUMNS: DataTableColumn<CompetitorFirm>[] = [
     header: "업체",
     render: (r) => (
       <span>
-        {r.name}
+        <Link to={`/bidders?q=${encodeURIComponent(r.name)}`}>{r.name}</Link>
         {r.group === "outside" ? (
           <Text as="span" variant="muted" className="ds-text--caption">
             {" "}

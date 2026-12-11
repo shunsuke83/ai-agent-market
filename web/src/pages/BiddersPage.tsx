@@ -375,10 +375,13 @@ function HeadToHead({
   );
 }
 
+type FirmSortKey = "wins" | "recent" | "bids";
+
 export default function BiddersPage() {
   const [searchParams, setSearchParams] = useSearchParams();
   const initialQ = searchParams.get("q") ?? "";
   const [search, setSearch] = useState(initialQ);
+  const [sortKey, setSortKey] = useState<FirmSortKey>("wins");
   const [selected, setSelected] = useState<string | null>(null);
   const [skipAuto, setSkipAuto] = useState(false);
   const q = useDebounced(search);
@@ -402,8 +405,22 @@ export default function BiddersPage() {
   );
 
   const matches = useMemo(() => {
+    const cmp = (a: Bidder, b: Bidder): number => {
+      if (sortKey === "recent") {
+        const da = a.latest_win?.date ?? "";
+        const db = b.latest_win?.date ?? "";
+        if (da !== db) return db.localeCompare(da);
+      } else if (sortKey === "bids") {
+        const diff = Number(b.bids ?? b.bid_count ?? 0) - Number(a.bids ?? a.bid_count ?? 0);
+        if (diff) return diff;
+      }
+      const wDiff = Number(b.wins ?? b.win_count ?? 0) - Number(a.wins ?? a.win_count ?? 0);
+      if (wDiff) return wDiff;
+      return Number(b.bids ?? b.bid_count ?? 0) - Number(a.bids ?? a.bid_count ?? 0);
+    };
+
     const query = q.trim();
-    if (!query) return firms.slice(0, LIST_LIMIT);
+    if (!query) return [...firms].sort(cmp).slice(0, LIST_LIMIT);
     const d = digits(query);
     const numeric = /^[\d\s-]+$/.test(query);
     if (numeric && d.length === 10) {
@@ -411,9 +428,7 @@ export default function BiddersPage() {
       return hit ? [hit] : [];
     }
     if (numeric && d.length >= 3) {
-      return firms
-        .filter((f) => f.bizno.startsWith(d))
-        .sort((a, b) => Number(b.bids ?? 0) - Number(a.bids ?? 0));
+      return firms.filter((f) => f.bizno.startsWith(d)).sort(cmp);
     }
     if (numeric && d.length < 3) return [];
     const nq = normName(query);
@@ -424,9 +439,9 @@ export default function BiddersPage() {
         const exact =
           Number(normName(firmLabel(b)) === nq) - Number(normName(firmLabel(a)) === nq);
         if (exact) return exact;
-        return Number(b.bids ?? 0) - Number(a.bids ?? 0);
+        return cmp(a, b);
       });
-  }, [firms, q]);
+  }, [firms, q, sortKey]);
 
   useEffect(() => {
     setSkipAuto(false);
@@ -500,6 +515,32 @@ export default function BiddersPage() {
       align: "right",
       render: (r) => (r.avg_win_rate != null ? `${r.avg_win_rate}%` : "-"),
     },
+    {
+      key: "latest_win",
+      header: "최근 낙찰 공고",
+      render: (r) => {
+        const w = r.latest_win;
+        if (!w || (!w.title && !w.id)) return "-";
+        const amt = w.amount_eok ?? w.budget_eok;
+        return (
+          <div style={{ display: "grid", gap: 2 }}>
+            {w.id ? (
+              <Link to={`/bids/${encodeURIComponent(w.id)}`}>{w.title ?? w.id}</Link>
+            ) : (
+              <span>{w.title}</span>
+            )}
+            <Text variant="muted" className="ds-text--caption">
+              {[w.org, amt != null ? fmtEok(amt) : null].filter(Boolean).join(" · ") || "-"}
+            </Text>
+          </div>
+        );
+      },
+    },
+    {
+      key: "latest_win_date",
+      header: "최종 낙찰일",
+      render: (r) => r.latest_win?.date ?? "-",
+    },
   ];
 
   return (
@@ -544,6 +585,28 @@ export default function BiddersPage() {
                       setSearch(v);
                       setSelected(null);
                     }}
+                    filters={
+                      <>
+                        <Button
+                          variant={sortKey === "wins" ? "primary" : "secondary"}
+                          onClick={() => setSortKey("wins")}
+                        >
+                          낙찰건수순
+                        </Button>
+                        <Button
+                          variant={sortKey === "recent" ? "primary" : "secondary"}
+                          onClick={() => setSortKey("recent")}
+                        >
+                          최근 낙찰순
+                        </Button>
+                        <Button
+                          variant={sortKey === "bids" ? "primary" : "secondary"}
+                          onClick={() => setSortKey("bids")}
+                        >
+                          투찰건수순
+                        </Button>
+                      </>
+                    }
                   />
                   <Text variant="muted">
                     업체명을 누르면 투찰 이력·맞붙는 업체·낙찰 결과가 열립니다. 발주기관에서 넘어온

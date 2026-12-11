@@ -374,6 +374,15 @@ export type BidderHistoryItem = {
   amount_eok?: number | null;
 };
 
+export type BidderLatestWin = {
+  id?: string | null;
+  title?: string | null;
+  org?: string | null;
+  date?: string | null;
+  budget_eok?: number | null;
+  amount_eok?: number | null;
+};
+
 export type Bidder = {
   bizno: string;
   name?: string;
@@ -390,6 +399,8 @@ export type Bidder = {
   bid_rate_n?: number;
   median_budget_share?: number | null;
   budget_share_n?: number;
+  latest_bid_date?: string | null;
+  latest_win?: BidderLatestWin | null;
   history?: BidderHistoryItem[];
   rivals?: BidderRival[];
   changes?: BidderChange[];

@@ -144,3 +144,59 @@ def test_slim_notice_includes_rfp_summary(tmp_path: Path, monkeypatch):
     assert "중소기업 제한 언급" in rfp["condition_flags"]
     assert rfp["period"] == "6.5개월"
     assert payload["details"]["R26BK01878193-000"]["rfp_summary"]["overview"] == rfp["overview"]
+
+
+def test_bidders_payload_includes_latest_win(tmp_path: Path):
+    from g2b.spa_export import _bidders_payload
+
+    root = tmp_path
+    (root / "data").mkdir()
+    (root / "data" / "run_status.json").write_text("{}", encoding="utf-8")
+    (root / "data" / "bidders.json").write_text(
+        json.dumps(
+            {
+                "notices": [
+                    ["2026-01-10", "기관A", "구 공고", 5.0, "bids/R1-000.html", "1111111111", "낙찰"],
+                    ["2026-06-20", "기관B", "최신 낙찰 공고", 12.0, "bids/R2-000.html", "1111111111", "낙찰"],
+                    ["2026-09-01", "기관C", "미낙찰 투찰", 8.0, "bids/R3-000.html", "2222222222", "낙찰"],
+                ],
+                "firms": {
+                    "1111111111": [
+                        "알파AI",
+                        "서울·중소",
+                        [
+                            [0, 1, 90.0, 4.5],
+                            [1, 1, 88.5, 10.6],
+                            [2, 2, 92.0, 7.3],
+                        ],
+                        [],
+                    ],
+                    "2222222222": [
+                        "베타AI",
+                        "경기·중소",
+                        [[2, 1, 89.0, 7.1]],
+                        [],
+                    ],
+                },
+            },
+            ensure_ascii=False,
+        ),
+        encoding="utf-8",
+    )
+
+    payload = _bidders_payload(root)
+    by_bz = {f["bizno"]: f for f in payload["firms"]}
+    alpha = by_bz["1111111111"]
+    assert alpha["latest_bid_date"] == "2026-09-01"
+    assert alpha["latest_win"] == {
+        "id": "R2-000",
+        "title": "최신 낙찰 공고",
+        "org": "기관B",
+        "date": "2026-06-20",
+        "budget_eok": 12.0,
+        "amount_eok": 10.6,
+    }
+    beta = by_bz["2222222222"]
+    assert beta["latest_win"]["id"] == "R3-000"
+    assert beta["latest_bid_date"] == "2026-09-01"
+
