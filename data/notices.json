@@ -1,12 +1,67 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T08:56:32Z",
+  "generated_at": "2026-12-11T18:12:30Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-11-27",
-    "until": "2026-12-11"
+    "since": "2026-12-09",
+    "until": "2026-12-12"
   },
   "notices": [
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01899821",
+      "bid_ord": "000",
+      "notice_date": "2026-12-11",
+      "open_date": "2026-12-22",
+      "open_at": "2026-12-22 11:00",
+      "close_at": "2026-12-22 10:00",
+      "close_date": "2026-12-22",
+      "org": "건양대학교 산학협력단",
+      "title": "[글로컬대학사업] 국방로봇웨어러블 전주기지원센터 국방 피지컬 AI 통합관제 S/W 연구개발 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 1.21,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 1.21,
+      "presmpt_eok": 1.1,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899821&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(전자)공동이행",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01867422",
+      "prespec_no": "R26BD00304993",
+      "plan_no": "R26DD20941026",
+      "notice_files": [
+        {
+          "name": "붙임 1. 제2026-063호 입찰공고문(재공고).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899821&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임 2. 제2026-063호 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899821&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임 3. 제2026-063호 과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899821&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임 1. 제2026-063호 입찰공고문(재공고).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899821&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01899569",
@@ -119,6 +174,53 @@
     },
     {
       "source": "g2b_api",
+      "bid_no": "R26BK01899487",
+      "bid_ord": "000",
+      "notice_date": "2026-12-11",
+      "open_date": "2026-12-29",
+      "open_at": "2026-12-29 11:00",
+      "close_at": "2026-12-29 10:00",
+      "close_date": "2026-12-29",
+      "org": "전남광주통합특별시 목포시",
+      "title": "마른김거래소 플랫폼구축 - AI기반 비파괴 품질등급 판별시스템 구축",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 10.3183,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 10.3183,
+      "presmpt_eok": 9.3091,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899487&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(전자)공동이행",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00312990",
+      "plan_no": null,
+      "notice_files": [
+        {
+          "name": "공고서_협상계약_수요기관평가).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899487&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서_협상계약_수요기관평가).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899487&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
       "bid_no": "R26BK01899475",
       "bid_ord": "000",
       "notice_date": "2026-12-11",
@@ -169,6 +271,61 @@
         {
           "name": "3. 계약조건(물품).zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899475&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01899405",
+      "bid_ord": "000",
+      "notice_date": "2026-12-11",
+      "open_date": "2026-12-23",
+      "open_at": "2026-12-23 16:00",
+      "close_at": "2026-12-22 10:00",
+      "close_date": "2026-12-22",
+      "org": "국민대학교 산학협력단",
+      "title": "2026 동계 AX(AI Transformation) 제조혁신 아카데미 운영",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.5,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.5,
+      "presmpt_eok": 0.4545,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899405&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20969883",
+      "notice_files": [
+        {
+          "name": "붙임1. 협상에 의한 계약 입찰 공고.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899405&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임1. 협상에 의한 계약 입찰 공고.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899405&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임2. 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899405&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임2. 제안요청서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899405&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ]
     },
@@ -945,6 +1102,61 @@
     },
     {
       "source": "g2b_api",
+      "bid_no": "R26BK01897941",
+      "bid_ord": "000",
+      "notice_date": "2026-12-11",
+      "open_date": "2026-12-29",
+      "open_at": "2026-12-29 10:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "주식회사 오픈놀",
+      "title": "2027년 AI특구버스 운영 용역(긴급공고)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 4.92,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 4.92,
+      "presmpt_eok": 4.4727,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01897941&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20969010",
+      "notice_files": [
+        {
+          "name": "1_입찰공고문_「2027년_AI특구버스_운영_용역」_최종.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897941&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2_과업지시서_「2027년_AI특구버스_운영_용역」_최종.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897941&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3_제안요청서_「2027년_AI특구버스_운영_용역」_최종.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897941&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3_제안요청서_「2027년_AI특구버스_운영_용역」_최종.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897941&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
       "bid_no": "R26BK01897789",
       "bid_ord": "000",
       "notice_date": "2026-12-11",
@@ -1415,7 +1627,13 @@
           "name": "과업지시서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897095&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "아이지엠세계경영연구원",
+      "bid_count": 1,
+      "award_amount_eok": 0.0385,
+      "win_rate_pct": 94.594,
+      "status": "낙찰",
+      "award_to_budget_pct": 94.6
     },
     {
       "source": "g2b_api",
@@ -1677,6 +1895,49 @@
         {
           "name": "1.입찰공고서-12.09.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891473&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01885514",
+      "bid_ord": "000",
+      "notice_date": "2026-12-11",
+      "open_date": "2026-12-30",
+      "open_at": "2026-12-30 11:00",
+      "close_at": "2026-12-30 10:00",
+      "close_date": "2026-12-30",
+      "org": "세종특별자치시교육청",
+      "title": "AI 기반 서·논술형 평가 평가지원시스템 솔루션 도입 및 운영 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 3.9327,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 3.9327,
+      "presmpt_eok": 3.5455,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01885514&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(전자)공동이행",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00305187",
+      "plan_no": "R26DD20938658",
+      "notice_files": [
+        {
+          "name": "R26BK01885514_공고문_세종특별자치교육청.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885514&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
       ]
     },
@@ -172944,39 +173205,20 @@
     }
   ],
   "stats": {
-    "raw": 537,
-    "classified": 490,
-    "stored": 2853,
-    "band": 563,
-    "with_winner": 1055,
+    "raw": 124,
+    "classified": 112,
+    "stored": 2858,
+    "band": 564,
+    "with_winner": 1056,
     "awards": {
-      "fetched": 9357,
-      "updated": 23
+      "fetched": 2802,
+      "updated": 1
     },
     "scope": {
       "생성형·Agent": 270,
-      "AI SW 확대": 2583
-    },
-    "awards_enrich": {
-      "range": {
-        "since": "2026-11-11",
-        "until": "2026-12-11"
-      },
-      "fetched": 17687,
-      "updated": 0,
-      "lookups": 80,
-      "lookup_api_errors": 0
-    },
-    "with_bidders": 576,
-    "bidders_enrich": {
-      "targets": 39,
-      "fetched": 39,
-      "updated": 14,
-      "empty": 25,
-      "skipped": 0,
-      "bootstrap_upserts": 0
+      "AI SW 확대": 2588
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-11T08:53:00Z"
+  "reclassified_at": "2026-12-11T18:12:30Z"
 }
