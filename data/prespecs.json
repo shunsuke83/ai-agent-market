@@ -1,11 +1,167 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T16:50:16Z",
+  "generated_at": "2026-12-11T08:47:47Z",
   "range": {
-    "since": "2026-12-08",
+    "since": "2026-11-27",
     "until": "2026-12-11"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00315331",
+      "title": "(긴급)제주대학교 AI 교육·행정·연구용 고성능 GPU 서버 구매",
+      "org": "제주대학교 디지털정보처",
+      "order_org": "제주대학교 디지털정보처",
+      "registered_at": "2026-12-11 16:45",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 12.3,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315331&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00315328",
+      "title": "JST공유대학 AI-LXP 기반 학습관리시스템(LMS) 고도화",
+      "org": "전북대학교",
+      "order_org": "전북대학교",
+      "registered_at": "2026-12-11 16:40",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-14 23:59",
+      "asign_budget_eok": 0.92,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315328&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00315272",
+      "title": "EV자동차 특화과정 이론/실기 AI기반 특화편 전자저작물 제작 용역",
+      "org": "중부대학교산학협력단",
+      "order_org": "중부대학교산학협력단",
+      "registered_at": "2026-12-11 15:54",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-16 23:59",
+      "asign_budget_eok": 1.18,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315272&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00315239",
+      "title": "부산대학교 산학·연구지원시스템 구축을 위한 GPU·메모리 증설 및  GPU 가상화·AI 개발 환경 통합 관리 SW 구매",
+      "org": "부산대학교",
+      "order_org": "부산대학교",
+      "registered_at": "2026-12-11 15:27",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-16 23:59",
+      "asign_budget_eok": 3.408,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315239&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315239&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00315175",
+      "title": "AI기반 학습경험플랫폼(WAFFLE-i)  AI 기능 고도화",
+      "org": "원광대학교",
+      "order_org": "원광대학교",
+      "registered_at": "2026-12-11 14:30",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-16 15:00",
+      "asign_budget_eok": 0.5,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315175&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00314988",
+      "title": "공동활용 장비 데이터 중앙수집 관리 및 기업지원 AI 리포트 자동화 체계 설계 용역",
+      "org": "한국생산기술연구원",
+      "order_org": "한국생산기술연구원",
+      "registered_at": "2026-12-11 09:51",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-16 23:59",
+      "asign_budget_eok": 1.45,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314988&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314988&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00314950",
+      "title": "서논술형 평가 채점시스템 운영 및 AI 학습용 데이터 구축 품질관리",
+      "org": "한국교육과정평가원",
+      "order_org": "한국교육과정평가원",
+      "registered_at": "2026-12-11 09:07",
+      "registered_date": "2026-12-11",
+      "opinion_close_at": "2026-12-16 23:59",
+      "asign_budget_eok": 3.63,
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314950&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00314785",
       "title": "AI연계 스튜디오 제작관리 플랫폼 구축",
@@ -649,7 +805,9 @@
         "비전·영상"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01898540"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313082&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313082&fileType=BFDTL&fileSeq=2"
@@ -660,12 +818,12 @@
     },
     {
       "prespec_no": "R26BD00313075",
-      "title": "충북충주 제조AX 산학혁신파크 GPU 서버 및 전산환경 구축",
+      "title": "충북충주 제조AX 산학혁신파크 GPU 서버 및 전산환경 구축(수정)",
       "org": "사단법인 충북에너지산학융합원",
       "order_org": "사단법인 충북에너지산학융합원",
       "registered_at": "2026-12-07 22:26",
       "registered_date": "2026-12-07",
-      "opinion_close_at": "2026-12-11 12:00",
+      "opinion_close_at": "2026-12-11 18:00",
       "asign_budget_eok": 10.2891,
       "scope": "AI SW 확대",
       "fields": [
@@ -675,7 +833,7 @@
       "bid_nos": [],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313075&fileType=BFDTL&fileSeq=1",
-        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313075&fileType=BFDTL&fileSeq=2"
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313075&fileType=BFDTL&fileSeq=3"
       ],
       "biz": "thng",
       "biz_div": "물품",
@@ -904,7 +1062,9 @@
         "AI 일반"
       ],
       "nature": "연구·교육·행사",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01896991"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312537&fileType=BFDTL&fileSeq=1"
       ],
@@ -1015,7 +1175,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01889621"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311999&fileType=BFDTL&fileSeq=1"
       ],
@@ -1037,7 +1199,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01898663"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311973&fileType=BFDTL&fileSeq=1"
       ],
@@ -1059,7 +1223,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01895265"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311939&fileType=BFDTL&fileSeq=1"
       ],
@@ -1081,7 +1247,9 @@
         "AI 일반"
       ],
       "nature": "연구·교육·행사",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01892651"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311937&fileType=BFDTL&fileSeq=1"
       ],
@@ -1219,7 +1387,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01889183"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309926&fileType=BFDTL&fileSeq=1"
       ],
@@ -1241,7 +1411,9 @@
         "비전·영상"
       ],
       "nature": "인프라",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01893841"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311579&fileType=BFDTL&fileSeq=1"
       ],
@@ -1285,7 +1457,9 @@
         "생성형·LLM"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01896303"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311432&fileType=BFDTL&fileSeq=2"
       ],
@@ -1351,7 +1525,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01890311"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310342&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310342&fileType=BFDTL&fileSeq=2",
@@ -1376,7 +1552,9 @@
         "생성형·LLM"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01899254"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00311282&fileType=BFDTL&fileSeq=1"
       ],
@@ -1469,7 +1647,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01891669"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310994&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310994&fileType=BFDTL&fileSeq=2"
@@ -1492,7 +1672,9 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01885147"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310965&fileType=BFDTL&fileSeq=1"
       ],
@@ -1560,7 +1742,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01896600"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310314&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310314&fileType=BFDTL&fileSeq=2"
@@ -1627,7 +1811,9 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01881997"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00310072&fileType=BFDTL&fileSeq=1"
       ],
@@ -1697,7 +1883,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01889676"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309954&fileType=BFDTL&fileSeq=1"
       ],
@@ -1845,7 +2033,9 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01895536"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00309743&fileType=BFDTL&fileSeq=1"
       ],
@@ -2222,7 +2412,9 @@
         "AI 일반"
       ],
       "nature": "ISP·전략",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01895549"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00308761&fileType=BFDTL&fileSeq=1"
       ],
