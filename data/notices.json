@@ -1,12 +1,71 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T18:12:30Z",
+  "generated_at": "2026-12-12T16:57:32Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-12-09",
-    "until": "2026-12-12"
+    "since": "2026-12-10",
+    "until": "2026-12-13"
   },
   "notices": [
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01899958",
+      "bid_ord": "000",
+      "notice_date": "2026-12-12",
+      "open_date": "2026-12-24",
+      "open_at": "2026-12-24 14:00",
+      "close_at": "2026-12-23 10:00",
+      "close_date": "2026-12-23",
+      "org": "사단법인 충북에너지산학융합원",
+      "title": "충북충주 제조AX 산학혁신파크 GPU 서버 및 전산환경 구축",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "budget_eok": 10.2891,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 10.2891,
+      "presmpt_eok": 9.3537,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01899958&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(전자)분담이행",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20968453",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899958&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899958&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서(최종).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899958&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "3. 사전규격 대비 변경 비교표.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899958&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "4. 긴급입찰사유서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899958&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        }
+      ]
+    },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01899821",
@@ -31052,7 +31111,13 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01860386&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-12-07"
+      "award_lookup_at": "2026-12-07",
+      "winner": "램아이티",
+      "bid_count": 5,
+      "award_amount_eok": 1.819,
+      "win_rate_pct": 97.398,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.0
     },
     {
       "source": "g2b_api",
@@ -72088,7 +72153,12 @@
         }
       ],
       "award_lookup_at": "2026-12-08",
-      "bidders_empty": true
+      "bidders_empty": true,
+      "winner": "특허법인 지원",
+      "bid_count": 5,
+      "award_amount_eok": 0.165,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0
     },
     {
       "source": "g2b_api",
@@ -173205,20 +173275,20 @@
     }
   ],
   "stats": {
-    "raw": 124,
-    "classified": 112,
-    "stored": 2858,
-    "band": 564,
-    "with_winner": 1056,
+    "raw": 79,
+    "classified": 72,
+    "stored": 2859,
+    "band": 565,
+    "with_winner": 1058,
     "awards": {
-      "fetched": 2802,
-      "updated": 1
+      "fetched": 1927,
+      "updated": 2
     },
     "scope": {
       "생성형·Agent": 270,
-      "AI SW 확대": 2588
+      "AI SW 확대": 2589
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-11T18:12:30Z"
+  "reclassified_at": "2026-12-12T16:57:32Z"
 }
