@@ -43,7 +43,11 @@ export default function DatasetListPage<Row extends object>({
           data === null ? (
             <EmptyState
               title="이 모드에서는 제공되지 않는 데이터입니다"
-              description={IS_INTERNAL ? "내부 API에 해당 데이터가 없습니다." : "공개 데이터가 아직 배포되지 않았습니다."}
+              description={
+                IS_INTERNAL
+                  ? "시장 데이터가 아직 배포되지 않았습니다. (내부 배포에 /data/spa 포함 필요)"
+                  : "공개 데이터가 아직 배포되지 않았습니다."
+              }
             />
           ) : (
             render(filtered)

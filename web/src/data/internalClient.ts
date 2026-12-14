@@ -1,3 +1,4 @@
+import { publicClient } from "./publicClient";
 import type {
   DataClient,
   DecisionsPayload,
@@ -28,6 +29,10 @@ function qs(query: NoticeListQuery): string {
   return p.toString();
 }
 
+/**
+ * Internal = D1 for notices / decisions / strategy, plus the same static market
+ * JSON as public (bidders, competitors, agencies, plans, …) when staged into dist.
+ */
 export const internalClient: DataClient = {
   async getMeta() {
     try {
@@ -76,20 +81,22 @@ export const internalClient: DataClient = {
     return (await res.json()) as NoticeDetail;
   },
 
-  // Not served by the D1 API (public JSON only).
-  getPrespecs: async () => null,
-  getOrderPlans: async () => null,
-  getFirms: async () => null,
-  getCompetitors: async () => null,
-  getBidders: async () => null,
-  getAgencies: async () => null as null,
-  getConsortium: async () => null,
+  // Market datasets: same static JSON as public (must be staged into internal dist).
+  getPrespecs: () => publicClient.getPrespecs(),
+  getOrderPlans: () => publicClient.getOrderPlans(),
+  getFirms: () => publicClient.getFirms(),
+  getCompetitors: () => publicClient.getCompetitors(),
+  getBidders: () => publicClient.getBidders(),
+  getAgencies: () => publicClient.getAgencies(),
+  getConsortium: () => publicClient.getConsortium(),
+  getReports: () => publicClient.getReports(),
+
   async getDecisions(): Promise<DecisionsPayload | null> {
     try {
       return await api<DecisionsPayload>("/api/decisions");
     } catch {
-      return null;
+      // Fallback to seed JSON if Functions are unavailable.
+      return publicClient.getDecisions();
     }
   },
-  getReports: async () => null,
 };

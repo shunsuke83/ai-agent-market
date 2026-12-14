@@ -231,7 +231,11 @@ export default function HomePage() {
   return (
     <DashboardPageLayout
       title={SITE_TITLE}
-      description={IS_INTERNAL ? "내부 D1 기준 진행 중 공고 현황" : "공개 데이터 기준 AI 사업 입찰 현황"}
+      description={
+        IS_INTERNAL
+          ? "내부 D1 공고·전략 + 공개와 동일한 시장 데이터(결과·기업·발주계획)"
+          : "공개 데이터 기준 AI 사업 입찰 현황"
+      }
       stamp={stamp ? `업데이트 ${stamp}` : undefined}
       stats={
         summary ? (

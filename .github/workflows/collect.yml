@@ -351,6 +351,13 @@ jobs:
           # Soft-fail so data commit / GH Pages still run; final smoke checks /api JSON.
           rm -rf dist
           cp -a dist-internal dist
+          # Same market JSON as public (bidders / competitors / agencies / plans / …)
+          # so internalClient can fall back to /data/spa/* and /data/*.json.
+          PYTHONPATH=../collector python -c "
+          from pathlib import Path
+          from g2b.public_dist import stage_spa_onto_dist
+          print(stage_spa_onto_dist(Path('..').resolve(), Path('dist').resolve()))
+          "
           npx wrangler pages deploy dist \
             --project-name=ai-agent-market-internal --commit-dirty=true
         working-directory: web
