@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T00:57:18Z",
+  "generated_at": "2026-12-14T17:27:44Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -35821,6 +35821,68 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01898766": {
+      "bid_no": "R26BK01898766",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898766&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898766&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898766&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-14T17:27:24Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서 등.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898766&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서[R26BK01898766](국가,규가,제한,중기간).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898766&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약 체결일로부터 90일 이내",
+        "sme_only": true,
+        "subcontract_limit": true
+      },
+      "chars": 37479,
+      "summary": {
+        "overview": "2026년 성장엔진 브랜드 단과대학 및 AI 거점대학 패키지 사업의 일환으로 부산대학교 공과대학 산업공학과의 연구 경쟁력 강화를 위해 AI 연산용 서버(H200 16개 분량) 4대를 구매 및 구축하는 사업입니다. 서버 본체 및 부속품의 공급, 설치, 시운전과 함께 운영체제·GPU 연산환경 구축, 3년간의 무상 유지관리 및 분기별 점검을 포함합니다.",
+        "evaluation": "제한경쟁입찰(총액) 및 규격가격동시 입찰 방식으로, 제안서 평가 점수 85점 이상을 받은 적격자 중 예정가격 이하 최저가격 입찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "서버 본체 및 부속품 일체 공급·설치·시운전",
+          "운영체제 및 GPU 연산환경 구축",
+          "컨테이너 및 연구 프레임워크 설치·호환성 검증",
+          "수냉각 시스템 설치 및 구동 검증",
+          "운영담당자 교육 및 운영문서 작성·제출",
+          "3년간 무상 보증 및 분기별 방문점검"
+        ],
+        "tech": [
+          "NVIDIA H200 (141GB)",
+          "NVLink (4-way)",
+          "수냉각 시스템",
+          "TensorFlow / PyTorch",
+          "CUDA / NCCL",
+          "GPU 서버"
+        ],
+        "requirements": [
+          "나라장터(G2B)에 컴퓨터서버(4321150102) 제조물품으로 입찰참가 등록한 업체",
+          "컴퓨터서버(4321150102) 직접생산확인증명서 소지 업체",
+          "중소기업 또는 소상공인 확인서 소지 업체",
+          "수냉각 장치 자체 수리 증빙(공장등록증) 및 진동 시험 성적서 등 제출 가능 업체"
+        ],
+        "cautions": [
+          "공동계약 및 하도급은 불가능합니다.",
+          "규격(제안서)입찰서와 가격입찰서를 모두 제출해야 하며, 하나라도 미제출 시 입찰 무효 처리됩니다.",
+          "검수 완료 후 3년간 무상 하자보수를 제공해야 하며, 연중무휴 24시간 장애 응대 및 분기별 1회 방문점검을 필수 이행해야 합니다.",
+          "승인되지 않은 외부접속 계정 설치 금지 등 발주기관의 보안 절차 및 데이터 보호 기준을 준수해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01899256": {
       "bid_no": "R26BK01899256",
       "bid_ord": "000",
@@ -35882,6 +35944,67 @@
           "장애 접수 후 24시간 이내 현장 출동 및 3일 이내 동등 이상 부품 교체 완료 필요",
           "취득 정보 유출 금지 및 제출 서류(보안서약서, 청렴계약 이행각서 등) 준수 필수",
           "낙찰자가 정당한 사유 없이 10일 이내 계약 미체결 시 입찰보증금 귀속 및 낙찰 무효 처리"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01899301": {
+      "bid_no": "R26BK01899301",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899301&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899301&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899301&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-14T17:27:05Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서 등.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899301&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서[R26BK01899301](국가,규가,고시금액이상).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899301&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약 체결일로부터 168일(24주) 이내",
+        "subcontract_limit": true
+      },
+      "chars": 35882,
+      "summary": {
+        "overview": "본 사업은 조선해양AX 연구기반 확충을 위해 가상 해양환경에서 디지털 선박의 다물리 수치해석과 AI 학습·추론을 연계·검증할 수 있는 Ocean AI GPU 시뮬레이터 센터 인프라를 구축하는 사업입니다. GPU·CPU 계산 서버, 관리 및 데이터 서버, 저장장치, 고속 통신 네트워크로 구성된 통합 시스템 1식을 공급하고 설치·시운전을 수행합니다. 또한 연구 및 교육 공동 활용을 위한 클러스터 운영 환경 구축, 파일시스템 설정, 운영교육 및 기술지원을 포함합니다.",
+        "evaluation": "규격가격동시입찰 방식으로 제안서(기술) 평가점수가 85점 이상인 적격자 중 예정가격 이하 최저가격으로 입찰한 업체를 낙찰자로 선정합니다.",
+        "tasks": [
+          "GPU 및 CPU 계산 서버 공급 및 장착",
+          "대용량 SAS 저장장치 및 데이터 서버 구축",
+          "200Gb/s급 고속 RDMA 네트워크 구축 및 배선",
+          "클러스터 운영·작업 스케줄러 및 병렬 파일시스템 구축",
+          "시스템 연동시험, 시운전 및 AI 연산 기능 검증",
+          "관리자 및 사용자 대상 현장 운영교육 실시"
+        ],
+        "tech": [
+          "GPU 계산 서버",
+          "CPU 계산 서버",
+          "200Gb/s RDMA 스위치",
+          "SAS 저장장치",
+          "Slurm",
+          "Lustre"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조 및 시행규칙 제14조에 의한 경쟁입찰 참가자격을 갖춘 업체",
+          "나라장터(G2B)에 컴퓨터서버(4321150102)로 입찰참가 등록을 필한 업체",
+          "국가계약법 제27조에 따른 부정당업자 입찰참가자격 제한을 받지 않은 업체",
+          "국가계약법 시행령 제12조 제3항에 따른 조세포탈 등 제한 사유에 해당하지 않는 업체"
+        ],
+        "cautions": [
+          "공동계약(공동수급) 및 하도급은 불허됩니다.",
+          "가격입찰서와 규격입찰서(제안서) 중 어느 하나라도 미제출 시 입찰무효 처리됩니다.",
+          "검수 완료일부터 3년간 주요 하드웨어 보증 및 구축 환경 기술지원을 무상 제공해야 합니다.",
+          "계약 체결일로부터 168일(24주) 이내에 납품·설치·시운전을 완료해야 합니다."
         ]
       },
       "model": "gemini-3.6-flash",
@@ -36626,6 +36749,139 @@
           "납품 시 제조사 정품확인서 및 A/S 확약서 제출",
           "운반·설치비 및 발생 폐기물 처리비용은 계약금액에 포함",
           "검수일로부터 1년간 무상 보증 및 A/S 요청 시 3일 이내 조치"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01901678": {
+      "bid_no": "R26BK01901678",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-14T17:26:45Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 제안요청서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1.공고서_규격가격동시입찰.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 규격서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901678&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 16179,
+      "summary": {
+        "overview": "본 사업은 산학협력 프로젝트 및 캡스톤디자인의 AI·LLM 과제 수행을 위해 지정된 고성능 AI 노트북 20대 및 관련 부가 품목을 도입하는 사업입니다. 납품 장비의 설치, 보안 설정, BLE/UWB 기반 위치 관제 환경 구축을 통해 분실 및 무단 개봉을 예방하는 자산관리 체계를 마련하는 것을 목적으로 합니다.",
+        "evaluation": "규격제안서 평가를 통해 적합으로 판정된 업체 중 예정가격 이하 최저가격으로 입찰한 자를 낙찰자로 결정하는 규격·가격 동시입찰 방식입니다.",
+        "tasks": [
+          "고성능 AI 노트북 20대 납품",
+          "위치관리 태그 및 관제용 단말 구축",
+          "보안 봉인 라벨 부착 및 관리대장 작성",
+          "교내인증 Office 및 보안 소프트웨어 설치",
+          "NVIDIA GPU 드라이버 및 CUDA 정상 인식 확인",
+          "BIOS 보안 설정 및 복구 매뉴얼 제공"
+        ],
+        "tech": [
+          "Windows 11 Home ARM64",
+          "NVIDIA Blackwell RTX GPU",
+          "NVIDIA CUDA",
+          "BLE/UWB 위치관리",
+          "SmartThings Find",
+          "Wi-Fi 7"
+        ],
+        "requirements": [
+          "국가계약법 시행령에 따른 경쟁입찰 참가자격 보유자",
+          "중·소기업·소상공인 확인서 소지자",
+          "노트북 지정 모델(ASUS ProArt P14) 동일 제품 공급 가능 업체",
+          "계약일로부터 7일 이내 납품 및 구축 완료 가능 업체",
+          "제조사 공식 사양서 및 1년 이상 무상 A/S 확약서 제출"
+        ],
+        "cautions": [
+          "공동이행방식을 통한 공동계약은 불가능합니다.",
+          "노트북 품목은 동등 이상 제품이 허용되지 않으며 지정 모델로 공급해야 합니다.",
+          "계약체결일로부터 7일 이내에 물품 인도, 설치, 보안 설정 및 관제 등록을 완료해야 합니다.",
+          "교내 라이선스 및 계정 정보는 외부 반출이 금지되며 작업 완료 후 관련 매체를 삭제해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01901791": {
+      "bid_no": "R26BK01901791",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-14T17:26:27Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 제안요청서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1.공고서_규격가격동시입찰.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 규격서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901791&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 16179,
+      "summary": {
+        "overview": "한국기술교육대학교 SW중심대학사업단의 AI·LLM 개발 및 실습을 위한 고성능 노트북 20대와 자산관리 장비 일체를 구매하는 사업입니다. 지정 모델 노트북 납품과 함께 보안 봉인 라벨 부착, 위치관리 태그 및 관제 단말 설정, 소프트웨어 설치 등 대여·운영에 필요한 자산관리 체계를 구축합니다.",
+        "evaluation": "규격·가격 동시입찰 방식으로 제안서의 규격 적합 판정을 받은 업체 중 예정가격 이하 최저가격 입찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "지정 모델 AI 노트북 20대 납품",
+          "위치 관제 환경 및 전용 단말 구축",
+          "보안 봉인 라벨 및 위치관리 태그 부착",
+          "교내인증 Office 및 보안 SW 설치",
+          "NVIDIA 드라이버 및 CUDA 동작 확인",
+          "운영 매뉴얼 작성 및 관리자 교육"
+        ],
+        "tech": [
+          "Windows 11 Home (ARM64)",
+          "NVIDIA Blackwell RTX GPU",
+          "CUDA",
+          "BLE / UWB",
+          "Wi-Fi 7"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조에 따른 입찰 참가자격 보유자",
+          "중·소기업·소상공인 확인서 소지자",
+          "지정 모델(ASUS ProArt P14) 동일 제품 공급 가능자",
+          "계약일로부터 7일 이내 납품 및 구축 완료 가능자",
+          "제조사 A/S 1년 이상 확약 가능자"
+        ],
+        "cautions": [
+          "공동수급(공동계약)은 불가능합니다.",
+          "노트북은 지정 모델만 허용되며 동등 이상 제품으로의 대체가 불가합니다.",
+          "계약일로부터 7일 이내 납품 및 설치·설정을 완료해야 하는 긴급 일정입니다.",
+          "교내 라이선스 및 계정 정보의 목적 외 사용과 외부 반출이 엄격히 금지됩니다."
         ]
       },
       "model": "gemini-3.6-flash",
