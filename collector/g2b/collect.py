@@ -978,8 +978,13 @@ def cmd_sync_d1(args: argparse.Namespace) -> int:
         ROOT,
         limit=args.limit,
         dry_run=args.dry_run,
+        force=bool(getattr(args, "force", False)),
     )
-    rfp = sync_rfp_to_d1(ROOT, dry_run=args.dry_run)
+    rfp = sync_rfp_to_d1(
+        ROOT,
+        dry_run=args.dry_run,
+        force=bool(getattr(args, "force", False)),
+    )
     out = {"notices": summary, "rfp": rfp}
     print(json.dumps(out, ensure_ascii=False))
     # Missing Cloudflare secrets → skipped (exit 0) so collect.yml can continue-on-error cleanly.
@@ -989,7 +994,11 @@ def cmd_sync_d1(args: argparse.Namespace) -> int:
 def cmd_sync_rfp_d1(args: argparse.Namespace) -> int:
     from .sync_d1 import sync_rfp_to_d1
 
-    summary = sync_rfp_to_d1(ROOT, dry_run=args.dry_run)
+    summary = sync_rfp_to_d1(
+        ROOT,
+        dry_run=args.dry_run,
+        force=bool(getattr(args, "force", False)),
+    )
     print(json.dumps(summary, ensure_ascii=False))
     return 0
 
@@ -1269,6 +1278,11 @@ def build_parser() -> argparse.ArgumentParser:
     )
     sd.add_argument("--limit", type=int, default=None, help="Max notices to upsert (debug)")
     sd.add_argument("--dry-run", action="store_true", help="Build rows only; no HTTP calls")
+    sd.add_argument(
+        "--force",
+        action="store_true",
+        help="Ignore local d1_sync_state fingerprints (full upsert)",
+    )
     sd.set_defaults(func=cmd_sync_d1)
 
     sdr = sub.add_parser(
@@ -1276,6 +1290,7 @@ def build_parser() -> argparse.ArgumentParser:
         help="Upsert data/rfp_docs + data/rfp_analysis into Cloudflare D1 only",
     )
     sdr.add_argument("--dry-run", action="store_true", help="Count statements only")
+    sdr.add_argument("--force", action="store_true", help="Ignore fingerprints (full upsert)")
     sdr.set_defaults(func=cmd_sync_rfp_d1)
 
     sp = sub.add_parser(

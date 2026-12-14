@@ -48,12 +48,20 @@ def _legacy_html_enabled() -> bool:
     return os.environ.get("STAGE_LEGACY_HTML", "").strip().lower() in ("1", "true", "yes")
 
 
-def stage_spa_onto_dist(repo_root: Path, dist: Path) -> dict[str, Any]:
-    """Merge SPA JSON + feeds/sitemap/favicon into an already-built React dist."""
+def stage_spa_onto_dist(
+    repo_root: Path,
+    dist: Path,
+    *,
+    refresh_spa: bool = True,
+) -> dict[str, Any]:
+    """Merge SPA JSON + feeds/sitemap/favicon into an already-built React dist.
+
+    Set refresh_spa=False when export-spa already ran in this job (avoid double work).
+    """
     if not dist.is_dir():
         raise FileNotFoundError(f"React dist missing: {dist}")
 
-    write = write_spa_export(repo_root)
+    write = write_spa_export(repo_root) if refresh_spa else {"skipped_export": True}
     spa = copy_spa_into(repo_root, dist)
 
     extras: list[str] = []

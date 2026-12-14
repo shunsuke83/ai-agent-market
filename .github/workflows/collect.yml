@@ -3,16 +3,24 @@ name: Collect G2B AI notices
 on:
   schedule:
     # Aim for an actual start around 19:00 KST. This repo's scheduled runs lag ~8h
-    # (old `17 4` / 13:17 KST → ~21:00 KST; `0 10` / 19:00 KST → ~04:00 KST).
-    # So cron is ~11:17 KST (02:17 UTC): 11:17 + ~8h ≈ 19:17 KST. :17 avoids top-of-hour pileup.
-    # Monday (KST) runs also do award / bidder / firm backfills.
+    # cron 02:17 UTC → ~19:17 KST after typical lag. Monday (KST) = full weekly enrich.
     - cron: "17 2 * * *"
   workflow_dispatch:
     inputs:
-      days:
-        description: "How many days back to collect"
+      mode:
+        description: "ui=배포만(~5분) · data=일일수집 · full=주간풀 · rfp=분석+배포"
         required: false
-        default: "14"
+        default: "ui"
+        type: choice
+        options:
+          - "ui"
+          - "data"
+          - "full"
+          - "rfp"
+      days:
+        description: "How many days back to collect (data/full; empty=mode default)"
+        required: false
+        default: ""
       rfp_bids:
         description: "RFP 요약·분석 대상 공고번호 (쉼표 구분). 정정·답변 재분석 시 지정"
         required: false
@@ -37,23 +45,90 @@ on:
 permissions:
   contents: write
 
+# Dispatch modes cancel only the same mode; schedule never cancels mid-flight.
 concurrency:
-  group: collect
-  cancel-in-progress: false
+  group: collect-${{ github.event_name == 'workflow_dispatch' && github.event.inputs.mode || 'schedule' }}
+  cancel-in-progress: ${{ github.event_name == 'workflow_dispatch' }}
 
 jobs:
   collect:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     steps:
+      - name: Plan run mode
+        id: plan
+        run: |
+          NOW_KST="$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M %Z (weekday %u)')"
+          echo "now_kst=$NOW_KST event=${{ github.event_name }}"
+
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            if [ "$(TZ=Asia/Seoul date +%u)" = "1" ]; then
+              MODE=full
+            else
+              MODE=data
+            fi
+          else
+            MODE="${{ github.event.inputs.mode }}"
+            MODE="${MODE:-ui}"
+          fi
+
+          case "$MODE" in
+            ui)
+              WEEKLY=false; DEFAULT_DAYS=0; RFP_LIMIT=0
+              DO_INGEST=false; DO_RFP=false; DO_WEEKLY=false; DO_D1=false
+              ;;
+            data)
+              WEEKLY=false; DEFAULT_DAYS=3; RFP_LIMIT=4
+              DO_INGEST=true; DO_RFP=true; DO_WEEKLY=false; DO_D1=true
+              ;;
+            full)
+              WEEKLY=true; DEFAULT_DAYS=14; RFP_LIMIT=8
+              DO_INGEST=true; DO_RFP=true; DO_WEEKLY=true; DO_D1=true
+              ;;
+            rfp)
+              WEEKLY=false; DEFAULT_DAYS=0; RFP_LIMIT=8
+              DO_INGEST=false; DO_RFP=true; DO_WEEKLY=false; DO_D1=true
+              ;;
+            *)
+              echo "::error::unknown mode=$MODE"
+              exit 1
+              ;;
+          esac
+
+          DAYS_IN="${{ github.event.inputs.days }}"
+          if [ -n "$DAYS_IN" ]; then
+            DAYS="$DAYS_IN"
+          else
+            DAYS="$DEFAULT_DAYS"
+          fi
+
+          # Daily order-plan window is shorter; full keeps 12 months ahead.
+          if [ "$MODE" = "full" ]; then
+            PLANS_MONTHS=12
+          else
+            PLANS_MONTHS=3
+          fi
+
+          {
+            echo "mode=$MODE"
+            echo "weekly=$WEEKLY"
+            echo "days=$DAYS"
+            echo "rfp_limit=$RFP_LIMIT"
+            echo "plans_months=$PLANS_MONTHS"
+            echo "do_ingest=$DO_INGEST"
+            echo "do_rfp=$DO_RFP"
+            echo "do_weekly=$DO_WEEKLY"
+            echo "do_d1=$DO_D1"
+          } >> "$GITHUB_OUTPUT"
+          echo "planned mode=$MODE weekly=$WEEKLY days=$DAYS rfp_limit=$RFP_LIMIT ingest=$DO_INGEST rfp=$DO_RFP d1=$DO_D1"
+
       - name: Require DATA_GO_KR_SERVICE_KEY
+        if: steps.plan.outputs.do_ingest == 'true'
         env:
           KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
         run: |
           if [ -z "$KEY" ]; then
             echo "::error::Repo secret DATA_GO_KR_SERVICE_KEY is missing."
-            echo "Add it at: Settings → Secrets and variables → Actions"
-            echo "Apply for keys at https://www.data.go.kr (입찰공고정보서비스 + 낙찰정보서비스)"
             exit 1
           fi
           echo "Secret present (length ${#KEY})."
@@ -63,33 +138,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: collector/requirements.txt
 
-      - name: Install
+      - name: Install Python deps
         run: pip install -r collector/requirements.txt
 
-      - name: Plan run (daily incremental vs weekly full)
-        id: plan
-        run: |
-          NOW_KST="$(TZ=Asia/Seoul date '+%Y-%m-%d %H:%M %Z (weekday %u)')"
-          NOW_UTC="$(date -u '+%Y-%m-%d %H:%M UTC')"
-          echo "now_kst=$NOW_KST"
-          echo "now_utc=$NOW_UTC"
-          echo "event=${{ github.event_name }} cron=02:17 UTC (~11:17 KST nominal, ~19 KST after typical lag)"
-          if [ "${{ github.event_name }}" != "schedule" ] || [ "$(TZ=Asia/Seoul date +%u)" = "1" ]; then
-            WEEKLY=true
-            DEFAULT_DAYS=14
-          else
-            WEEKLY=false
-            DEFAULT_DAYS=3
-          fi
-          DAYS="${{ github.event.inputs.days }}"
-          DAYS="${DAYS:-$DEFAULT_DAYS}"
-          echo "weekly=$WEEKLY" >> "$GITHUB_OUTPUT"
-          echo "days=$DAYS" >> "$GITHUB_OUTPUT"
-          echo "planned weekly=$WEEKLY days=$DAYS"
-
+      # --- ingest ---
       - name: Collect from Open API
         id: collect
+        if: steps.plan.outputs.do_ingest == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -100,9 +158,9 @@ jobs:
         run: python -m g2b.collect collect --days "${{ steps.plan.outputs.days }}" --all-budgets --out ../data/notices.json
         working-directory: collector
 
-      # 사전규격 needs its own 활용신청 on data.go.kr (15129437); failure is a warning only.
       - name: Collect AI pre-specifications (사전규격)
         id: prespecs
+        if: steps.plan.outputs.do_ingest == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -113,9 +171,9 @@ jobs:
         run: python -m g2b.collect collect-prespecs --days "${{ steps.plan.outputs.days }}"
         working-directory: collector
 
-      # 발주계획 (15129462)·계약정보 (15129427) each need their own 활용신청; warnings only.
       - name: Collect AI order plans (발주계획)
         id: plans
+        if: steps.plan.outputs.do_ingest == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -123,12 +181,12 @@ jobs:
           G2B_TIMEOUT: "90"
           G2B_HTTP_RETRIES: "4"
           G2B_SLEEP: "0.35"
-        run: python -m g2b.collect collect-plans
+        run: python -m g2b.collect collect-plans --months-ahead "${{ steps.plan.outputs.plans_months }}"
         working-directory: collector
 
-      # First run (no data/contracts.json) backfills ~18 months, one call per keyword per month.
       - name: Collect AI service contracts (계약정보)
         id: contracts
+        if: steps.plan.outputs.do_ingest == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -140,20 +198,19 @@ jobs:
         working-directory: collector
 
       - name: Note collect outcome
-        if: steps.collect.outcome == 'failure'
+        if: steps.plan.outputs.do_ingest == 'true' && steps.collect.outcome == 'failure'
         run: |
           echo "::warning::Collect timed out or failed talking to apis.data.go.kr."
           echo "Continuing with existing data/notices.json so enrich/render can still run."
 
       - name: Reclassify notices with current keywords
+        if: steps.plan.outputs.do_ingest == 'true'
         run: python -m g2b.collect reclassify
         working-directory: collector
 
-      # Opened notices past 60 days without a winner show as 개찰 확인 필요; look a
-      # bounded batch up by bid number each week. Shares Scsbid quota with OpengCompt.
       - name: Backfill awards for opened notices
         id: awards
-        if: steps.plan.outputs.weekly == 'true'
+        if: steps.plan.outputs.do_weekly == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -166,7 +223,7 @@ jobs:
 
       - name: Enrich bidder rankings (OpengCompt)
         id: bidders
-        if: steps.plan.outputs.weekly == 'true'
+        if: steps.plan.outputs.do_weekly == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -178,10 +235,9 @@ jobs:
         run: python -m g2b.collect enrich-bidders --include-bootstrap --core-only --limit 400
         working-directory: collector
 
-      # 사용자정보 서비스 (15129466) needs its own 활용신청; failure is a warning only.
       - name: Enrich firm profiles (조달업체 기본정보)
         id: firms
-        if: steps.plan.outputs.weekly == 'true'
+        if: steps.plan.outputs.do_weekly == 'true'
         continue-on-error: true
         env:
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
@@ -193,10 +249,10 @@ jobs:
         working-directory: collector
 
       - name: Sanitize budgets stored as won
+        if: steps.plan.outputs.do_ingest == 'true'
         run: python -m g2b.collect sanitize-budgets
         working-directory: collector
 
-      # Node before RFP extract/analyze (npx kordoc) and before SPA build.
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
@@ -204,17 +260,19 @@ jobs:
           cache: npm
           cache-dependency-path: web/package-lock.json
 
-      # Only public attachment text goes to Gemini (free tier); the company profile never does.
+      # --- rfp ---
       - name: Summarize RFP attachments (Gemini)
+        if: steps.plan.outputs.do_rfp == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           RFP_BIDS: ${{ github.event.inputs.rfp_bids }}
-        run: python -m g2b.collect summarize-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
+          RFP_LIMIT: ${{ steps.plan.outputs.rfp_limit }}
+        run: python -m g2b.collect summarize-rfp --limit "${RFP_LIMIT}" ${RFP_BIDS:+--bid "$RFP_BIDS"}
         working-directory: collector
 
-      # Stage 1 structured analysis (syhwp/kordoc + Gemini). Soft-fail so summary/D1 still ship.
       - name: Analyze RFP (GO/REVIEW sample)
+        if: steps.plan.outputs.do_rfp == 'true'
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -223,6 +281,7 @@ jobs:
           RFP_BIDS: ${{ github.event.inputs.rfp_bids }}
           RFP_REFRESH: ${{ github.event.inputs.rfp_refresh }}
           RFP_FORCE: ${{ github.event.inputs.rfp_force }}
+          RFP_LIMIT: ${{ steps.plan.outputs.rfp_limit }}
         run: |
           ANALYZE_EXTRA=()
           if [ "${RFP_REFRESH:-false}" = "true" ]; then
@@ -231,73 +290,69 @@ jobs:
           if [ "${RFP_FORCE:-false}" = "true" ]; then
             ANALYZE_EXTRA+=(--force)
           fi
-          python -m g2b.collect extract-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"}
-          # Pool mode (no rfp_bids): skip when extract fingerprint matches local or D1 analysis.
-          # Runner has no committed rfp_analysis cache — D1 supplies prior fingerprints.
-          # rfp_bids / --bid: always re-analyze those ids (no hash skip).
-          # rfp_refresh → re-extract inside analyze; rfp_force → re-analyze without re-extract.
-          python -m g2b.collect analyze-rfp --limit 8 ${RFP_BIDS:+--bid "$RFP_BIDS"} "${ANALYZE_EXTRA[@]}"
+          python -m g2b.collect extract-rfp --limit "${RFP_LIMIT}" ${RFP_BIDS:+--bid "$RFP_BIDS"}
+          python -m g2b.collect analyze-rfp --limit "${RFP_LIMIT}" ${RFP_BIDS:+--bid "$RFP_BIDS"} "${ANALYZE_EXTRA[@]}"
         working-directory: collector
 
       - name: RFP cost baseline (gold heuristic)
+        if: steps.plan.outputs.do_rfp == 'true'
         continue-on-error: true
         run: python -m g2b.collect rfp-cost-check
         working-directory: collector
 
       - name: Track-record ledger check
+        if: steps.plan.outputs.do_rfp == 'true'
         continue-on-error: true
         env:
           TRACK_RECORD_LEDGER: ${{ secrets.TRACK_RECORD_LEDGER }}
         run: python -m g2b.collect rfp-ledger-check
         working-directory: collector
 
-      # last_success_at only advances on success, so pages rendered from old data
-      # say so instead of showing today's date.
       - name: Record stage outcomes
+        if: steps.plan.outputs.do_ingest == 'true' || steps.plan.outputs.do_weekly == 'true'
         run: >-
           python -m g2b.collect mark-run
-          --collect "${{ steps.collect.outcome }}"
-          --prespecs "${{ steps.prespecs.outcome }}"
-          --plans "${{ steps.plans.outcome }}"
-          --contracts "${{ steps.contracts.outcome }}"
-          --awards "${{ steps.awards.outcome }}"
-          --bidders "${{ steps.bidders.outcome }}"
-          --firms "${{ steps.firms.outcome }}"
+          --collect "${{ steps.collect.outcome || 'skipped' }}"
+          --prespecs "${{ steps.prespecs.outcome || 'skipped' }}"
+          --plans "${{ steps.plans.outcome || 'skipped' }}"
+          --contracts "${{ steps.contracts.outcome || 'skipped' }}"
+          --awards "${{ steps.awards.outcome || 'skipped' }}"
+          --bidders "${{ steps.bidders.outcome || 'skipped' }}"
+          --firms "${{ steps.firms.outcome || 'skipped' }}"
         working-directory: collector
 
-      # Legacy HTML: off by default (SPA). Set repo variable RENDER_HTML=1 to keep Python pages.
       - name: Render public site pages (optional HTML)
         env:
           COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
           RENDER_HTML: ${{ vars.RENDER_HTML }}
         run: |
           export RENDER_HTML="${RENDER_HTML:-0}"
-          if [ -n "${COMPANY_PROFILE:-}" ]; then
-            echo "COMPANY_PROFILE set — fit scores available for SPA export / D1."
-          else
-            echo "::warning::COMPANY_PROFILE missing — SPA/D1 without 적합도."
-          fi
           echo "RENDER_HTML=$RENDER_HTML"
           python -m g2b.collect render all
         working-directory: collector
 
-      # SPA JSON for the React public app (fit uses COMPANY_PROFILE when set).
+      # --- publish ---
       - name: Export SPA JSON
         env:
           COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
         run: python -m g2b.collect export-spa
         working-directory: collector
 
-      # Internal D1: fit scores use COMPANY_PROFILE. Skip cleanly if Cloudflare secrets unset.
       - name: Sync notices to Cloudflare D1
         id: d1
+        if: steps.plan.outputs.do_d1 == 'true'
         continue-on-error: true
         env:
           COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_D1_DATABASE_ID: ${{ secrets.CLOUDFLARE_D1_DATABASE_ID }}
-        run: python -m g2b.collect sync-d1
+        run: |
+          set -e
+          START=$(date +%s)
+          python -m g2b.collect sync-d1
+          END=$(date +%s)
+          echo "d1_sync_wall_sec=$((END-START))"
         working-directory: collector
 
       - name: Build React SPA (public + internal)
@@ -309,26 +364,33 @@ jobs:
           cp -a web/dist web/dist-public
           npm run build:internal --prefix web
           cp -a web/dist web/dist-internal
-          # stage-public merges SPA JSON into web/dist — restore public build as web/dist
           rm -rf web/dist
           mv web/dist-public web/dist
+          # Stage market JSON once onto public dist (export-spa already ran).
+          PYTHONPATH=collector python -c "
+          from pathlib import Path
+          from g2b.public_dist import stage_spa_onto_dist
+          print(stage_spa_onto_dist(Path('.').resolve(), Path('web/dist').resolve(), refresh_spa=False))
+          "
+          # Reuse the same staged data tree for internal (no second export).
+          mkdir -p web/dist-internal/data
+          rm -rf web/dist-internal/data/spa
+          cp -a web/dist/data/spa web/dist-internal/data/spa
+          for f in bidders agencies firms prespecs order_plans reports contracts; do
+            if [ -f "web/dist/data/${f}.json" ]; then cp "web/dist/data/${f}.json" "web/dist-internal/data/${f}.json"; fi
+          done
 
-      # Public CF Pages: React dist + SPA JSON + feeds (no Functions on public project).
       - name: Deploy public site to Cloudflare Pages
         id: pages
         continue-on-error: true
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
-          PYTHONPATH: collector
         run: |
           if [ -z "${CLOUDFLARE_API_TOKEN:-}" ]; then
             echo "CLOUDFLARE_API_TOKEN unset — skip public Pages deploy."
             exit 0
           fi
-          python -m g2b.collect stage-public
-          # Deploy from a copy without functions/ so public project stays static-only.
           rm -rf /tmp/ai-agent-market-public-dist
           cp -a web/dist /tmp/ai-agent-market-public-dist
           npx --prefix web wrangler pages deploy /tmp/ai-agent-market-public-dist \
@@ -346,23 +408,12 @@ jobs:
             echo "CLOUDFLARE_API_TOKEN unset — skip internal Pages deploy."
             exit 0
           fi
-          # Deploy from web/ so wrangler picks up web/functions + wrangler.toml (D1).
-          # Paths are relative to working-directory: web (not repo root).
-          # Soft-fail so data commit / GH Pages still run; final smoke checks /api JSON.
           rm -rf dist
           cp -a dist-internal dist
-          # Same market JSON as public (bidders / competitors / agencies / plans / …)
-          # so internalClient can fall back to /data/spa/* and /data/*.json.
-          PYTHONPATH=../collector python -c "
-          from pathlib import Path
-          from g2b.public_dist import stage_spa_onto_dist
-          print(stage_spa_onto_dist(Path('..').resolve(), Path('dist').resolve()))
-          "
           npx wrangler pages deploy dist \
             --project-name=ai-agent-market-internal --commit-dirty=true
         working-directory: web
 
-      # GitHub Pages (main/): rebuild with base /ai-agent-market/ then sync into repo root on commit.
       - name: Build GitHub Pages SPA
         id: gh_pages
         continue-on-error: true
@@ -370,46 +421,45 @@ jobs:
           COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
           PYTHONPATH: collector
         run: |
+          # Separate base path requires its own Vite build; reuse staged SPA JSON only.
           VITE_BASE=/ai-agent-market/ npm run build:public --prefix web
           rm -rf web/dist-gh
           mv web/dist web/dist-gh
-          python -c "
+          PYTHONPATH=collector python -c "
           from pathlib import Path
           from g2b.public_dist import stage_spa_onto_dist
-          print(stage_spa_onto_dist(Path('.').resolve(), Path('web/dist-gh')))
+          print(stage_spa_onto_dist(Path('.').resolve(), Path('web/dist-gh').resolve(), refresh_spa=False))
           "
-          # GH Pages has no _redirects: 404.html = index.html for client routes.
           cp web/dist-gh/index.html web/dist-gh/404.html
-          # Restore CF public dist if present
           rm -rf web/dist
           if [ -d /tmp/ai-agent-market-public-dist ]; then
             cp -a /tmp/ai-agent-market-public-dist web/dist
           fi
 
-      # Record D1 / CF Pages after those steps so home stamp can show mirror health.
       - name: Record Cloudflare outcomes
+        if: steps.plan.outputs.do_d1 == 'true' || steps.plan.outputs.do_ingest == 'true'
         env:
           COMPANY_PROFILE: ${{ secrets.COMPANY_PROFILE }}
           RENDER_HTML: ${{ vars.RENDER_HTML }}
         run: |
           export RENDER_HTML="${RENDER_HTML:-0}"
           python -m g2b.collect mark-run \
-            --d1 "${{ steps.d1.outcome }}" \
+            --d1 "${{ steps.d1.outcome || 'skipped' }}" \
             --pages "${{ steps.pages.outcome }}" \
             --pages_internal "${{ steps.pages_internal.outcome }}"
           python -m g2b.collect render index
         working-directory: collector
 
-      # Slack failure must not block the data commit; unsent items retry next run.
       - name: Alerts (RSS, calendar, Slack)
+        if: steps.plan.outputs.do_ingest == 'true'
         continue-on-error: true
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
         run: python -m g2b.collect alerts
         working-directory: collector
 
-      # Slack shortlist; same profile as D1 sync.
       - name: Go/No-Go (Slack)
+        if: steps.plan.outputs.do_ingest == 'true'
         continue-on-error: true
         env:
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
@@ -421,7 +471,6 @@ jobs:
           python -m g2b.collect gonogo --days "$DAYS"
         working-directory: collector
 
-      # data/seed/ is a frozen editorial extract; never re-extract it from rendered pages.
       - name: Commit data and pages if changed
         env:
           RENDER_HTML: ${{ vars.RENDER_HTML }}
@@ -440,6 +489,7 @@ jobs:
           if [ -f data/order_plans.json ]; then git add data/order_plans.json; fi
           if [ -f data/contracts.json ]; then git add data/contracts.json; fi
           if [ -f data/rfp_summaries.json ]; then git add data/rfp_summaries.json; fi
+          if [ -f data/d1_sync_state.json ]; then git add data/d1_sync_state.json; fi
           if [ -d feeds ]; then git add feeds/; fi
 
           if [ "$RENDER_HTML" = "1" ]; then
@@ -448,7 +498,6 @@ jobs:
               assets/site.css assets/table-filter.js assets/watch.js assets/dday.js assets/price-calc.js
             git add -A bids/
           elif [ -d web/dist-gh ]; then
-            # Sync React SPA (+ data/spa, feeds) into repo root for GitHub Pages (main/).
             mkdir -p assets
             cp -a web/dist-gh/assets/. assets/
             cp web/dist-gh/index.html index.html
@@ -462,17 +511,13 @@ jobs:
               done
             fi
             if [ -d web/dist-gh/feeds ]; then mkdir -p feeds; cp -a web/dist-gh/feeds/. feeds/; fi
-            # GH Pages maps /band → band.html; meta-refresh stubs to /band cause an infinite loop.
-            # Rely on 404.html (= SPA) + App.tsx *.html Navigate routes instead.
             for f in band awards pricing plans prespecs bidders agencies competitors consortium alerts deliverables; do
               if [ -f "${f}.html" ]; then git rm -f --ignore-unmatch "${f}.html" || rm -f "${f}.html"; fi
             done
-            # Keep real weekly/monthly report HTML under reports/; only drop the SPA redirect stub.
             if [ -f reports/index.html ] && grep -q 'meta http-equiv="refresh"' reports/index.html 2>/dev/null; then
               git rm -f --ignore-unmatch reports/index.html || rm -f reports/index.html
             fi
             git add index.html 404.html assets/ data/spa/
-            # Retire per-bid HTML shells once SPA owns detail.
             if [ -d bids ]; then git rm -r --ignore-unmatch bids/ || true; fi
           fi
 
@@ -480,21 +525,18 @@ jobs:
             echo "No data changes."
           else
             git commit -m "data: refresh G2B AI notices and SPA site"
-            # N-08: another push during collect must not fail the data commit.
             git pull --rebase --autostash origin HEAD
             git push
           fi
 
       - name: Fail run if collect or bidders failed
-        if: steps.collect.outcome == 'failure' || steps.bidders.outcome == 'failure'
+        if: steps.plan.outputs.do_ingest == 'true' && (steps.collect.outcome == 'failure' || steps.bidders.outcome == 'failure')
         run: |
           echo "::error::collect=${{ steps.collect.outcome }} bidders=${{ steps.bidders.outcome }}; pages show the last successful data date."
           exit 1
 
-      # After data commit: prove internal Functions still serve JSON (not SPA HTML).
-      # Stale prior deploy can still return JSON — fail when this run's deploy failed.
       - name: Smoke internal /api JSON
-        if: always() && steps.collect.outcome != 'failure'
+        if: always() && (steps.plan.outputs.do_ingest != 'true' || steps.collect.outcome != 'failure')
         run: |
           set -e
           code=$(curl -sS -o /tmp/internal-meta.json -w '%{http_code}' --max-time 45 \

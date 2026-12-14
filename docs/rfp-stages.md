@@ -214,11 +214,25 @@ RFP + `default_v1` 임시 가정으로 원가 3시나리오·주관/공급사 �
 - 코드: [`bid_cost_assumptions.py`](../collector/g2b/bid_cost_assumptions.py), [`bid_cost_engine.py`](../collector/g2b/bid_cost_engine.py), [`rfp_strategy_draft.py`](../collector/g2b/rfp_strategy_draft.py)
 - 회귀: `collector/tests/test_bid_cost_engine.py`
 
+## Collect Actions 모드
+
+`collect.yml` `workflow_dispatch` 입력 `mode` (기본 `ui`):
+
+| mode | 내용 | 목표 시간 |
+|------|------|-----------|
+| `ui` | export-spa + SPA 빌드·Pages 배포만 (수집/RFP/D1 스킵) | ~5분 |
+| `data` | 일일 수집(days=3) + RFP limit 4 + D1 증분 | ~15–20분 |
+| `full` | 주간(awards/bidders/firms, days=14, RFP 8) | ~20분대 |
+| `rfp` | 분석(+force/refresh) + D1 + 배포 | 가변 |
+
+스케줄: 월요일(KST)=`full`, 평일=`data`. D1은 `/batch` + `data/d1_sync_state.json` 지문으로 변경분만 upsert.
+
 ## 로컬 스모크
 
 ```bash
 PYTHONPATH=collector python -m g2b.collect analyze-rfp --bid R26BK01864570-000 --bid R26BK01849452-000 --no-llm
 PYTHONPATH=collector python -m g2b.collect rfp-cost-check --write
 PYTHONPATH=collector python -m g2b.collect rfp-ledger-check
-PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py collector/tests/test_rfp_risk_gates.py collector/tests/test_bid_cost_engine.py -q
+PYTHONPATH=collector python -m g2b.collect sync-d1 --dry-run --limit 20
+PYTHONPATH=collector python -m pytest collector/tests/test_rfp_stage1.py collector/tests/test_rfp_stage2.py collector/tests/test_rfp_strategy.py collector/tests/test_rfp_track_record.py collector/tests/test_rfp_ui_contract.py collector/tests/test_rfp_cost.py collector/tests/test_rfp_ledger_check.py collector/tests/test_rfp_risk_gates.py collector/tests/test_bid_cost_engine.py collector/tests/test_sync_d1.py -q
 ```
