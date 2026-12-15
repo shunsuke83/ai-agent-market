@@ -1,11 +1,217 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T17:21:24Z",
+  "generated_at": "2026-12-15T21:38:04Z",
   "range": {
-    "since": "2026-12-12",
-    "until": "2026-12-15"
+    "since": "2026-12-13",
+    "until": "2026-12-16"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00316404",
+      "title": "특성화지방대학(글로컬대학) AX 전환 및 구현 방안 수립 컨설팅 용역",
+      "org": "대구한의대학교",
+      "order_org": "대구한의대학교",
+      "registered_at": "2026-12-15 16:59",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 1.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [
+        "R26BK01906594"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316404&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316399",
+      "title": "2027년 익산시 지능형교통체계(ITS) 유지관리 용역",
+      "org": "전북특별자치도 익산시",
+      "order_org": "전북특별자치도 익산시",
+      "registered_at": "2026-12-15 16:53",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-18 23:59",
+      "asign_budget_eok": 2.9669,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316399&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316399&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316324",
+      "title": "[AID] AI를 활용한 RPA 및 Agent 프로젝트 개발 사업",
+      "org": "영남이공대학교 산학협력단",
+      "order_org": "영남이공대학교 산학협력단",
+      "registered_at": "2026-12-15 15:20",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 1.4,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 에이전트"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316324&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00316147",
+      "title": "명지대학교 LLM 사용 고도화를 위한 API Gateway 구매",
+      "org": "명지대학교",
+      "order_org": "명지대학교",
+      "registered_at": "2026-12-15 10:50",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 0.44,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01904840"
+      ],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316126",
+      "title": "종합건강증진실 CT기반 인체성분 및 흉부 X선 기반 심장·대동맥 AI 분석 소프트웨어 구매",
+      "org": "경상국립대학교병원",
+      "order_org": "경상국립대학교병원",
+      "registered_at": "2026-12-15 10:18",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 0.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316126&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316122",
+      "title": "(긴급)강원도립대학교 AI 학생지원통합역량시스템 구축 사업",
+      "org": "강원특별자치도 강원도립대학교 산학협력단",
+      "order_org": "강원특별자치도 강원도립대학교 산학협력단",
+      "registered_at": "2026-12-15 10:12",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-18 23:59",
+      "asign_budget_eok": 3.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01904532"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316122&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316071",
+      "title": "예산집행 성과관리 고도화를 위한 AI 예산집행 성과관리 플랫폼 구축 용역",
+      "org": "선문대학교 산학협력단",
+      "order_org": "선문대학교 산학협력단",
+      "registered_at": "2026-12-15 09:08",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 0.935,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316071&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316070",
+      "title": "한동대학교 AI 코스웨어 기능 고도화 개발 용역",
+      "org": "한동대학교",
+      "order_org": "한동대학교",
+      "registered_at": "2026-12-15 09:07",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 1.135,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316070&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316070&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316066",
+      "title": "당진시 지능형 교통체계(ITS) 유지관리 용역",
+      "org": "충청남도 당진시",
+      "order_org": "충청남도 당진시",
+      "registered_at": "2026-12-15 09:04",
+      "registered_date": "2026-12-15",
+      "opinion_close_at": "2026-12-18 23:59",
+      "asign_budget_eok": 5.7224,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316066&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316066&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316066&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00315899",
       "title": "한서대학교 특성화지방대학(글로컬대학) AI 활용 마케팅 콘텐츠 제작 및 기업성장 지원 용역",

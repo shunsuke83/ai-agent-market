@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T17:27:44Z",
+  "generated_at": "2026-12-15T21:44:54Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -36754,6 +36754,66 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01900799": {
+      "bid_no": "R26BK01900799",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900799&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900799&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900799&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-15T21:44:11Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서 등.zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900799&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "재공고서_R26BK01900799(국가,규가).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900799&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "계약 체결일로부터 90일 이내",
+        "sme_only": true
+      },
+      "chars": 36754,
+      "summary": {
+        "overview": "본 사업은 부산대학교 첨단융합학부의 Physical AI 교육 및 연구 경쟁력 강화를 위한 실험실습기자재(전지·반도체 소재 신뢰성 분석 시스템)를 구매하기 위해 추진됩니다. 사업 범위는 동등 이상 규격의 장비 납품 및 현장 설치, 시운전, 장비 운용 교육, 1년간의 사후관리 지원을 포함합니다.",
+        "evaluation": "제안서 서면 기술평가 결과 85점 이상인 적격자 중 예정가격 이하 최저가격 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "동시열분석기 및 질량분석기 등 분석 시스템 납품 및 설치",
+          "협동로봇 기반 용접 및 고속 데이터 수집·처리 시스템 구축",
+          "현장 시운전 및 성능·안정성 검사 진행",
+          "장비 활용 제어프로그램 개발 및 사용자 교육(2회 이상)",
+          "1년간 무상 점검 및 수리 등 사후관리 지원"
+        ],
+        "tech": [
+          "동시열분석기(TG-DSC/DTA)",
+          "질량분석기",
+          "열분석·질량분석 통합 분석 소프트웨어",
+          "협동로봇 기반 용접 시스템",
+          "고속 데이터 수집·처리 시스템(FPGA/디지타이저)",
+          "Windows 11 운용 PC"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조 및 시행규칙 제14조에 의한 경쟁입찰 참가자격을 갖춘 업체",
+          "나라장터(G2B)에 열분석장치(4111300901)로 입찰참가등록을 마친 업체",
+          "제조사의 대리점 계약서/증명서 및 정품공급·기술지원확약서 제출 가능 업체",
+          "수시 방문 지원이 가능한 전담 기술요원을 확보한 업체"
+        ],
+        "cautions": [
+          "공동계약 및 하도급이 일체 불가합니다.",
+          "가격입찰서와 제안서 중 하나라도 미제출 시 입찰 무효 처리됩니다.",
+          "계약 체결일로부터 90일 이내 납품 및 설치를 완료해야 합니다.",
+          "하자담보책임기간 1년이 적용되며 하자보수보증금율은 3%입니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01901678": {
       "bid_no": "R26BK01901678",
       "bid_ord": "000",
@@ -36882,6 +36942,197 @@
           "노트북은 지정 모델만 허용되며 동등 이상 제품으로의 대체가 불가합니다.",
           "계약일로부터 7일 이내 납품 및 설치·설정을 완료해야 하는 긴급 일정입니다.",
           "교내 라이선스 및 계정 정보의 목적 외 사용과 외부 반출이 엄격히 금지됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01904251": {
+      "bid_no": "R26BK01904251",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-15T21:44:30Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "1 제안요청서(사전 검토의견, 사전규격 반영 수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문[AI 전환(AX) 추진을 위한 정보화전략계획(ISP) 수립 용역]_20261215.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904251&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 24개월 ※ 장기계속계약(차수별 계약)",
+        "sme_only": true,
+        "big_firm_limit": true,
+        "presentation": true
+      },
+      "chars": 48252,
+      "summary": {
+        "overview": "인천도시공사의 AI 전환(AX) 추진을 위해 보이스 챗봇, 안전 관리, 차세대 ERP 연동 행정 분야의 3개 후속사업 정보화전략계획(ISP)을 수립하는 용역입니다. 또한 공통 온프레미스 AI 인프라 요구사항 도출, 후속사업 발주 및 구축 사업관리, 전사 PoC 공모 운영, AI 리터러시 교육 등 24개월간 일괄 지원 과업을 수행합니다.",
+        "evaluation": "기술능력평가 90%(정량 10점, 정성 80점)와 입찰가격평가 10%를 합산하여 고득점순으로 협상을 실시하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "AI 사업 정보화전략계획(ISP) 수립",
+          "공통 AI 인프라 요구사항 도출 및 발주문서 작성",
+          "후속사업 발주지원 및 구축 사업관리 (상주 인력 운영)",
+          "전사 AI 수요조사 및 PoC 공모·직접 시행 지원",
+          "AI 리터러시 및 전문가 양성 교육 프로그램 운영",
+          "AI 시장조사, 솔루션 시연 및 대내외 성과공유"
+        ],
+        "tech": [
+          "LLM/sLLM",
+          "VLM (시각언어모델)",
+          "RAG (검색증강생성)",
+          "STT/TTS",
+          "AI Agent",
+          "온프레미스 GPU 서버 및 AI DLP"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "중소기업 및 소상공인 (대기업 및 중견기업 입찰 참여 제한)",
+          "상호출자제한기업집단 참가 불가",
+          "사업책임자(PM)는 대표사 소속 IT 특급(경력 15년 이상) 필수",
+          "구축관리 단계 착수 시 사업지원관리자 1명 상주 투입"
+        ],
+        "cautions": [
+          "본 용역 참여업체(공동수급체 및 하수급인 포함)는 ISP 기반 후속사업 입찰에 참가 불가능 (이해상충 방지)",
+          "공동수급(공동이행)은 3개사 이하, 구성원별 최소 지분율 10% 이상으로 허용",
+          "제안서는 접수 마감 시한 내 직접 방문 제출만 인정 (우편/이메일 접수 불가)",
+          "제안서 익명성 위반, 작성지침 미준수, 사전접촉 시 정성평가 감점 부과"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01905279": {
+      "bid_no": "R26BK01905279",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-15T21:43:34Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2-2. 유지관리상품_규격서_라온피플.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 상용소프트웨어 제3자단가계약 추가특수조건 전문(개정전문, 2026.1.1. 시행).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2-2. 260108_「일반용역계약 특수조건」 개정 전문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "① 본 계약의 기본 계약기간은 계약 체결일로부터 3년으로 한다. 다만, 다음 각 호에 모두 해당되는 경우로써"
+      },
+      "chars": 35770,
+      "summary": {
+        "overview": "본 사업은 OdinAi 1.0(생성형 AI 영상관제 솔루션)의 무상 하자보수 기간 종료 후 안정적인 시스템 운영과 장애 대응, 패치 및 기술지원을 제공하기 위한 유상 유지관리 사업입니다. 각 수요기관의 운영 환경 및 요구 기술지원 수준에 따라 A Type, B Type, C Type 중 선택하여 1년 단위 계약으로 유지관리 서비스를 제공합니다.",
+        "evaluation": "디지털서비스몰(종합쇼핑몰)을 통해 수요기관이 규격별 단가를 선택해 직접 구매하는 제3자단가계약 방식으로 별도의 기술·가격 평가 비율 및 협상 절차는 없습니다.",
+        "tasks": [
+          "장애복구 및 초동 대응 지원",
+          "정기점검 및 장애 사전예방 지원",
+          "전화·이메일 기반 일상 질의응답 및 장애접수",
+          "시스템 이전 설치 지원",
+          "소프트웨어 패치 및 마이너 업그레이드 제공",
+          "운영자 및 사용자 방문 교육"
+        ],
+        "tech": [
+          "OdinAi 1.0",
+          "생성형 AI 영상관제 솔루션",
+          "영상분석용 서버 소프트웨어",
+          "관제용 클라이언트 소프트웨어",
+          "카메라 접속 및 분석용 모듈",
+          "엣지(Edge) AI 매니지먼트 소프트웨어"
+        ],
+        "requirements": [
+          "국가종합전자조달시스템(나라장터) 이용자 등록 업체",
+          "OdinAi 1.0 기본상품을 구매한 수요기관 대상 유지관리 서비스 제공 가능 업체",
+          "국가정보원 보안적합성 검증 등 정보보호시스템 유형별 사전인증 요건 충족"
+        ],
+        "cautions": [
+          "H/W, 네트워크 장애 및 메이저 업그레이드·신규 기능 개발(커스터마이징)은 유지관리 범위에서 제외됨",
+          "납품 시 납품요구서에 명시되지 않은 물품을 무상 제공하는 행위 금지",
+          "우대가격 유지 의무 준수 및 변동 사항 발생 시 7일 이내 통보 필요",
+          "방문 지원 및 점검 시 수요기관의 보안 규정을 반드시 준수하여야 함"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01907121": {
+      "bid_no": "R26BK01907121",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-15T21:43:49Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서_제주대학교 AI 교육·행정·연구용 고성능 GPU 서버 구매.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고_제주대학교 AI 교육·행정·연구용 고성능 GPU 서버 구매.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 36170,
+      "summary": {
+        "overview": "제주대학교의 AI 교육, 행정, 연구용 고성능 연산 자원을 학내에 확보하고 통합 관리 환경을 조성하기 위한 사업입니다. NVIDIA HGX B300 기반 GPU 서버와 관리 서버, 자원관리 소프트웨어 및 랙·KVM 콘솔 일체를 도입하고 설치·구성합니다. 2027년 2월 19일까지 설치 및 검수를 완료하고 36개월 무상 유지보수 및 교육을 지원해야 합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 평가하며, 기술평가 배점한도의 85% 이상인 자 중 고득점순으로 협상을 진행하는 제한경쟁(협상에 의한 계약) 방식입니다.",
+        "tasks": [
+          "GPU 서버 및 관리 장비 납품",
+          "GPU 자원관리 소프트웨어 구성",
+          "현장 실사 및 랙 설치·케이블링",
+          "OS·GPU 드라이버 및 쿠버네티스 환경 구성",
+          "연속 부하 및 성능 검수 시험",
+          "운영자 및 사용자 교육 지원"
+        ],
+        "tech": [
+          "NVIDIA HGX B300",
+          "GPU 서버",
+          "GPU 자원관리 SW",
+          "NVLink",
+          "쿠버네티스",
+          "CUDA"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 1468) 등록 업체",
+          "컴퓨터서버(4321150102) 제조 또는 공급 물품 등록 업체",
+          "국가계약법상 입찰참가자격 결격 사유가 없는 업체",
+          "단독 입찰 참가 (공동수급 및 하도급 불가)"
+        ],
+        "cautions": [
+          "공동수급 및 하도급이 금지되며 단독으로만 참가 가능합니다.",
+          "제안 시 2027년 2월 16일까지 장비 입고를 확약하는 납품 일정 확약서를 제출해야 합니다.",
+          "계약 후 3일 이내에 제조사 물품공급·기술지원 확약서 및 보안서약서를 제출해야 합니다.",
+          "정보누출 금지 대상 사업으로 보안 규정을 준수해야 하며 고장 난 SSD는 반출할 수 없습니다."
         ]
       },
       "model": "gemini-3.6-flash",
