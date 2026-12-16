@@ -1,11 +1,310 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T21:38:04Z",
+  "generated_at": "2026-12-16T13:28:20Z",
   "range": {
     "since": "2026-12-13",
     "until": "2026-12-16"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00316995",
+      "title": "AI 학습용 연산처리시스템 제작",
+      "org": "한국생산기술연구원",
+      "order_org": "한국생산기술연구원",
+      "registered_at": "2026-12-16 21:52",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 0.39,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316948",
+      "title": "A동 지능형 다단 셔틀랙(4-Way Shuttle Rack) 스마트 물류시스템 구축",
+      "org": "주식회사 디더블유엘글로벌",
+      "order_org": "주식회사 디더블유엘글로벌",
+      "registered_at": "2026-12-16 19:04",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 30.503,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316948&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316948&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316948&fileType=BFDTL&fileSeq=3",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316948&fileType=BFDTL&fileSeq=4",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316948&fileType=BFDTL&fileSeq=5"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316947",
+      "title": "앵커행정팀 [초광역/바이오] 맞춤형 온프레미스 로컬 LLM 에이전트 플랫폼 Pilot 구축",
+      "org": "계명대학교 산학협력단",
+      "order_org": "계명대학교 산학협력단",
+      "registered_at": "2026-12-16 18:43",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 0.99,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM",
+        "AI 에이전트",
+        "AI 인프라",
+        "의료·바이오 AI"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316947&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316875",
+      "title": "외국인 유학생 상담 AI 플랫폼 통합 데이터 인프라 확장 구축(대학원 학사 연계)",
+      "org": "대신대학교",
+      "order_org": "대신대학교",
+      "registered_at": "2026-12-16 16:55",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 2.5,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316875&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316875&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00316874",
+      "title": "AI데이터센터 구축을 위한 하중 안정성 보수 용역",
+      "org": "조선대학교",
+      "order_org": "조선대학교",
+      "registered_at": "2026-12-16 16:54",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 1.3145,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316874&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00316866",
+      "title": "생성형 인공지능 기반 반려동물 의료기기의 인허가 규정 개정(안) 및 가이드라인 마련",
+      "org": "농림축산식품부 농림축산검역본부",
+      "order_org": "농림축산식품부 농림축산검역본부",
+      "registered_at": "2026-12-16 16:46",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 0.7914,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM",
+        "의료·바이오 AI"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316866&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316866&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316866&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316819",
+      "title": "2027년 인공지능 캔·페트병 회수 로봇 임차 및 시설관리 용역(긴급)",
+      "org": "강원특별자치도 삼척시",
+      "order_org": "강원특별자치도 삼척시",
+      "registered_at": "2026-12-16 15:54",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-20 23:59",
+      "asign_budget_eok": 1.3297,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316819&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316819&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316811",
+      "title": "2026 AID전환중점 지원사업 몰입형 학습을 위한 AR/VR 콘텐츠 제작",
+      "org": "경민대학 산학협력단",
+      "order_org": "경민대학 산학협력단",
+      "registered_at": "2026-12-16 15:41",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 0.6,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316804",
+      "title": "앵커사업 소프트웨어 통합 AI 서비스 운영 장비 구입",
+      "org": "백석문화대학교 산학협력단",
+      "order_org": "백석문화대학교 산학협력단",
+      "registered_at": "2026-12-16 15:34",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-23 23:59",
+      "asign_budget_eok": 4.2,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [
+        "R26BK01909212"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316804&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316696",
+      "title": "2026년 전문대학 혁신지원사업 DIT AX 글로벌 역량강화 프로그램 용역",
+      "org": "동의과학대학교 산학협력단",
+      "order_org": "동의과학대학교 산학협력단",
+      "registered_at": "2026-12-16 13:35",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 0.5,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [
+        "R26BK01908564"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316696&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316696&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316630",
+      "title": "[부트캠프] AI·AX 교육 콘텐츠 개발(초급 공통과정)용역 업체 선정",
+      "org": "조선이공대학교 산학협력단",
+      "order_org": "조선이공대학교 산학협력단",
+      "registered_at": "2026-12-16 10:59",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-24 23:59",
+      "asign_budget_eok": 0.73,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316630&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316629",
+      "title": "[부트캠프] AI·AX 교육 콘텐츠 개발(중급과정)용역 업체 선정",
+      "org": "조선이공대학교 산학협력단",
+      "order_org": "조선이공대학교 산학협력단",
+      "registered_at": "2026-12-16 10:58",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-24 23:59",
+      "asign_budget_eok": 0.52,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316629&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00316578",
+      "title": "특수교육 AI 맞춤형 교수·학습 플랫폼 온빛(OnBit) 구축 정보화전략계획(ISP) 수립",
+      "org": "교육부 국립특수교육원",
+      "order_org": "교육부 국립특수교육원",
+      "registered_at": "2026-12-16 09:54",
+      "registered_date": "2026-12-16",
+      "opinion_close_at": "2026-12-21 23:59",
+      "asign_budget_eok": 1.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316578&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00316404",
       "title": "특성화지방대학(글로컬대학) AX 전환 및 구현 방안 수립 컨설팅 용역",

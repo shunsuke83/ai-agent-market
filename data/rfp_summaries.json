@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T21:44:54Z",
+  "generated_at": "2026-12-16T13:35:35Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -36398,6 +36398,71 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01899999": {
+      "bid_no": "R26BK01899999",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899999&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899999&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314349&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314349&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314349&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-16T13:34:09Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314349&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "공고서_국가_제한_개발_단독_수요기관평가.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899999&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 60일 이내",
+        "sme_only": true,
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 58974,
+      "summary": {
+        "overview": "본 사업은 부산대학교 자체 AI 서비스인 산지니 AI의 운영 기반을 확충하고 대학 구성원의 교육·연구·행정 업무 생산성을 향상하기 위해 추진됩니다. 국내외 최신 생성형 AI 모델과 교내 시스템 연계용 API를 안정적으로 제공하고 이용량·토큰·비용 관리를 체계화합니다. 또한 스킬 시스템, 에이전트 빌더, 회의록 에이전트 등 기능 고도화와 답변 품질관리를 수행합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 고득점자 순으로 우선협상을 진행하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "최신 생성형 AI 모델 및 API 제공",
+          "사용량·토큰 및 운영 비용 관리",
+          "답변 품질관리 및 교내 지식데이터 현행화",
+          "스킬 시스템 구축",
+          "채팅 기반 에이전트 빌더 개발",
+          "회의록 에이전트 및 콘텐츠 공유 시스템 구축"
+        ],
+        "tech": [
+          "ChatGPT",
+          "Gemini",
+          "Claude",
+          "RAG",
+          "MCP",
+          "클라우드 인프라"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "직접생산확인증명서(정보시스템개발서비스, 세부품명번호 8111159901) 소지 업체",
+          "중소기업·소상공인 확인서를 소지한 중소기업자 (대기업 및 중견기업 참여 불가)",
+          "상호출자제한기업집단에 속하지 아니한 사업자"
+        ],
+        "cautions": [
+          "공동수급(공동계약) 및 하도급 불가",
+          "계약 후 60일 이내로 사업 기간이 단기임",
+          "약 374억 토큰 기준 모델별 차감 배수 및 환산 산정 근거를 제안서에 작성 필요",
+          "사업 누출금지정보 관리 및 보안 규정 준수 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01900454": {
       "bid_no": "R26BK01900454",
       "bid_ord": "000",
@@ -37133,6 +37198,186 @@
           "제안 시 2027년 2월 16일까지 장비 입고를 확약하는 납품 일정 확약서를 제출해야 합니다.",
           "계약 후 3일 이내에 제조사 물품공급·기술지원 확약서 및 보안서약서를 제출해야 합니다.",
           "정보누출 금지 대상 사업으로 보안 규정을 준수해야 하며 고장 난 SSD는 반출할 수 없습니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01907655": {
+      "bid_no": "R26BK01907655",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907655&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907655&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907655&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-16T13:35:14Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 규격 및 시방서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907655&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 입찰공고.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907655&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "period": "구매되는 물품의 설치는 계약일로부터 30일 이내로 한다"
+      },
+      "chars": 34819,
+      "summary": {
+        "overview": "본 사업은 가천대학교 메디컬캠퍼스 유선 네트워크 고도화 및 글로벌캠퍼스 DR센터 DB서버 이원화·백업 이중화를 추진하는 사업입니다. 노후 장비 교체 및 신규 네트워크 장비 도입을 통해 초고속 유선 네트워크 인프라를 구축하고 안정적인 IT 서비스 환경을 제공하는 것을 목적으로 합니다. 사업 기간은 계약일로부터 30일 이내입니다.",
+        "evaluation": "예정가격 이하 최저가 낙찰제(총액입찰, 부가가치세 포함) 방식을 적용하여 낙찰자를 결정합니다.",
+        "tasks": [
+          "백본 및 서브백본·L2·SAN 스위치 등 장비 납품 및 설치",
+          "글로벌캠퍼스 DR센터 DB서버 이원화 및 백업 이중화 구성",
+          "캠퍼스 전산센터 및 건물 층간 광케이블 포설 공사",
+          "기존 운영 중인 SDN 솔루션 연동 및 통합 관리 구성",
+          "네트워크 전체 구성도 판넬 제작 및 산출물 제출",
+          "시스템 시험 운용 및 검수 후 무상 하자보수 지원"
+        ],
+        "tech": [
+          "백본스위치",
+          "서브백본스위치",
+          "L2/SAN 스위치",
+          "SDN 솔루션",
+          "광케이블",
+          "VRRP"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스업) 및 정보통신공사업 등록 업체",
+          "공고일 기준 최근 5년 이내 대학교 대상 단일 계약 5억원(VAT포함) 이상 IT 인프라 장비 납품 실적 보유 업체",
+          "제조사의 공급확약서 및 기술지원확약서 원본 제출 가능 업체",
+          "현장설명회 참석 및 입찰 등록 서류 방문 제출 필한 업체",
+          "부정당업자 제한, 법정관리, 영업정지 등 결격 사유가 없는 업체"
+        ],
+        "cautions": [
+          "공동수급(공동도급)은 허용되지 않으며 하도급 수행 시 발주기관의 사전 서면 승인이 필요합니다.",
+          "현장설명회 필수 참석 및 방문 접수 서류 등록 마감 시간을 엄수해야 합니다.",
+          "입찰 등록 전 디지털정보처를 방문하여 납품 시스템의 물품상세명세서를 확인받아야 합니다.",
+          "납품 장비는 기존 운영 중인 SDN 솔루션과 연동이 완료되어야 정상 검수로 인정됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01909123": {
+      "bid_no": "R26BK01909123",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909123&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909123&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909123&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909123&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-16T13:34:33Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "물품규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909123&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰재공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909123&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 9376,
+      "summary": {
+        "overview": "본 사업은 동서대학교의 DSU-AX 플랫폼 및 AI 챗봇 구축을 위한 하드웨어를 수급하고 운용 환경을 조성하는 사업입니다. 총 3종 4대의 서버 및 워크스테이션 장비를 지정 장소에 납품하고, OS 설치 및 기존 전산·스토리지 인프라 연동 시운전을 수행합니다.",
+        "evaluation": "규격·가격 동시 입찰 방식으로 진행되며 예정가격 이하 최저가격 투찰자 대상 서류 및 규격 적격 심사 후 최종 낙찰자를 선정합니다.",
+        "tasks": [
+          "AX 통합 서버 2대 납품 및 랙 마운트",
+          "데이터댐 DB 서버 1대 납품 및 랙 마운트",
+          "챗봇 중계용 워크스테이션 1대 납품",
+          "OS 설치 및 초기 보안 정책 적용",
+          "기존 전산 인프라 및 스토리지 연동 시운전"
+        ],
+        "tech": [
+          "Intel Xeon 프로세서",
+          "NVIDIA RTX PRO 4500 (32GB GDDR7)",
+          "Ubuntu 26.04.1 LTS 이상",
+          "Windows 11 Pro for Workstations",
+          "NVMe / SATA SSD / SAS HDD",
+          "10GbE SFP+ 및 32Gbps HBA"
+        ],
+        "requirements": [
+          "컴퓨터·서버·정보통신기기 관련 업종 등록 업체",
+          "KC 인증 완료 정품 공급 및 기존 스토리지 연동 가능 업체",
+          "계약 시 제조사 정품공급확약서 및 기술지원확약서 제출 가능 업체",
+          "전국 A/S 망 보유 및 3년 무상 하자보수(장애 접수 후 24시간 내 현장 대응) 가능 업체"
+        ],
+        "cautions": [
+          "공동 수급 및 하도급 불가",
+          "나라장터 전자 가격투찰과 구매실 직접 방문 서류 제출 병행 필수 (우편·이메일 접수 불가)",
+          "입찰보증금(입찰금액의 5% 이상) 증권 제출 필수",
+          "계약 체결일로부터 30일 이내(2027년 1월 중) 납품 완료"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01909228": {
+      "bid_no": "R26BK01909228",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-16T13:34:53Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 입찰공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 13907,
+      "summary": {
+        "overview": "본 사업은 아태 AI 특화지구(AHAP) 조성을 위한 대규모 AI 실증 데이터 구축용 디지털 병리 장비를 도입하는 사업입니다. 디지털 슬라이드 스캐너 2대를 구입하여 지정된 2개 장소에 분산 설치하고 시운전 및 시스템 연동을 수행합니다. 장비 납품 후 사용자 기술 교육과 1년간의 무상 하자보수 및 초기 안정화 지원을 포함합니다.",
+        "evaluation": "예정가격 이하 낙찰하한율(80.495%) 이상 최저가 입찰자 순으로 물품 적격심사를 진행하여 종합평점 85점 이상인 자를 낙찰자로 결정함",
+        "tasks": [
+          "디지털 슬라이드 스캐너 2대 납품 및 분산 설치",
+          "장비 광학 교정 및 시운전",
+          "AI 분석 SW 및 IMS 영상 연계 지원",
+          "운영자 대상 사용자 기술 교육",
+          "초기 1개월 기술 지원 및 안정화",
+          "1년 무상 하자보수 및 비상 대응"
+        ],
+        "tech": [
+          "디지털 슬라이드 스캐너",
+          "WSI(전체 슬라이드 이미지)",
+          "Z-stack(다층 초점 스캔)",
+          "병리 영상 포맷(TIFF, DICOM, SVS)",
+          "영상관리시스템(IMS) 연동",
+          "1D/2D 바코드 판독"
+        ],
+        "requirements": [
+          "나라장터 물품분류번호(4299130101) 등록 업체",
+          "중·소기업·소상공인 확인서 소지자",
+          "SW 제조사 물품공급·기술지원 확약서 제출 가능자",
+          "지방계약법상 입찰참가자격 제한 및 조세포탈 해당 없는 자"
+        ],
+        "cautions": [
+          "공동수급 불허",
+          "입찰서 제출 마감 전까지 SW 제조사 물품공급·기술지원 확약서 전자 제출 필수",
+          "계약 후 10일 이내 장비 납품·설치 작업계획서 제출 필요",
+          "하자보수 기간 내 24시간 365일 비상연락체계 유지 필수"
         ]
       },
       "model": "gemini-3.6-flash",
