@@ -1,7 +1,275 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T13:33:48Z",
+  "generated_at": "2026-12-17T08:30:06Z",
   "contracts": [
+    {
+      "contract_no": "R26TA02498366",
+      "title": "메추리 고병원성 AI 발생농가 긴급 살처분 및 사후관리 용역",
+      "org": "경기도 파주시 농업기술센터",
+      "contract_org": "경기도 파주시 농업기술센터",
+      "signed_date": "2026-12-17",
+      "period_text": "금차 29일, 총차 29일",
+      "end_date": "2026-12-11",
+      "amount_eok": 1.1725,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "성호글로벌주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "2578801020"
+        }
+      ],
+      "bid_no": "R26BK01865155",
+      "registered_at": "2026-12-17 10:27",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02498366&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA01788963",
+      "title": "2026년 생성형 AI 기반 챗봇 2.0 운영 및 유지관리",
+      "org": "서울특별시",
+      "contract_org": "서울특별시",
+      "signed_date": "2026-12-17",
+      "period_text": "금차 253일, 총차 253일",
+      "end_date": "2026-12-31",
+      "amount_eok": 1.1196,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 클라이온",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6308702251"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-17 14:15",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01788963&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R25TA01293844",
+      "title": "2026년 서울로봇인공지능과학관 전시 운영 및 콘텐츠 기획·개발 용역",
+      "org": "서울특별시 서울시립과학관",
+      "contract_org": "서울특별시 서울시립과학관",
+      "signed_date": "2026-12-17",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2026-12-31",
+      "amount_eok": 10.5819,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 에프엔제이",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "8568600426"
+        }
+      ],
+      "bid_no": "R25BK01157941",
+      "registered_at": "2026-12-17 17:14",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01293844&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사"
+    },
+    {
+      "contract_no": "R25TA01180244",
+      "title": "2026년 서울로봇인공지능과학관 청사 경비용역",
+      "org": "서울특별시 서울시립과학관",
+      "contract_org": "서울특별시 서울시립과학관",
+      "signed_date": "2026-12-17",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2026-12-31",
+      "amount_eok": 1.6853,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 한결이앤씨",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1248744533"
+        }
+      ],
+      "bid_no": "R25BK01159780",
+      "registered_at": "2026-12-17 09:12",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01180244&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02552813",
+      "title": "AI 교육 플랫폼 구축 용역",
+      "org": "한국해양대학교 산학협력단",
+      "contract_org": "조달청 부산지방조달청",
+      "signed_date": "2026-12-17",
+      "period_text": "계약 후 30일 이내",
+      "end_date": "2027-01-16",
+      "amount_eok": 2.495,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 뉴젠아이엔에스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "2018800969"
+        }
+      ],
+      "bid_no": "R26BK01803784",
+      "registered_at": "2026-12-17 13:26",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02552813&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사"
+    },
+    {
+      "contract_no": "R26TA02557258",
+      "title": "[K-Health 국민의료 AI서비스 사업] PACS 의료영상 일괄 추출 시스템",
+      "org": "조선대학교병원",
+      "contract_org": "조선대학교병원",
+      "signed_date": "2026-12-17",
+      "period_text": "금차 240일, 총차 240일",
+      "end_date": "2027-08-17",
+      "amount_eok": 1.972,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 쏘텍",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "2598600440"
+        }
+      ],
+      "bid_no": "R26BK01858958",
+      "registered_at": "2026-12-17 13:46",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02557258&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "의료·바이오 AI",
+        "비전·영상"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02546438",
+      "title": "26년도 PIM인공지능반도체 핵심기술개발사업 효과분석 및 산업동향조사 연구",
+      "org": "한국연구재단 정보통신기획평가원",
+      "contract_org": "한국연구재단 정보통신기획평가원",
+      "signed_date": "2026-12-17",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-16",
+      "amount_eok": 1.0736,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 씽크인",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "5448803257"
+        }
+      ],
+      "bid_no": "R26BK01822606",
+      "registered_at": "2026-12-17 15:44",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02546438&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02558499",
+      "title": "KEIT AX 기반 구축 사업",
+      "org": "한국산업기술기획평가원",
+      "contract_org": "조달청 대구지방조달청",
+      "signed_date": "2026-12-17",
+      "period_text": "계약 후 365일 이내",
+      "end_date": "2027-12-17",
+      "amount_eok": 19.646,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": true,
+      "firms": [
+        {
+          "name": "(주)디온컴즈",
+          "role": "도급업체",
+          "share": 40.0,
+          "bizno": "1078732162"
+        },
+        {
+          "name": "주식회사 아이브릭스",
+          "role": "주계약업체",
+          "share": 60.0,
+          "bizno": "4638700328"
+        }
+      ],
+      "bid_no": "R26BK01764898",
+      "registered_at": "2026-12-17 17:19",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02558499&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02559981",
+      "title": "2026년 지능형 통합시스템 고도화 용역",
+      "org": "한국생명공학연구원",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-17",
+      "period_text": "2027/12/31",
+      "end_date": "2027-12-31",
+      "amount_eok": 8.173,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 코아아이티",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "3018616490"
+        }
+      ],
+      "bid_no": "R26BK01888989",
+      "registered_at": "2026-12-17 10:56",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02559981&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
     {
       "contract_no": "R26TA02070160",
       "title": "2026년 지능형교통체계(ITS) 보강 및 확장사업",
@@ -135,6 +403,122 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02567187",
+      "title": "AI대학 교육ㆍ연구용 클라우드 GPU 서비스 구매",
+      "org": "한국과학기술원",
+      "contract_org": "한국과학기술원",
+      "signed_date": "2026-12-16",
+      "period_text": "금차 195일, 총차 195일",
+      "end_date": "2027-06-30",
+      "amount_eok": 2.9,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "굿어스데이터 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6798101070"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-17 15:27",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02567187&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라"
+    },
+    {
+      "contract_no": "R26TA02563484",
+      "title": "2026년 한국영화 첨단제작 집중지원 영화 [심판] AI 제작 용역 입찰공고",
+      "org": "(주)수필름",
+      "contract_org": "(주)수필름",
+      "signed_date": "2026-12-16",
+      "period_text": "금차 13일, 총차 13일",
+      "end_date": "2026-12-28",
+      "amount_eok": 1.1,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 이립에듀",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "8958603262"
+        }
+      ],
+      "bid_no": "R26BK01856819",
+      "registered_at": "2026-12-17 15:55",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02563484&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02548031",
+      "title": "AI기반 주차수요예측.자동감면 서비스 개발용역",
+      "org": "주식회사 동성아이텍",
+      "contract_org": "주식회사 동성아이텍 ",
+      "signed_date": "2026-12-16",
+      "period_text": "금차 180일, 총차 0일",
+      "end_date": "2027-05-19",
+      "amount_eok": 2.7507,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 디에이블",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1228702065"
+        }
+      ],
+      "bid_no": "R26BK01774124",
+      "registered_at": "2026-12-17 10:01",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02548031&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02556728",
+      "title": "제조AX 공용 데이터수집 및 관제 모니터링 솔루션  구축 용역",
+      "org": "호서대학교 산학협력단",
+      "contract_org": "호서대학교 산학협력단",
+      "signed_date": "2026-12-16",
+      "period_text": "금차 47일, 총차 47일",
+      "end_date": "2027-01-31",
+      "amount_eok": 2.0,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사큐이노텍",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "3158137335"
+        }
+      ],
+      "bid_no": "R26BK01814118",
+      "registered_at": "2026-12-17 10:59",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02556728&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA01309698",
@@ -2155,35 +2539,6 @@
       "bid_no": "R26BK01759763",
       "registered_at": "2026-12-03 11:15",
       "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02492677&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": null
-    },
-    {
-      "contract_no": "R26TA02498366",
-      "title": "메추리 고병원성 AI 발생농가 긴급 살처분 및 사후관리 용역",
-      "org": "경기도 파주시 농업기술센터",
-      "contract_org": "경기도 파주시 농업기술센터",
-      "signed_date": "2026-12-02",
-      "period_text": "금차 29일, 총차 29일",
-      "end_date": "2026-12-11",
-      "amount_eok": 1.1866,
-      "long_term": "신규",
-      "method": "수의계약",
-      "joint": false,
-      "firms": [
-        {
-          "name": "성호글로벌주식회사",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "2578801020"
-        }
-      ],
-      "bid_no": "R26BK01865155",
-      "registered_at": "2026-12-03 18:03",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02498366&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
       "scope": "AI SW 확대",
       "fields": [
         "AI 일반"
@@ -27962,35 +28317,6 @@
       "nature": null
     },
     {
-      "contract_no": "R26TA01788963",
-      "title": "2026년 생성형 AI 기반 챗봇 2.0 운영 및 유지관리",
-      "org": "서울특별시",
-      "contract_org": "서울특별시",
-      "signed_date": "2026-04-23",
-      "period_text": "금차 253일, 총차 253일",
-      "end_date": "2026-12-31",
-      "amount_eok": 1.2078,
-      "long_term": "신규",
-      "method": "수의계약",
-      "joint": false,
-      "firms": [
-        {
-          "name": "주식회사 클라이온",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "6308702251"
-        }
-      ],
-      "bid_no": null,
-      "registered_at": "2026-04-23 16:27",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01788963&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "생성형·Agent",
-      "fields": [
-        "생성형·LLM"
-      ],
-      "nature": "운영·유지보수"
-    },
-    {
       "contract_no": "R26TA01792792",
       "title": "AI 멘토링 표준 프로그램 개발 및 대학생 멘토 사전연수 프로그램 개발·운영",
       "org": "한국장학재단",
@@ -36803,35 +37129,6 @@
       "nature": null
     },
     {
-      "contract_no": "R25TA01293844",
-      "title": "2026년 서울로봇인공지능과학관 전시 운영 및 콘텐츠 기획·개발 용역",
-      "org": "서울특별시 서울시립과학관",
-      "contract_org": "서울특별시 서울시립과학관",
-      "signed_date": "2025-12-30",
-      "period_text": "금차 365일, 총차 365일",
-      "end_date": "2026-12-31",
-      "amount_eok": 10.5819,
-      "long_term": "신규",
-      "method": "일반경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "주식회사 에프엔제이",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "8568600426"
-        }
-      ],
-      "bid_no": "R25BK01157941",
-      "registered_at": "2026-01-27 10:18",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01293844&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": "연구·교육·행사"
-    },
-    {
       "contract_no": "R25TA01295354",
       "title": "26~27년 지능형 해상교통정보시스템 운영 및 유지관리",
       "org": "해양수산부",
@@ -38597,35 +38894,6 @@
       "bid_no": null,
       "registered_at": "2025-12-22 22:27",
       "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01170364&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": null
-    },
-    {
-      "contract_no": "R25TA01180244",
-      "title": "2026년 서울로봇인공지능과학관 청사 경비용역",
-      "org": "서울특별시 서울시립과학관",
-      "contract_org": "서울특별시 서울시립과학관",
-      "signed_date": "2025-12-22",
-      "period_text": "금차 365일, 총차 365일",
-      "end_date": "2026-12-31",
-      "amount_eok": 1.7509,
-      "long_term": "신규",
-      "method": "제한경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "주식회사 한결이앤씨",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "1248744533"
-        }
-      ],
-      "bid_no": "R25BK01159780",
-      "registered_at": "2026-01-27 10:17",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R25TA01180244&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
       "scope": "AI SW 확대",
       "fields": [
         "AI 일반"
