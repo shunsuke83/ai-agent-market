@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T08:31:59Z",
+  "generated_at": "2026-12-18T08:19:30Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -37203,6 +37203,69 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01907300": {
+      "bid_no": "R26BK01907300",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907300&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00289957&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00289957&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00289957&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-18T08:17:49Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2027년 지능형 해안경계시스템 유지보수 사업 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00289957&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "재공고서_국가_제한_국내_유지관리_1468+0036_20억미만_공동이행_하도급사전승인_발표_기술지원협약.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907300&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 365일",
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 60116,
+      "summary": {
+        "overview": "본 사업은 제주특별자치도경찰청 지능형 해안경계시스템의 24시간 365일 무중단 운용 및 최적 성능 유지를 목적으로 진행됩니다. 감시·감지·통제 및 모니터링 시스템의 제반 하드웨어와 소프트웨어 일체에 대한 정기점검, 긴급정비, 장애 복구 및 부품 교체 등의 유지보수 용역을 수행합니다.",
+        "evaluation": "기술능력평가 90%(정량 20%, 정성 70%)와 가격평가 10%를 합산하여 고득점 순으로 협상을 진행하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "격월 정기점검 및 긴급정비 수행",
+          "TOD 등 H/W 부품 교체 및 정비",
+          "통합관제 및 영상저장분배 S/W 관리",
+          "V-PASS 및 AIS 연계시스템 점검",
+          "시스템 운용자 교육 및 비상연락체계 유지",
+          "초소 시설물 도색 및 환경 정비"
+        ],
+        "tech": [
+          "열상관측카메라(TOD)",
+          "지능형 영상분석/딥러닝 서버",
+          "V-PASS/AIS 연계 시스템",
+          "IP WALL 컨트롤러",
+          "L2/L3/L4 스위치 및 방화벽",
+          "GIS 및 RDBMS S/W"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 등록 업체",
+          "직접생산확인증명서(정보시스템유지관리서비스) 및 중·소기업/소상공인확인서 소지자",
+          "사업금액 20억원 미만으로 대기업 및 상호출자제한기업집단 참여 불가",
+          "상주 인력 3인 이상(특급기술자 1명, 중급 이상 2명) 구성 필요"
+        ],
+        "cautions": [
+          "공동수급(공동이행방식)은 대표사 포함 5인 이하, 구성원별 최소 지분율 10% 이상으로 구성 가능",
+          "하도급 시 사전 승인이 필수이며 전체 사업금액의 50% 초과 금지 및 재하도급 불가",
+          "계약 체결 후 10일 이내 주요 장비 제조사/공급사의 물품공급 및 기술지원확약서 제출 필수",
+          "누출금지 대상 정보 관리 및 외주 용역사업 보안 특약 위반 시 위약금 부과 및 입찰 참가 자격 제한"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01907655": {
       "bid_no": "R26BK01907655",
       "bid_ord": "001",
@@ -37559,6 +37622,198 @@
           "공동수급 및 하도급 전면 불허",
           "개별 부품의 임의 조립 PC 납품 절대 불허 (KC 안전인증 완성품 필수)",
           "계약체결일로부터 8주 이내 납품 완료 필요"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01912045": {
+      "bid_no": "R26BK01912045",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-18T08:18:43Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "공고서[R26BK01912045](국가,협상,고시이상).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912045&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공내역서(Agir Physical AI 서버 인프라)_수정(2026-12-01).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=2"
+        }
+      ],
+      "fields": {
+        "sme_only": true,
+        "subcontract_limit": true
+      },
+      "chars": 23869,
+      "summary": {
+        "overview": "본 사업은 부산대학교 농생명 데이터 허브(MAD Hub)와 연계한 Physical AI 연구 및 교육을 위한 서버 인프라를 구축하는 사업입니다. High-end GPU 서버, DB 서버, 백업 스토리지, 실습용 키트 및 GPU 자원관리·통합 모니터링 솔루션 등을 도입하여 지정장소에 현장 설치 및 시스템을 구축합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 평가하며, 기술능력 평가점수가 배점한도의 85% 이상인 자 중 고득점순으로 협상을 진행합니다.",
+        "tasks": [
+          "AI 학습 및 실습·추론용 GPU 서버 구축",
+          "DB 서버 및 백업 스토리지 구축",
+          "IoT·스마트팜·엣지 AI 실습 키트 도입",
+          "GPU 자원관리 시스템 구축",
+          "통합 모니터링 시스템 도입",
+          "데이터센터 서버랙 및 KVM 스위치 설치"
+        ],
+        "tech": [
+          "GPU 서버 (HBM3e, GDDR7)",
+          "DB 서버",
+          "백업 스토리지 및 FC SAN 스위치",
+          "GPU 자원관리 시스템",
+          "통합 모니터링 시스템",
+          "엣지 AI / IoT / 스마트팜 실습 키트"
+        ],
+        "requirements": [
+          "나라장터에 컴퓨터서버(4321150102) 제조 또는 공급물품 입찰참가 등록 업체",
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "정보통신공사업(업종코드 0036) 등록 업체",
+          "대기업, 중견기업 및 상호출자제한기업집단 소속 SW 사업자 참여 불가"
+        ],
+        "cautions": [
+          "공동수급 및 하도급 불가",
+          "제안서 최종 제출 완료 후 가격입찰서 제출 가능 (어느 하나라도 미제출 시 입찰무효)",
+          "계약 후 60일 이내 납품 완료 (분할납품 불가, 현장설치도)",
+          "정보누출금지대상 사업으로 보안 관련 규정 준수 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01914758": {
+      "bid_no": "R26BK01914758",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-18T08:19:03Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서(천안시 AI기반 화재대응 솔루션 개발 용역) 최종.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(천안시 AI기반 화재대응 솔루션 개발 용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "공고문(천안시 AI기반 화재대응 솔루션 개발 용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914758&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "착수일로부터 5개월",
+        "sme_only": true
+      },
+      "chars": 60137,
+      "summary": {
+        "overview": "천안시 공공기관 지하주차장 3개소를 대상으로 열화상·실화상 CCTV와 AI 기술을 활용하여 실시간 화재징후(연기, 이상열원)를 탐지하는 체계를 구축하는 사업입니다. 초기 화재 대응을 위해 질식소화포 및 하부 살수 기능이 결합된 1인 운용 이동형 화재대응장치를 개발·비치하며, 건물관리자 및 유관기관(소방서, 도시가스사) 간 실시간 상황공유 및 대응 연계 웹/앱 시스템을 통합 구축합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하여 평가하며, 기술평가 점수가 배점한도의 85%(76.5점) 이상인 자를 협상적격자로 선정합니다.",
+        "tasks": [
+          "AI 기반 화재징후 탐지 모델 개발",
+          "열화상 및 실화상 CCTV 구성 및 설치",
+          "이동형 화재대응장치 개발 및 제작",
+          "웹/앱 기반 상황공유 및 유관기관 연계 시스템 구축",
+          "서버·통신·보안장비 인프라 구축",
+          "데이터 표준화 및 품질관리"
+        ],
+        "tech": [
+          "AI 영상분석",
+          "열화상 CCTV",
+          "실화상 CCTV",
+          "RESTful API",
+          "전자정부 표준프레임워크",
+          "WEB/WAS/DB 서버"
+        ],
+        "requirements": [
+          "소프트웨어사업자(패키지SW 개발·공급 또는 컴퓨터관련서비스) 등록",
+          "직접생산확인증명서(패키지소프트웨어 또는 정보시스템개발) 소지",
+          "정보통신공사업 등록",
+          "중소기업확인서 소지 (대기업 및 중견기업 참여 제한)",
+          "부정당업자 제재 결격사유가 없는 자"
+        ],
+        "cautions": [
+          "공동수급(공동이행·분담이행)이 허용되며 협정서 제출 후 내용 변경 불가",
+          "하도급은 사전 승인이 필요하며 전체 SW사업금액의 50% 초과 불가 (재하도급 금지)",
+          "계약 체결 후 30일 이내 이동형 화재대응장치 시제품 시연 필수",
+          "사업 종료 후 3년간의 의무 운영을 고려한 연차별 유지관리계획 및 대가 산정서 제출 필요"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01914825": {
+      "bid_no": "R26BK01914825",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-18T08:18:21Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안서,구매규격서(실증데이터).zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 공고(최종)_협업지능 피지컬AI 제조 실증 데이터 구축 검증 플랫폼.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 38871,
+      "summary": {
+        "overview": "본 사업은 협업지능 피지컬 AI 제조 실증 과정에서 발생하는 다양한 제조데이터를 통합 취득, 저장, 분석, 검증할 수 있는 개방형 데이터 플랫폼을 구축하는 사업입니다. 3D 스캐너, AI 연산 워크스테이션, 데이터 서버 및 디지털트윈 분석 소프트웨어 등 인프라 장비의 공급과 시스템 통합을 수행합니다. 가상과 실제 제조환경 간 Sim-to-Real 및 Real-to-Sim 폐루프 검증 체계를 확보하고 성능검증, 운영 교육, 사후관리를 제공합니다.",
+        "evaluation": "규격·가격동시입찰 방식으로 서면 규격평가 85점 이상 획득자 중 예정가격 이하 최저가격 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "제조 실증 데이터 수집·저장·검증 플랫폼 구축",
+          "3D 스캐너 및 고정밀 IMU/GNSS-INS 공급 및 설치",
+          "AI 연산 워크스테이션 및 데이터 서버·스토리지 구축",
+          "디지털트윈 데이터 생성 및 Sim-to-Real 검증 체계 구성",
+          "FacOS 및 SDF-OCS 표준 연계 어댑터 구현",
+          "시스템 통합, 시운전, 성능검증 및 기술 교육"
+        ],
+        "tech": [
+          "광대역 및 Object 3D 스캐너",
+          "AI GPU/NPU 연산 워크스테이션",
+          "RTK GNSS-INS/IMU",
+          "OPC UA/MQTT/REST/ROS2",
+          "디지털트윈 (Digital Twin)",
+          "AAS (Asset Administration Shell)"
+        ],
+        "requirements": [
+          "공정제어실험장치(6010629901) 제조 물품 등록업체",
+          "공정제어실험장치 직접생산확인증명서 소지자",
+          "중소기업·소상공인 확인서 보유자",
+          "대기업 참여 불가 (소프트웨어 진흥법 제48조 준용)",
+          "단독 이행 (공동수급 불가)"
+        ],
+        "cautions": [
+          "공동계약(공동수급) 및 분할납품 불가",
+          "납품기한은 계약 후 120일 이내이며 무상 하자보증기간은 설치일로부터 1년",
+          "가격입찰서와 규격제안서를 모두 나라장터 전자 제출해야 하며 미제출 시 무효 처리",
+          "면세사업자도 부가가치세를 포함한 금액으로 투찰해야 함 (낙찰 시 VAT 차감 계약)"
         ]
       },
       "model": "gemini-3.6-flash",
