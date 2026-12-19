@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:19:30Z",
+  "generated_at": "2026-12-19T07:59:08Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -37144,6 +37144,70 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01906932": {
+      "bid_no": "R26BK01906932",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906932&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906932&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906932&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-19T07:58:45Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "붙임2. [재공고 제안요청서 Rfp] 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906932&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임1. [재공고문] 전력공급 안정화를 위한 지능형 스마트그리드 구축 마스터플랜 수립.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906932&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임3. 경제혁신 파트너십 프로그램 운영 지침('26.1.2).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906932&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 2027. 8. 31까지",
+        "subcontract_limit": true
+      },
+      "chars": 57008,
+      "summary": {
+        "overview": "카자흐스탄의 전력공급 안정화 및 전력시스템 현대화를 위해 한국의 스마트그리드 구축 경험을 바탕으로 AMI 기반 배전 디지털화 마스터플랜을 수립하는 사업입니다. 법·제도 개선 로드맵 수립, 국내외 AMI 도입사례 분석, MCDM 기반 시범사업 우선 후보지역 추천, 정책실무자 역량강화 연수 및 최종 자문 보고서 발간을 수행합니다.",
+        "evaluation": "기술평가 90점과 가격평가 10점을 합산하여 평가하며, 기술평가 점수가 배점한도의 85%(76.5점) 이상인 자 중 고득점순으로 협상을 진행합니다.",
+        "tasks": [
+          "스마트그리드 도입 정책·제도 분석 및 개선방안 수립",
+          "국내외 AMI 도입사례 분석 및 적용방안 마련",
+          "MCDM 기반 AMI 시범사업 우선 후보지역 검토 및 추천",
+          "정책실무자 역량강화 및 정책 공유 활동 지원",
+          "전력시스템 현대화 스마트그리드 마스터플랜 최종보고서 작성"
+        ],
+        "tech": [
+          "지능형 검침 인프라(AMI)",
+          "스마트그리드",
+          "다기준 의사결정(MCDM)",
+          "변동성 재생에너지(VRE) 연계",
+          "배전·소비자 접점 디지털화"
+        ],
+        "requirements": [
+          "나라장터 학술·연구용역(업종코드 1169) 등록업체",
+          "국가계약법상 부정당업자 및 조세포탈자 등 결격사유가 없는 자",
+          "연구책임자(PI)는 EIPP 전문가 2급 이상 및 대표사 소속 인력 필수",
+          "연구책임자(PI) 및 부문별 책임자(분책)의 영어 원고 작성 및 의사소통 가능 필수",
+          "연구 수행 시 현지전문가 활용 필수"
+        ],
+        "cautions": [
+          "과업의 제3자 하도급 엄격 금지",
+          "공동수급은 공동이행방식으로 대표사 포함 최대 3개사까지 허용",
+          "가격입찰은 나라장터 전자제출이며 기술제안서 등은 마감 전날까지 지정 장소 방문 제출(우편 접수 불가)",
+          "연구자(PI 포함)의 각 용역 사업별 투입률 합계는 50%를 초과할 수 없음"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01907121": {
       "bid_no": "R26BK01907121",
       "bid_ord": "000",
@@ -37690,6 +37754,67 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01914519": {
+      "bid_no": "R26BK01914519",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914519&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914519&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914519&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-19T07:58:20Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서(최종).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914519&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914519&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 45683,
+      "summary": {
+        "overview": "본 사업은 충북대학교의 AI기반 개인 맞춤형 학습지원시스템(CBNU AI-TUTOR)을 고도화하고 대학 차원의 학습분석 기반을 구축하는 사업입니다. 학사정보시스템과 연동하여 대학 전용 플랫폼 및 학습자 전용 모바일 앱, 학습분석 대시보드를 구축하고 AI 기반 맞춤형 학습지원을 제공합니다. 계약일로부터 60일 이내 구축을 완료해야 하며, 서비스 사용 및 운영·유지관리 기간은 2028년 8월 31일까지입니다.",
+        "evaluation": "기술능력평가 90점(정성 70점, 정량 20점)과 입찰가격평가 10점을 합산하며, 기술능력평가 배점한도의 85% 이상인 자를 대상으로 우선협상대상자를 선정하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "대학 전용 플랫폼 구축 및 학사 연동",
+          "학습분석 통합 대시보드 구축 및 데이터 추출",
+          "학습자 전용 모바일 앱 개발",
+          "AI 기반 맞춤형 학습지원 및 서술형 채점·피드백",
+          "충북대학교 핵심역량 진단 및 보완학습 연계",
+          "학습 콘텐츠 제작·납품 및 CMS·CDN 서비스 제공"
+        ],
+        "tech": [
+          "생성형 AI API",
+          "클라우드(SaaS)",
+          "CMS",
+          "CDN",
+          "iOS/Android 모바일 앱",
+          "SSO 연동"
+        ],
+        "requirements": [
+          "소프트웨어사업자(디지털콘텐츠개발서비스사업 1469 및 컴퓨터관련서비스사업 1468 모두 등록)",
+          "중소기업 또는 소상공인 확인서 소지업체(대기업 및 중견기업 참여 제한)",
+          "CSAP SaaS 표준 등급 보유 또는 2027년 내 취득 계획 제시 가능 자",
+          "부정당업자 입찰참가자격 제한을 받지 않은 자"
+        ],
+        "cautions": [
+          "공동수급(공동이행방식) 및 하도급 불가(단, 외부 전문가 콘텐츠 검토 및 제3자 이용권 확보는 제외)",
+          "계약일로부터 60일 이내 구축을 완료해야 하는 단기 일정 사업임",
+          "학습자의 답안 및 질문 등 학습 기록의 외부 AI 모델 학습 이용을 엄격히 금지함",
+          "구축완료일부터 2028년 8월 31일까지 시스템의 안정적 운영·유지관리를 제공하여야 하며 제반 비용은 사업금액에 포함됨"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01914758": {
       "bid_no": "R26BK01914758",
       "bid_ord": "000",
@@ -37814,6 +37939,129 @@
           "납품기한은 계약 후 120일 이내이며 무상 하자보증기간은 설치일로부터 1년",
           "가격입찰서와 규격제안서를 모두 나라장터 전자 제출해야 하며 미제출 시 무효 처리",
           "면세사업자도 부가가치세를 포함한 금액으로 투찰해야 함 (낙찰 시 VAT 차감 계약)"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01915135": {
+      "bid_no": "R26BK01915135",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-19T07:57:28Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안서,구매규격서(실증데이터).zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 공고(최종)_협업지능 피지컬AI 제조 실증 데이터 구축 검증 플랫폼.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 38341,
+      "summary": {
+        "overview": "본 사업은 협업지능 피지컬 AI 제조 실증 과정에서 발생되는 공간·설비·로봇·센서·AI·공정 데이터를 통합 수집·저장·분석·검증하는 인프라를 구축하는 사업입니다. 가상 및 실제 제조환경 사이의 Sim-to-Real/Real-to-Sim 폐루프 검증 체계를 마련하고, GPU/NPU 성능 비교 및 FacOS 등 상위 시스템과의 표준 연동 인터페이스를 확보하는 것을 목적으로 합니다.",
+        "evaluation": "규격·가격동시입찰(제한경쟁) 방식으로 서면 규격평가 점수 85점 이상인 규격적격자 중 예정가격 이하 최저가격 입찰자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "광대역 및 오브젝트 3D 스캐너 기반 형상 데이터 취득",
+          "제조데이터 수집 Gateway 및 분산 저장·관리 서버 구축",
+          "Digital Twin 데이터 생성·분석 및 폐루프 검증 환경 구성",
+          "제조데이터 통합관리·검증 시스템 및 품질 Dashboard 개발",
+          "FacOS 및 SDF-OCS 표준 연계 Adapter 개발",
+          "NPU/GPU 연계 성능검증 System 및 고속 네트워크 구축"
+        ],
+        "tech": [
+          "3D Scanner",
+          "Professional GPU Workstation",
+          "Edge NPU System",
+          "RTK GNSS-INS / IMU",
+          "OPC UA / MQTT / ROS2",
+          "Digital Twin / Time-Series DB"
+        ],
+        "requirements": [
+          "공정제어실험장치(6010629901) 제조 물품 입찰참가 등록업체",
+          "공정제어실험장치 직접생산확인증명서 소지업체",
+          "중·소기업·소상공인 확인서를 보유한 중소기업자",
+          "국가계약법 시행령 제12조 및 동법 시행규칙 제14조 자격 보유자",
+          "조세포탈 등으로 유죄판결 확정 후 2년 미경과자 입찰 불가"
+        ],
+        "cautions": [
+          "공동계약(공동이행방식) 및 분할납품 불가",
+          "가격입찰서와 규격제안서를 동시 제출해야 하며 하나라도 미제출 시 무효 처리",
+          "설치 완료 및 검수 후 1년 이상 무상 하자보수 의무",
+          "계약 후 120일 이내 납품 및 설치, 시운전, 교육 완료 필요"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01915155": {
+      "bid_no": "R26BK01915155",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-19T07:57:50Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(과업내용서)2027~2028년 제안요청서_AI민원상담시스템 유지관리 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "01 지방자치단체 입찰 및 계약 집행기준(제371호.2026.7.1.).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "2027.01.01.~2028.12.31. (2년, 장기계속계약)",
+        "subcontract_limit": true
+      },
+      "chars": 60110,
+      "summary": {
+        "overview": "본 사업은 서울특별시 서울아리수본부의 AI 민원상담 systems(챗봇, 상담도우미, 민원통계분석) 및 디지털ARS 시스템의 안정적 운영과 유지관리를 목적으로 합니다. 2027년부터 2028년까지 2년간 시스템 장애 예방, H/W 및 상용 S/W 점검, 챗봇 대화 모델 보강, STT 성능 개선 튜닝 및 기능 추가 등의 과업을 수행합니다.",
+        "evaluation": "제한경쟁입찰을 통한 협상에 의한 계약 방식으로, 기술능력평가와 가격평가를 거쳐 우선협상대상자를 선정하고 협상을 집행합니다.",
+        "tasks": [
+          "AI 민원상담 및 디지털ARS 유지관리",
+          "챗봇 질의답변 대화모델 보강",
+          "상담도우미 STT 성능개선 튜닝",
+          "민원통계분석 및 디지털ARS 기능 개선",
+          "정기·수시·특별 예방점검 및 장애 대응",
+          "연계시스템 기능 유지 및 데이터 현행화"
+        ],
+        "tech": [
+          "STT 솔루션",
+          "AI 대화엔진(챗봇)",
+          "GPU 서버",
+          "Linux (Redhat/CentOS)",
+          "디지털ARS",
+          "WEB/WAS (WebtoB/JEUS)"
+        ],
+        "requirements": [
+          "주사업자 소속 중급 이상 기술자를 사업수행책임자(PM)로 선정",
+          "본부 정보시스템 운영실 점검 및 기술지원을 위한 인력 1명 구성",
+          "용역업체 정보보호 준수사항 및 외주 용역사업 보안특약 이행",
+          "전문 기술자 중심의 전담 유지관리 사업수행 조직 구성"
+        ],
+        "cautions": [
+          "회계연도 시작 전 계약으로 확정 예산 변동 시 계약금액이 조정될 수 있음",
+          "하도급 시 사전 승인이 필요하며 하도급 비율은 50%를 초과할 수 없음",
+          "누출금지 대상 정보 유출 시 부정당업자 제재 및 보안위약금이 부과됨",
+          "장애 통보 후 2시간 이내 현장 도착 및 복구 기준 시간을 준수해야 함"
         ]
       },
       "model": "gemini-3.6-flash",

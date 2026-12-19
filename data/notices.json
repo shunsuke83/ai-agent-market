@@ -1,12 +1,595 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:17:46Z",
+  "generated_at": "2026-12-19T07:57:26Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-12-15",
-    "until": "2026-12-18"
+    "since": "2026-12-16",
+    "until": "2026-12-19"
   },
   "notices": [
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915546",
+      "bid_ord": "000",
+      "notice_date": "2026-12-19",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 11:00",
+      "close_at": "2026-12-28 10:00",
+      "close_date": "2026-12-28",
+      "org": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 데스크톱 컴퓨터",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.6146,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.6146,
+      "presmpt_eok": 0.5587,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915546&bidPbancOrd=000",
+      "award_method": "적격심사제-추정가격 고시금액 미만",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01909601",
+      "prespec_no": "R26BD00314956",
+      "plan_no": "R26DD20972373",
+      "notice_files": [
+        {
+          "name": "3. 구매규격서_데스크탑_정종욱.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915546&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 구매규격서_워크스테이션_김순태.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915546&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 구매규격서_회의용컴퓨터_김순태.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915546&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서(데스크톱컴퓨터 수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915546&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서(데스크톱컴퓨터 수정).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915546&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915540",
+      "bid_ord": "000",
+      "notice_date": "2026-12-19",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 11:00",
+      "close_at": "2026-12-28 10:00",
+      "close_date": "2026-12-28",
+      "org": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 노트북컴퓨터",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.9061,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.9061,
+      "presmpt_eok": 0.8237,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915540&bidPbancOrd=000",
+      "award_method": "적격심사제-추정가격이 고시금액 미만인 물품 제조 또는 구매입찰",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01903574",
+      "prespec_no": "R26BD00315077",
+      "plan_no": "R26DD20972368",
+      "notice_files": [
+        {
+          "name": "1. 구매규격서_개발용고성능노트북_김순태.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 구매규격서_고성능 AI 휴대용 컴퓨터 (노트북)_김순태.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 구매규격서_초경량 대화면 AI 휴대용 컴퓨터 (노트북)_김순태.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "4. 구매규격서_맥북_노현민.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "5. 구매규격서_노트북_정종욱.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        },
+        {
+          "name": "6. 구매규격서_랩탑_정희원.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
+        },
+        {
+          "name": "7. 연구용 노트북_구매규격서 김태진.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서(노트북컴퓨터 수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서(노트북컴퓨터 수정).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915540&bidPbancOrd=000&fileType=&fileSeq=9&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915536",
+      "bid_ord": "000",
+      "notice_date": "2026-12-19",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 11:00",
+      "close_at": "2026-12-28 10:00",
+      "close_date": "2026-12-28",
+      "org": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 고성능 GPU 그래픽카드",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "budget_eok": 0.88,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.88,
+      "presmpt_eok": 0.8,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915536&bidPbancOrd=000",
+      "award_method": "적격심사제-추정가격이 고시금액 미만인 물품 제조 또는 구매입찰",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01903430",
+      "prespec_no": "R26BD00314962",
+      "plan_no": "R26DD20972361",
+      "notice_files": [
+        {
+          "name": "3. 구매규격서_GPU 김성찬.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915536&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서(GPU 수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915536&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 구매규격서_GPU_노현민.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915536&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 구매규격서_GPU_정종욱.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915536&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서(GPU 수정).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915536&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01909601",
+      "bid_ord": "001",
+      "notice_date": "2026-12-19",
+      "open_date": "2026-12-22",
+      "open_at": "2026-12-22 12:00",
+      "close_at": "2026-12-22 11:00",
+      "close_date": "2026-12-22",
+      "org": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 데스크톱 컴퓨터",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.6146,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.6146,
+      "presmpt_eok": 0.5587,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01909601&bidPbancOrd=001",
+      "award_method": "적격심사제-추정가격 고시금액 미만",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00314956",
+      "plan_no": "R26DD20972373",
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01903574",
+      "bid_ord": "001",
+      "notice_date": "2026-12-19",
+      "open_date": "2026-12-21",
+      "open_at": "2026-12-21 11:00",
+      "close_at": "2026-12-21 10:00",
+      "close_date": "2026-12-21",
+      "org": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 노트북컴퓨터",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.9061,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.9061,
+      "presmpt_eok": 0.8237,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903574&bidPbancOrd=001",
+      "award_method": "적격심사제-추정가격이 고시금액 미만인 물품 제조 또는 구매입찰",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00315077",
+      "plan_no": "R26DD20972368",
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01903430",
+      "bid_ord": "001",
+      "notice_date": "2026-12-19",
+      "open_date": "2026-12-21",
+      "open_at": "2026-12-21 11:00",
+      "close_at": "2026-12-21 10:00",
+      "close_date": "2026-12-21",
+      "org": "전북대학교 산학협력단",
+      "title": "피지컬AI 연구용 고성능 GPU 그래픽카드",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "budget_eok": 0.88,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.88,
+      "presmpt_eok": 0.8,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01903430&bidPbancOrd=001",
+      "award_method": "적격심사제-추정가격이 고시금액 미만인 물품 제조 또는 구매입찰",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00314962",
+      "plan_no": "R26DD20972361",
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915231",
+      "bid_ord": "000",
+      "notice_date": "2026-12-18",
+      "open_date": "2026-12-30",
+      "open_at": "2026-12-30 11:00",
+      "close_at": "2026-12-30 10:00",
+      "close_date": "2026-12-30",
+      "org": "한국천문연구원",
+      "title": "AI 모델 경량화 시스템 프로토타입 소프트웨어 개발 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 0.6498,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.6498,
+      "presmpt_eok": 0.5907,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915231&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00311431",
+      "plan_no": "R26DD20958102",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고서(한국천문연구원 제2026-0108호).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915231&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서(한국천문연구원 제2026-0108호).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915231&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915155",
+      "bid_ord": "000",
+      "notice_date": "2026-12-18",
+      "open_date": "2026-12-21",
+      "open_at": "2026-12-21 13:00",
+      "close_at": "2026-12-21 12:00",
+      "close_date": "2026-12-21",
+      "org": "서울특별시 서울아리수본부",
+      "title": "2027~2028년 AI 민원상담시스템 유지관리 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "budget_eok": 7.364,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 7.364,
+      "presmpt_eok": 6.6945,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915155&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00285841",
+      "plan_no": null,
+      "notice_files": [
+        {
+          "name": "01 지방자치단체 입찰 및 계약 집행기준(제371호.2026.7.1.).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "06 서울특별시 용역계약 특수조건(서울특별시예규)(제746호)(20261001).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "05 계약 일반조건(입찰 및 계약집행기준 제9장).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(과업내용서)2027~2028년 제안요청서_AI민원상담시스템 유지관리 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915155&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915147",
+      "bid_ord": "000",
+      "notice_date": "2026-12-18",
+      "open_date": "2026-12-24",
+      "open_at": "2026-12-24 11:00",
+      "close_at": "2026-12-24 10:00",
+      "close_date": "2026-12-24",
+      "org": "강원특별자치도 정선군",
+      "title": "2027년 행정업무지원 AI(인공지능) 시스템 유지관리 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "budget_eok": 0.333,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.333,
+      "presmpt_eok": 0.3027,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915147&bidPbancOrd=000",
+      "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20978061",
+      "notice_files": [
+        {
+          "name": "용역 수의견적 제출 안내 공고문(행정업무지원 AI 시스템 유지관리 용역).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915147&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서_행정업무지원 AI시스템 유지관리 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915147&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "기술지원협약서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915147&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "용역 수의견적 제출 안내 공고문(행정업무지원 AI 시스템 유지관리 용역).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915147&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915135",
+      "bid_ord": "000",
+      "notice_date": "2026-12-18",
+      "open_date": "2026-12-24",
+      "open_at": "2026-12-24 15:00",
+      "close_at": "2026-12-24 14:00",
+      "close_date": "2026-12-24",
+      "org": "전북대학교 산학협력단",
+      "title": "[재공고]협업지능 Physical AI 제조 실증 데이터구축·검증플랫폼 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 17.0,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 17.0,
+      "presmpt_eok": 15.4545,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915135&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01914825",
+      "prespec_no": "R26BD00310743",
+      "plan_no": "R26DD20961474",
+      "notice_files": [
+        {
+          "name": "1. 공고(최종)_협업지능 피지컬AI 제조 실증 데이터 구축 검증 플랫폼.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 공고(최종)_협업지능 피지컬AI 제조 실증 데이터 구축 검증 플랫폼.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "제안서,구매규격서(실증데이터).zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01915079",
+      "bid_ord": "000",
+      "notice_date": "2026-12-18",
+      "open_date": "2026-12-21",
+      "open_at": "2026-12-21 13:00",
+      "close_at": "2026-12-21 12:00",
+      "close_date": "2026-12-21",
+      "org": "연세대학교 미래캠퍼스",
+      "title": "[앵커사업] 의료 인공지능 연구를 위한 출처 기반 합성 전자의무기록 데이터 구축 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측",
+        "의료·바이오 AI"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 0.12,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.12,
+      "presmpt_eok": 0.1091,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01915079&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20978033",
+      "notice_files": [
+        {
+          "name": "용역 수의(소액)계약 전자시담 안내 공고서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "용역 수의(소액)계약 전자시담 안내 공고서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임1. 수의계약 배제사유 해당없음 각서(서식).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임2. 과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임3. (계약예규) 용역계약일반조건(기획재정부계약예규).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임4. 협력체 등록방법 안내문(낙찰업체 해당,전자세금계산서 역발행, 우리은행 계좌 필).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임5. 서약서(서식).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915079&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=03"
+        }
+      ]
+    },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01915043",
@@ -112,6 +695,44 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
       ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01914825",
+      "bid_ord": "001",
+      "notice_date": "2026-12-18",
+      "open_date": "2026-12-24",
+      "open_at": "2026-12-24 15:00",
+      "close_at": "2026-12-24 14:00",
+      "close_date": "2026-12-24",
+      "org": "전북대학교 산학협력단",
+      "title": "[재공고]협업지능 Physical AI 제조 실증 데이터구축·검증플랫폼 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 17.0,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 17.0,
+      "presmpt_eok": 15.4545,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01914825&bidPbancOrd=001",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01883806",
+      "prespec_no": "R26BD00310743",
+      "plan_no": "R26DD20961474",
+      "notice_files": []
     },
     {
       "source": "g2b_api",
@@ -14211,7 +14832,13 @@
           "name": "22.구매규격서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01894384&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "아이티마야",
+      "bid_count": 2,
+      "award_amount_eok": 0.264,
+      "win_rate_pct": 94.593,
+      "status": "낙찰",
+      "award_to_budget_pct": 93.8
     },
     {
       "source": "g2b_api",
@@ -48657,7 +49284,13 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848250&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-12-07"
+      "award_lookup_at": "2026-12-07",
+      "winner": "뉴로메카(Neuromeka)",
+      "bid_count": 3,
+      "award_amount_eok": 5.5031,
+      "win_rate_pct": 86.658,
+      "status": "낙찰",
+      "award_to_budget_pct": 87.0
     },
     {
       "source": "g2b_api",
@@ -59358,7 +59991,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01837421&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-12-08"
+      "award_lookup_at": "2026-12-08",
+      "winner": "딜라잇비",
+      "bid_count": 3,
+      "award_amount_eok": 0.995,
+      "status": "낙찰",
+      "award_to_budget_pct": 99.5
     },
     {
       "source": "g2b_api",
@@ -184860,20 +185498,20 @@
     }
   ],
   "stats": {
-    "raw": 180,
-    "classified": 170,
-    "stored": 3073,
-    "band": 582,
-    "with_winner": 1157,
+    "raw": 140,
+    "classified": 134,
+    "stored": 3085,
+    "band": 584,
+    "with_winner": 1160,
     "awards": {
-      "fetched": 4554,
-      "updated": 25
+      "fetched": 3678,
+      "updated": 3
     },
     "scope": {
       "생성형·Agent": 276,
-      "AI SW 확대": 2797
+      "AI SW 확대": 2809
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-18T08:17:46Z"
+  "reclassified_at": "2026-12-19T07:57:26Z"
 }

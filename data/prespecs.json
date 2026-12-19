@@ -1,11 +1,75 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:12:08Z",
+  "generated_at": "2026-12-19T07:52:04Z",
   "range": {
-    "since": "2026-12-15",
-    "until": "2026-12-18"
+    "since": "2026-12-16",
+    "until": "2026-12-19"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00317981",
+      "title": "미래인재센터 AI Agent 비교과 프로그램 용역",
+      "org": "충남대학교 산학협력단",
+      "order_org": "충남대학교 산학협력단",
+      "registered_at": "2026-12-19 11:42",
+      "registered_date": "2026-12-19",
+      "opinion_close_at": "2026-12-23 23:59",
+      "asign_budget_eok": 0.6,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 에이전트"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317981&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00317934",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "org": "중앙대학교 산학협력단",
+      "order_org": "중앙대학교 산학협력단",
+      "registered_at": "2026-12-18 18:12",
+      "registered_date": "2026-12-18",
+      "opinion_close_at": "2026-12-23 23:59",
+      "asign_budget_eok": 0.302,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "구독·라이선스",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317934&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00317894",
+      "title": "씨엠케이로지스틱스(주) AI카메라 및 관제시스템, 스마트 게이트 구축 및 최적화 용역",
+      "org": "씨엠케이로지스틱스 주식회사",
+      "order_org": "씨엠케이로지스틱스 주식회사",
+      "registered_at": "2026-12-18 17:13",
+      "registered_date": "2026-12-18",
+      "opinion_close_at": "2026-12-23 23:59",
+      "asign_budget_eok": 2.288,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00317882",
       "title": "2027년 직업훈련 AI 심사평가시스템 통합 운영관리 용역사업",
