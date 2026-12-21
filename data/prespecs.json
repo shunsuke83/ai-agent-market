@@ -1,11 +1,123 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T07:52:04Z",
+  "generated_at": "2026-12-21T08:52:53Z",
   "range": {
-    "since": "2026-12-16",
-    "until": "2026-12-19"
+    "since": "2026-12-07",
+    "until": "2026-12-21"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00318307",
+      "title": "씨엠케이로지스틱스(주) AI카메라 및 관제시스템, 스마트 게이트 구축 및 최적화 용역",
+      "org": "씨엠케이로지스틱스 주식회사",
+      "order_org": "씨엠케이로지스틱스 주식회사",
+      "registered_at": "2026-12-21 16:26",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2026-12-24 16:27",
+      "asign_budget_eok": 2.288,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318307&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318307&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00318229",
+      "title": "온통대전 AI 시민생활경제플랫폼 구축 정보화전략계획(ISP) 용역",
+      "org": "대전광역시",
+      "order_org": "대전광역시",
+      "registered_at": "2026-12-21 14:54",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2026-12-26 23:59",
+      "asign_budget_eok": 1.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318229&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00318030",
+      "title": "2027년 김제시 지능형교통시스템(ITS) 유지보수 용역",
+      "org": "전북특별자치도 김제시",
+      "order_org": "전북특별자치도 김제시",
+      "registered_at": "2026-12-21 06:56",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2026-12-24 18:00",
+      "asign_budget_eok": 3.3,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318030&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318030&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318028",
+      "title": "2027년 인공지능 개발플랫폼 시스템 유지보수 용역",
+      "org": "재단법인충북테크노파크",
+      "order_org": "조달청",
+      "registered_at": "2026-12-21 00:02",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2026-12-26 23:59",
+      "asign_budget_eok": 2.7616,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318028&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00318019",
+      "title": "AI를 활용한 정부업무평가 구축 ISP 수립",
+      "org": "국무조정실",
+      "order_org": "국무조정실",
+      "registered_at": "2026-12-20 17:15",
+      "registered_date": "2026-12-20",
+      "opinion_close_at": "2026-12-25 23:59",
+      "asign_budget_eok": 1.0,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318019&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00317981",
       "title": "미래인재센터 AI Agent 비교과 프로그램 용역",
@@ -57,7 +169,7 @@
       "order_org": "씨엠케이로지스틱스 주식회사",
       "registered_at": "2026-12-18 17:13",
       "registered_date": "2026-12-18",
-      "opinion_close_at": "2026-12-23 23:59",
+      "opinion_close_at": "2026-12-21 17:17",
       "asign_budget_eok": 2.288,
       "scope": "AI SW 확대",
       "fields": [
@@ -65,10 +177,13 @@
       ],
       "nature": "시스템 구축·고도화",
       "bid_nos": [],
-      "spec_files": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317894&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317894&fileType=BFDTL&fileSeq=2"
+      ],
       "biz": "servc",
       "biz_div": "일반용역",
-      "sw_biz": false
+      "sw_biz": true
     },
     {
       "prespec_no": "R26BD00317882",
@@ -607,7 +722,9 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01917899"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316399&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316399&fileType=BFDTL&fileSeq=2"
@@ -630,7 +747,9 @@
         "AI 에이전트"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01916879"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316324&fileType=BFDTL&fileSeq=1"
       ],
@@ -792,7 +911,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01910859"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315899&fileType=BFDTL&fileSeq=1"
       ],
@@ -830,14 +951,16 @@
       "order_org": "제주대학교 디지털정보처",
       "registered_at": "2026-12-11 16:45",
       "registered_date": "2026-12-11",
-      "opinion_close_at": "2026-12-16 23:59",
+      "opinion_close_at": "2026-12-14 23:59",
       "asign_budget_eok": 12.3,
       "scope": "AI SW 확대",
       "fields": [
         "AI 인프라"
       ],
       "nature": "인프라",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01907121"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315331&fileType=BFDTL&fileSeq=1"
       ],
@@ -859,7 +982,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01904278"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315328&fileType=BFDTL&fileSeq=1"
       ],
@@ -881,7 +1006,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01913846"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315272&fileType=BFDTL&fileSeq=1"
       ],
@@ -903,7 +1030,9 @@
         "AI 인프라"
       ],
       "nature": "인프라",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01911373"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315239&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00315239&fileType=BFDTL&fileSeq=2"
@@ -948,7 +1077,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01914386"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314988&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314988&fileType=BFDTL&fileSeq=2"
@@ -993,7 +1124,10 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01908008",
+        "R26BK01906949"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314785&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314785&fileType=BFDTL&fileSeq=2",
@@ -1040,7 +1174,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01910788"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314739&fileType=BFDTL&fileSeq=1"
       ],
@@ -1062,7 +1198,9 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01909260"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314737&fileType=BFDTL&fileSeq=1"
       ],
@@ -1151,7 +1289,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01904907"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314591&fileType=BFDTL&fileSeq=1"
       ],
@@ -1173,7 +1313,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01908910"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314575&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314575&fileType=BFDTL&fileSeq=2",
@@ -1197,7 +1339,9 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01906038"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314529&fileType=BFDTL&fileSeq=1"
       ],
@@ -1219,7 +1363,9 @@
         "의료·바이오 AI"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01901586"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314472&fileType=BFDTL&fileSeq=2"
       ],
@@ -1241,7 +1387,9 @@
         "AX·전략"
       ],
       "nature": "ISP·전략",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01895954"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314445&fileType=BFDTL&fileSeq=1"
       ],
@@ -1263,7 +1411,9 @@
         "AX·전략"
       ],
       "nature": "ISP·전략",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01909315"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314434&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314434&fileType=BFDTL&fileSeq=2",
@@ -1287,7 +1437,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01909848"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313784&fileType=BFDTL&fileSeq=1"
       ],
@@ -1309,7 +1461,10 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01911342",
+        "R26BK01911481"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314378&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314378&fileType=BFDTL&fileSeq=2"
@@ -1332,7 +1487,9 @@
         "생성형·LLM"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01899999"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314349&fileType=BFDTL&fileSeq=1"
       ],
@@ -1354,7 +1511,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01906383"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314208&fileType=BFDTL&fileSeq=1"
       ],
@@ -1376,7 +1535,9 @@
         "AX·전략"
       ],
       "nature": "ISP·전략",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01910577"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314155&fileType=BFDTL&fileSeq=1"
       ],
@@ -1398,7 +1559,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01912045"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=2",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314126&fileType=BFDTL&fileSeq=3",
@@ -1422,7 +1585,9 @@
         "AI 일반"
       ],
       "nature": "연구·교육·행사",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01910004"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00314051&fileType=BFDTL&fileSeq=1"
       ],
@@ -1488,7 +1653,10 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01906809",
+        "R26BK01907010"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313878&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313878&fileType=BFDTL&fileSeq=2",
@@ -1554,7 +1722,10 @@
         "생성형·LLM"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01901678",
+        "R26BK01901791"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313452&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313452&fileType=BFDTL&fileSeq=2"
@@ -1577,7 +1748,9 @@
         "AI 일반"
       ],
       "nature": "연구·교육·행사",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01902064"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313369&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313369&fileType=BFDTL&fileSeq=2"
@@ -1600,7 +1773,9 @@
         "AX·전략"
       ],
       "nature": "ISP·전략",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01904251"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312712&fileType=BFDTL&fileSeq=1"
       ],
@@ -1670,7 +1845,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01901820"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313021&fileType=BFDTL&fileSeq=1",
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00313021&fileType=BFDTL&fileSeq=2",
@@ -1790,7 +1967,9 @@
         "AI 일반"
       ],
       "nature": null,
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01900834"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312822&fileType=BFDTL&fileSeq=1"
       ],
@@ -1813,6 +1992,7 @@
       ],
       "nature": "시스템 구축·고도화",
       "bid_nos": [
+        "R26BK01914379",
         "R26BK01885223"
       ],
       "spec_files": [
@@ -1837,7 +2017,9 @@
         "AX·전략"
       ],
       "nature": "ISP·전략",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01904821"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312581&fileType=BFDTL&fileSeq=1"
       ],
@@ -1907,7 +2089,9 @@
         "AI 일반"
       ],
       "nature": "시스템 구축·고도화",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01900987"
+      ],
       "spec_files": [],
       "biz": "servc",
       "biz_div": "일반용역",
