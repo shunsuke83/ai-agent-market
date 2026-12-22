@@ -1,11 +1,240 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T08:52:53Z",
+  "generated_at": "2026-12-22T08:51:20Z",
   "range": {
-    "since": "2026-12-07",
-    "until": "2026-12-21"
+    "since": "2026-12-19",
+    "until": "2026-12-22"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00318825",
+      "title": "AI 스마트테이블 시범사업",
+      "org": "(주)강원랜드",
+      "order_org": "(주)강원랜드",
+      "registered_at": "2026-12-22 16:50",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 4.9599,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318825&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00318718",
+      "title": "UniAll-AI 모듈 구축 및 기능 개선",
+      "org": "한국연구재단",
+      "order_org": "한국연구재단",
+      "registered_at": "2026-12-22 16:20",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-27 23:59",
+      "asign_budget_eok": 1.3,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318718&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318782",
+      "title": "재직자 AI교육 플랫폼 리뉴얼 및 운영유지보수",
+      "org": "대한상공회의소",
+      "order_org": "대한상공회의소",
+      "registered_at": "2026-12-22 16:01",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-27 23:59",
+      "asign_budget_eok": 0.632,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318782&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318604",
+      "title": "2026 GNI AI NEXUS 프로그램 운영 용역",
+      "org": "경상국립대학교",
+      "order_org": "경상국립대학교",
+      "registered_at": "2026-12-22 11:24",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-25 23:59",
+      "asign_budget_eok": 1.82,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318604&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318604&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318604&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318602",
+      "title": "전북대학교 AI 기반 기초학력 학습 시스템",
+      "org": "전북대학교",
+      "order_org": "전북대학교",
+      "registered_at": "2026-12-22 11:22",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-27 23:59",
+      "asign_budget_eok": 0.5,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318602&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00318517",
+      "title": "국립목포대학교 AI 라운지 및 피지컬 AI 체험센터 구축",
+      "org": "목포대학교",
+      "order_org": "목포대학교",
+      "registered_at": "2026-12-22 10:00",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 17.7562,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318509",
+      "title": "2027 안양형 AI 창의융합 미래인재 양성 프로젝트 운영",
+      "org": "재단법인 안양시 인재육성재단",
+      "order_org": "재단법인 안양시 인재육성재단",
+      "registered_at": "2026-12-22 09:41",
+      "registered_date": "2026-12-22",
+      "opinion_close_at": "2026-12-29 23:59",
+      "asign_budget_eok": 1.9895,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318509&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318509&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318509&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00318421",
+      "title": "데이터-AI기반 스마트 진단 시스템 구축 용역(열원격검침시스템 재구축)",
+      "org": "한국지역난방공사",
+      "order_org": "한국지역난방공사",
+      "registered_at": "2026-12-21 20:35",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2026-12-26 23:59",
+      "asign_budget_eok": 24.596,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318421&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318421&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318421&fileType=BFDTL&fileSeq=3",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318421&fileType=BFDTL&fileSeq=4"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318397",
+      "title": "온 디바이스 AI 드론 제작",
+      "org": "주식회사 베이리스",
+      "order_org": "주식회사 베이리스",
+      "registered_at": "2026-12-21 18:44",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 0.3575,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318397&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00318377",
+      "title": "[AI 생성]국제 금융 환율 정보 플랫폼",
+      "org": "조달청",
+      "order_org": "조달청",
+      "registered_at": "2026-12-21 18:06",
+      "registered_date": "2026-12-21",
+      "opinion_close_at": "2027-01-08 23:59",
+      "asign_budget_eok": 5.38,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318377&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318377&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00318307",
       "title": "씨엠케이로지스틱스(주) AI카메라 및 관제시스템, 스마트 게이트 구축 및 최적화 용역",
