@@ -1,11 +1,126 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:51:20Z",
+  "generated_at": "2026-12-23T08:45:58Z",
   "range": {
-    "since": "2026-12-19",
-    "until": "2026-12-22"
+    "since": "2026-12-20",
+    "until": "2026-12-23"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00319390",
+      "title": "「2026년 혁신지원사업」 교양 일본어 교과목 AI 연계 실감형 교수·학습 콘텐츠 개발 용역",
+      "org": "성운대학교 산학협력단",
+      "order_org": "성운대학교 산학협력단",
+      "registered_at": "2026-12-23 16:52",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 1.6,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01922731"
+      ],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00319383",
+      "title": "(재공고)명지대학교 LLM 사용 고도화를 위한 API Gateway 구매",
+      "org": "명지대학교",
+      "order_org": "명지대학교",
+      "registered_at": "2026-12-23 16:45",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 0.44,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01922680"
+      ],
+      "spec_files": [],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00319110",
+      "title": "2026년 동남권(부산) 공유대학 지능형 모빌리티 제조혁신 전문대트랙 콘텐츠 개발",
+      "org": "동의과학대학교 산학협력단",
+      "order_org": "동의과학대학교 산학협력단",
+      "registered_at": "2026-12-23 12:11",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 1.8,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [
+        "R26BK01921621"
+      ],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319110&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319110&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00319073",
+      "title": "씨엠케이로지스틱스(주)_AI 카메라 및 관제시스템, 스마트 게이트 구매",
+      "org": "씨엠케이로지스틱스 주식회사",
+      "order_org": "씨엠케이로지스틱스 주식회사",
+      "registered_at": "2026-12-23 11:10",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-26 11:11",
+      "asign_budget_eok": 2.288,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319073&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319073&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00319053",
+      "title": "고려대학교 AI 선배 및 학생상담 관리시스템 미들웨어 안정화 사업",
+      "org": "고려대학교",
+      "order_org": "고려대학교",
+      "registered_at": "2026-12-23 10:46",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 0.09,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319053&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319053&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00318825",
       "title": "AI 스마트테이블 시범사업",

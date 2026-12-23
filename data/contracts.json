@@ -1,7 +1,170 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:56:40Z",
+  "generated_at": "2026-12-23T08:51:04Z",
   "contracts": [
+    {
+      "contract_no": "R26TA01572259",
+      "title": "GIST 부설 AI영재학교 건설공사(전기) 설계용역",
+      "org": "광주과학기술원",
+      "contract_org": "광주과학기술원",
+      "signed_date": "2026-12-23",
+      "period_text": "금차 300일, 총차 300일",
+      "end_date": "2027-06-30",
+      "amount_eok": 1.0515,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)인우크로스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6788101567"
+        }
+      ],
+      "bid_no": "R26BK01344995",
+      "registered_at": "2026-12-23 17:07",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01572259&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA01557201",
+      "title": "GIST 부설 AI 영재학교 설계용역 설계공모",
+      "org": "광주과학기술원",
+      "contract_org": "광주과학기술원",
+      "signed_date": "2026-12-23",
+      "period_text": "금차 300일, 총차 300일",
+      "end_date": "2028-12-31",
+      "amount_eok": 29.71,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사동남엠이씨",
+          "role": "도급업체",
+          "share": 0.98,
+          "bizno": "2118728268"
+        },
+        {
+          "name": "(주) 해마종합건축사사무소",
+          "role": "주계약업체",
+          "share": 77.74,
+          "bizno": "1208651262"
+        },
+        {
+          "name": "주식회사 하이플랜",
+          "role": "도급업체",
+          "share": 1.85,
+          "bizno": "2208859874"
+        },
+        {
+          "name": "(주)지엔엠건축사사무소",
+          "role": "도급업체",
+          "share": 19.43,
+          "bizno": "2118888550"
+        }
+      ],
+      "bid_no": "R25BK01241416",
+      "registered_at": "2026-12-23 11:11",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01557201&ctrtChgOrd=02&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02598683",
+      "title": "2027년 서울시 생성형 AI 서비스 운영 및 유지관리",
+      "org": "서울특별시",
+      "contract_org": "서울특별시",
+      "signed_date": "2026-12-23",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 2.343,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 클라이온",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6308702251"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-23 17:41",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02598683&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02596047",
+      "title": "AI 기술을 활용한 국내 석회석광산 암반분류 자동화 평가 기술 개발 연구",
+      "org": "한국광해광업공단",
+      "contract_org": "한국광해광업공단",
+      "signed_date": "2026-12-23",
+      "period_text": "금차 334일, 총차 622일",
+      "end_date": "2027-11-30",
+      "amount_eok": 1.47,
+      "long_term": "장기",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "국립한국해양대학교 산학협력단",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6028206349"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-23 14:40",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02596047&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02521138",
+      "title": "농식품 AX 기반 구축을 위한 종합지수 개발·진단 및 미래기술 예측",
+      "org": "농림식품기술기획평가원",
+      "contract_org": "농림식품기술기획평가원",
+      "signed_date": "2026-12-23",
+      "period_text": "금차 191일, 총차 300일",
+      "end_date": "2027-07-10",
+      "amount_eok": 1.14,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "인터젠컨설팅 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1208605720"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-23 10:22",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02521138&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
     {
       "contract_no": "R26TA02027750",
       "title": "AI 기반 항만전문업무 지원체계 구축 용역",
@@ -100,6 +263,41 @@
         "AI 일반"
       ],
       "nature": null
+    },
+    {
+      "contract_no": "R26TA02593820",
+      "title": "2026년 중장년 정책 AI 시스템 도입 사업",
+      "org": "재단법인 서울특별시 50플러스재단",
+      "contract_org": "재단법인 서울특별시 50플러스재단",
+      "signed_date": "2026-12-22",
+      "period_text": "금차 159일, 총차 159일",
+      "end_date": "2027-05-30",
+      "amount_eok": 3.278,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 피씨엔",
+          "role": "주계약업체",
+          "share": 60.0,
+          "bizno": "2158607972"
+        },
+        {
+          "name": "주식회사 올빅뎃",
+          "role": "도급업체",
+          "share": 40.0,
+          "bizno": "6018801455"
+        }
+      ],
+      "bid_no": "R26BK01806913",
+      "registered_at": "2026-12-23 17:21",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02593820&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA02448931",
@@ -478,6 +676,35 @@
         "AI 일반"
       ],
       "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02587021",
+      "title": "시뮬레이션 AI 기반 열공정 합성데이터 생성 파이프라인 기초 설계 및 프로토타입 개발 용역",
+      "org": "한국생산기술연구원",
+      "contract_org": "한국생산기술연구원",
+      "signed_date": "2026-12-21",
+      "period_text": "금차 68일, 총차 68일",
+      "end_date": "2027-02-26",
+      "amount_eok": 1.1155,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 메타아이스퀘어",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4598802611"
+        }
+      ],
+      "bid_no": "R26BK01869356",
+      "registered_at": "2026-12-23 17:43",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02587021&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA02575057",
@@ -33391,35 +33618,6 @@
       "nature": "운영·유지보수"
     },
     {
-      "contract_no": "R26TA01572259",
-      "title": "GIST 부설 AI영재학교 건설공사(전기) 설계용역",
-      "org": "광주과학기술원",
-      "contract_org": "광주과학기술원",
-      "signed_date": "2026-03-05",
-      "period_text": "금차 300일, 총차 300일",
-      "end_date": "2026-12-30",
-      "amount_eok": 1.0515,
-      "long_term": "신규",
-      "method": "제한경쟁",
-      "joint": false,
-      "firms": [
-        {
-          "name": "(주)인우크로스",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "6788101567"
-        }
-      ],
-      "bid_no": "R26BK01344995",
-      "registered_at": "2026-03-05 09:56",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01572259&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": null
-    },
-    {
       "contract_no": "R26TA01554599",
       "title": "안산시 지능형교통체계(ITS) 기본계획 수립 용역(협상에 의한 계약)",
       "org": "경기도 안산시",
@@ -33674,53 +33872,6 @@
         "AX·전략"
       ],
       "nature": "ISP·전략"
-    },
-    {
-      "contract_no": "R26TA01557201",
-      "title": "GIST 부설 AI 영재학교 설계용역 설계공모",
-      "org": "광주과학기술원",
-      "contract_org": "광주과학기술원",
-      "signed_date": "2026-02-27",
-      "period_text": "금차 300일, 총차 300일",
-      "end_date": "2026-12-27",
-      "amount_eok": 29.71,
-      "long_term": "신규",
-      "method": "수의계약",
-      "joint": false,
-      "firms": [
-        {
-          "name": "주식회사동남엠이씨",
-          "role": "도급업체",
-          "share": 0.98,
-          "bizno": "2118728268"
-        },
-        {
-          "name": "(주) 해마종합건축사사무소",
-          "role": "주계약업체",
-          "share": 77.74,
-          "bizno": "1208651262"
-        },
-        {
-          "name": "주식회사 하이플랜",
-          "role": "도급업체",
-          "share": 1.85,
-          "bizno": "2208859874"
-        },
-        {
-          "name": "(주)지엔엠건축사사무소",
-          "role": "도급업체",
-          "share": 19.43,
-          "bizno": "2118888550"
-        }
-      ],
-      "bid_no": "R25BK01241416",
-      "registered_at": "2026-03-03 16:58",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA01557201&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": null
     },
     {
       "contract_no": "R26TA01549395",
