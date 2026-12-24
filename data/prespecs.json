@@ -1,11 +1,77 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T08:45:58Z",
+  "generated_at": "2026-12-24T08:49:25Z",
   "range": {
-    "since": "2026-12-20",
-    "until": "2026-12-23"
+    "since": "2026-12-21",
+    "until": "2026-12-24"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00319768",
+      "title": "(혁신) 신라대학교 AI 기반 미래형 학습플랫폼(LXP) 전환 사업(긴급)",
+      "org": "신라대학교",
+      "order_org": "신라대학교",
+      "registered_at": "2026-12-24 13:42",
+      "registered_date": "2026-12-24",
+      "opinion_close_at": "2026-12-29 23:59",
+      "asign_budget_eok": 6.16,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319768&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00319501",
+      "title": "컨테이너 OCR 시스템 구축",
+      "org": "인제대학교 산학협력단",
+      "order_org": "인제대학교 산학협력단",
+      "registered_at": "2026-12-23 23:11",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 0.4,
+      "scope": "AI SW 확대",
+      "fields": [
+        "음성·언어·문서"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319501&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00319499",
+      "title": "AI · AX기반 무인게이트 및 야드 고도화 컨설팅 용역",
+      "org": "인제대학교 산학협력단",
+      "order_org": "인제대학교 산학협력단",
+      "registered_at": "2026-12-23 22:59",
+      "registered_date": "2026-12-23",
+      "opinion_close_at": "2026-12-28 23:59",
+      "asign_budget_eok": 0.6,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00319499&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00319390",
       "title": "「2026년 혁신지원사업」 교양 일본어 교과목 AI 연계 실감형 교수·학습 콘텐츠 개발 용역",
