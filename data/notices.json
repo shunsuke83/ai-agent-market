@@ -1,12 +1,203 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T08:54:54Z",
+  "generated_at": "2026-12-25T09:04:39Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-12-21",
-    "until": "2026-12-24"
+    "since": "2026-12-22",
+    "until": "2026-12-25"
   },
   "notices": [
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01924869",
+      "bid_ord": "000",
+      "notice_date": "2026-12-25",
+      "open_date": "2026-12-31",
+      "open_at": "2026-12-31 11:00",
+      "close_at": "2026-12-31 10:00",
+      "close_date": "2026-12-31",
+      "org": "주식회사 뉴로다임",
+      "title": "AI 추론용 엣지 서버 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "인프라",
+      "budget_eok": 0.8976,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.8976,
+      "presmpt_eok": 0.816,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924869&bidPbancOrd=000",
+      "award_method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318216",
+      "plan_no": "R26DD20978889",
+      "notice_files": [
+        {
+          "name": "(입찰공고서) AI 추론용 엣지 서버 구매_261225.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "(입찰공고서) AI 추론용 엣지 서버 구매_261225.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "(규격서) AI 추론용 엣지서버_구매 시방서 및 규격서_261225.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01924839",
+      "bid_ord": "001",
+      "notice_date": "2026-12-25",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 15:00",
+      "close_at": "2027-01-04 10:00",
+      "close_date": "2027-01-04",
+      "org": "중앙대학교 산학협력단",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "구독·라이선스",
+      "budget_eok": 0.302,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.302,
+      "presmpt_eok": 0.2746,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=001",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00317934",
+      "plan_no": "R26DD20978168",
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01924838",
+      "bid_ord": "000",
+      "notice_date": "2026-12-25",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 15:00",
+      "close_at": "2027-01-05 10:00",
+      "close_date": "2027-01-05",
+      "org": "중앙대학교 산학협력단",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "구독·라이선스",
+      "budget_eok": 0.302,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.302,
+      "presmpt_eok": 0.2746,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924838&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00317934",
+      "plan_no": "R26DD20978168",
+      "notice_files": [
+        {
+          "name": "1-1. 입찰공고서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924838&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1-2. 과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924838&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1-1. 입찰공고서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924838&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01924839",
+      "bid_ord": "000",
+      "notice_date": "2026-12-24",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 15:00",
+      "close_at": "2027-01-04 10:00",
+      "close_date": "2027-01-04",
+      "org": "중앙대학교 산학협력단",
+      "title": "LMS 기능개선 및  AI 챗봇·튜터 도입, 클라우드·라이선스 제공 용역",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "구독·라이선스",
+      "budget_eok": 0.302,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.302,
+      "presmpt_eok": 0.2746,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924839&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00317934",
+      "plan_no": "R26DD20978168",
+      "notice_files": [
+        {
+          "name": "1-1. 입찰공고서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924839&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1-2. 과업지시서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924839&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1-1. 입찰공고서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924839&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01924662",
@@ -999,6 +1190,49 @@
         {
           "name": "공고서_국가_일반_국내_정보화전략계획_1468_20억미만_공동이행_하도급사전승인_차등점수제_발표.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923073&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01922822",
+      "bid_ord": "000",
+      "notice_date": "2026-12-24",
+      "open_date": "2026-12-31",
+      "open_at": "2026-12-31 13:00",
+      "close_at": "2026-12-31 12:00",
+      "close_date": "2026-12-31",
+      "org": "국립금오공과대학교산학협력단",
+      "title": "2026년 글로벌 AX 교육(INTEL Physical AI on Robot)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.3696,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.3696,
+      "presmpt_eok": 0.336,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01922822&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": null,
+      "notice_files": [
+        {
+          "name": "붙임2. INTEL Physical AI on Robot 교육 과업지시서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922822&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
       ]
     },
@@ -7438,7 +7672,13 @@
           "name": "규격서,규격제안서.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914753&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "아이지",
+      "bid_count": 3,
+      "award_amount_eok": 39.2,
+      "win_rate_pct": 98.091,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.0
     },
     {
       "source": "g2b_api",
@@ -195237,20 +195477,20 @@
     }
   ],
   "stats": {
-    "raw": 132,
-    "classified": 127,
-    "stored": 3213,
+    "raw": 114,
+    "classified": 109,
+    "stored": 3218,
     "band": 593,
-    "with_winner": 1269,
+    "with_winner": 1270,
     "awards": {
-      "fetched": 6021,
-      "updated": 31
+      "fetched": 4817,
+      "updated": 1
     },
     "scope": {
-      "생성형·Agent": 290,
-      "AI SW 확대": 2923
+      "생성형·Agent": 293,
+      "AI SW 확대": 2925
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-24T08:54:54Z"
+  "reclassified_at": "2026-12-25T09:04:38Z"
 }
