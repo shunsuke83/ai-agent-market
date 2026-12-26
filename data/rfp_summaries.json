@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T09:05:55Z",
+  "generated_at": "2026-12-26T08:45:05Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -38197,6 +38197,70 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01915529": {
+      "bid_no": "R26BK01915529",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915529&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306399&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306399&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306399&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-26T08:44:43Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(제안요청서) 2027년 인공지능 기반 통합위험선별 모델 개발.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00306399&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "R26BK01915529_입찰공고서(2027년 인공지능 기반 통합위험선별 모델 개발).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915529&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약 후 ~ 300일",
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 58561,
+      "summary": {
+        "overview": "전자상거래 급증 및 기존 일반수입 모델의 성능 하락에 대응하여 관세국경 단계의 위험 차단을 강화하기 위한 AI 기반 통합위험선별 모델 개발 사업입니다. 전자상거래 전용 AI 모델 신규 개발, 일반수입 AI 모델 고도화, 설명가능한 AI(XAI) 적용, 모니터링 체계 구축 및 GPU 서버 인프라 도입을 추진합니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 차등점수제를 적용하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "전자상거래 전용 AI 선별모델 신규 개발",
+          "일반수입 AI 선별모델 고도화",
+          "설명가능한 AI 기반 선별사유 제공 개발",
+          "AI 선별모델 모니터링 체계 구축",
+          "GPU 서버 및 관련 SW 도입 및 설치",
+          "AI 선별모델 운영 환경 구축 지원"
+        ],
+        "tech": [
+          "GPU 서버",
+          "XAI (설명가능한 AI)",
+          "머신러닝 및 딥러닝 알고리즘",
+          "Enterprise Linux",
+          "전자정부 표준 프레임워크",
+          "서버 보안 및 접근제어 SW"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록 업체",
+          "정보시스템개발서비스 직접생산확인증명서 소지 업체",
+          "중소기업 또는 소상공인 확인서 소지 업체",
+          "대기업 및 중견기업 참여 불가 (사업금액 20억원 미만)",
+          "상호출자제한기업집단 소속 기업 참여 불가"
+        ],
+        "cautions": [
+          "하도급 불허 사업",
+          "공동수급은 공동이행방식만 허용 (최대 5개사, 최소 지분율 10% 이상)",
+          "용역사업 보안 특약 및 누출금지 대상 정보 관리 준수 필수",
+          "장비구입비는 리스계약 조건부로 진행"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01915543": {
       "bid_no": "R26BK01915543",
       "bid_ord": "000",
@@ -39297,6 +39361,206 @@
           "계약 후 30일 이내 지정 장소에 직접 방문 납품 및 설치 필수(택배 불가)",
           "검수 완료 후 24개월간 무상 A/S 제공 및 장애 통보 시 48시간 이내 유선 대응",
           "규격비교표 작성 시 지정 서식 임의 변경 금지 및 동일 표기 시 불이익 감수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01923073": {
+      "bid_no": "R26BK01923073",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923073&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312447&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312447&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312447&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-26T08:43:55Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "AI HACCP(해썹) 평가관 구축 ISP 제안요청서(261113_v1.9).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312447&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "공고서_국가_일반_국내_정보화전략계획_1468_20억미만_공동이행_하도급사전승인_차등점수제_발표.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923073&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 180일",
+        "presentation": true
+      },
+      "chars": 60124,
+      "summary": {
+        "overview": "본 사업은 식품안전관리인증(HACCP) 평가·사후관리 업무의 효율화와 식품업체의 자율관리 지원을 위해 AI 적용 가능성을 분석하고 정보화전략계획(ISP)을 수립하는 사업입니다. 기 구축된 해썹통합관리시스템 등의 자산을 기반으로 AI 적용 후보업무 발굴, 목표 아키텍처 수립, 운영체계 마련을 추진합니다. 또한 핵심 후보서비스에 대한 PoC를 수행하여 검증된 결과를 바탕으로 후속 구축사업 제안요청서(RFP)와 단계별 이행로드맵을 마련합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하여 평가하며 차등점수제가 적용되는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "현황 및 AI 도입 준비수준 진단",
+          "AI 적용 후보업무 발굴 및 우선순위 평가",
+          "AI HACCP 평가관 목표모델 및 아키텍처 수립",
+          "AI 신뢰성·보안 및 거버넌스 체계 수립",
+          "핵심 AI 후보서비스 PoC 수행 및 검증",
+          "단계별 이행계획 수립 및 후속 RFP 작성"
+        ],
+        "tech": [
+          "LLM",
+          "RAG",
+          "생성형 AI",
+          "클라우드",
+          "API",
+          "데이터 거버넌스"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 1468) 등록업체",
+          "대기업 및 중견기업 참여 불가 (사업금액 20억원 미만)",
+          "상호출자제한기업집단 소속 기업 참여 불가",
+          "공동이행방식의 공동수급 허용 (5개사 이하, 최소지분율 10% 이상)"
+        ],
+        "cautions": [
+          "하도급 진행 시 수요기관의 사전승인이 필요합니다.",
+          "실제 운영서비스 구축이 아닌 타당성 검증 목적의 PoC 및 ISP 수립 사업입니다.",
+          "가격입찰서와 제안서를 모두 제출해야 하며 미제출 시 입찰 무효 처리됩니다.",
+          "사업 수행 과정에서 개인정보 및 업체 민감정보 보호 등 정보보안 기준을 준수해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01923434": {
+      "bid_no": "R26BK01923434",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=9&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=10&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2026-12-26T08:44:16Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서_수정.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=8&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업내용서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(재공고).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923434&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터 24개월",
+        "presentation": true
+      },
+      "chars": 25248,
+      "summary": {
+        "overview": "본 사업은 판형 열교환기의 열판과 가스켓 사이에 삽입되는 디지털 압력분포 센서를 기반으로 실시간 압력분포 변화를 계측하고, 이상탐지 AI 프로그램과 연계하여 설비 건전성을 상시 정량 판정하는 상용화 시스템을 구축하는 사업입니다. 열판 압력분포 센서, 센싱 컨트롤러, 측정/분석 프로그램 및 Autoencoder 기반 이상탐지 AI 개발과 목업 실증 평가를 포함합니다.",
+        "evaluation": "기술능력평가(80점)와 입찰가격평가(20점)를 합산하여 평가하며, 기술능력평가 배점한도의 85% 이상인 협상적격자 중 고득점 순으로 협상을 진행하여 낙찰자를 결정합니다.",
+        "tasks": [
+          "열판 압력분포 센서 개발",
+          "열판 압력분포 센싱 컨트롤러 개발",
+          "열판 압력분포 측정 및 분석 프로그램 개발",
+          "이상탐지 AI 모델 개발",
+          "실증 평가 및 데이터베이스 구축",
+          "시제품 검증 및 유지보수 가이드 수립"
+        ],
+        "tech": [
+          "Autoencoder",
+          "이상탐지 AI",
+          "디지털 압력분포 센서",
+          "측정 통신 회로",
+          "모니터링 프로그램"
+        ],
+        "requirements": [
+          "입찰 마감일 전일까지 조달청 국가종합전자조달(G2B) 시스템 등록을 필한 업체",
+          "단독 또는 2개사 이내 공동수급 허용 (공동이행방식, 구성원별 최소지분율 10% 이상)",
+          "하도급 불허",
+          "제안서 발표자는 입찰공고일 전날부터 제안서 평가일까지 재직 중인 책임연구원(PM)",
+          "부도/파산 상태 업체 및 조세포탈 등으로 유죄판결 확정 후 2년 미경과자 입찰 불가"
+        ],
+        "cautions": [
+          "하도급은 엄격히 불허됨",
+          "공동수급 시 대표자 승인 및 전자입찰서 제출 마감 전 공동수급협정서 제출 필수",
+          "정성제안서 사본 및 발표자료에 특정 회사를 나타내는 문구나 로고 표기 금지",
+          "시제품 성능 미달 시 30일 이내 기술적 보완을 수행하고 3회 이내 재검사를 통과해야 함"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01923634": {
+      "bid_no": "R26BK01923634",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923634&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923634&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317882&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317882&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317882&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-26T08:43:33Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00317882&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "공고서R26BK01923634_유지관리(국가,제한,공동,장기,수요기관평가).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01923634&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "사업기간 : 2027년 1월 1일 ~ 2027년 12월 31일 (12개월)",
+        "sme_only": true,
+        "big_firm_limit": true,
+        "subcontract_limit": true
+      },
+      "chars": 60076,
+      "summary": {
+        "overview": "본 사업은 한국산업인력공단의 직업훈련 AI 심사평가시스템 응용소프트웨어 및 AI 플랫폼의 안정적인 24시간 365일 통합 운영관리를 목적으로 합니다. 대구 민관협력형(PPP) 클라우드 인프라 자원의 연속적인 임차 및 통합 관제를 수행하며, AI 답변의 최신성과 정확도 향상을 위한 데이터 학습 및 RAG 전처리를 지원합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산하여 고득점자 순으로 협상을 진행하는 협상에 의한 계약방식입니다.",
+        "tasks": [
+          "응용소프트웨어 운영 및 UI·기능 개선",
+          "AI 플랫폼 및 LLM 모델·API 통합 관리",
+          "RAG 데이터 전처리 및 AI 추가학습 지원",
+          "대구PPP 클라우드 인프라 임차 및 통합 관제",
+          "24/365 모니터링 및 장애 예방·대응",
+          "DB 최적화 및 데이터 품질 관리"
+        ],
+        "tech": [
+          "LLM",
+          "RAG",
+          "벡터DB",
+          "GPU 서버(H100)",
+          "PPP 클라우드",
+          "Rocky Linux"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록",
+          "직접생산확인증명서(정보시스템유지관리서비스, 품명코드 8111189901) 소지",
+          "중소기업·소상공인 확인서 소지 (대기업 및 중견기업 입찰 참가 제한)",
+          "주사업자 소속의 전담 사업관리자(PM) 투입 (타 사업 중복참여 불가)",
+          "공동수급(공동이행방식) 가능 (5개사 이하, 구성원별 최소 지분율 10% 이상)"
+        ],
+        "cautions": [
+          "본 사업은 하도급이 불허되는 사업입니다.",
+          "클라우드 인프라 자원 임차료 및 MSP 운영관리 비용이 사업예산에 포함되어 있습니다.",
+          "원격지 작업 시 사전 승인 및 엄격한 보안요구사항 준수가 필요합니다.",
+          "계약 체결 지연 시 2027년 1월 1일부터 서비스 시작 시점까지의 기존 클라우드 자원 이용요금을 지급할 수 있습니다."
         ]
       },
       "model": "gemini-3.6-flash",
