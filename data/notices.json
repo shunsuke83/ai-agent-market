@@ -1,12 +1,1562 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T08:54:22Z",
+  "generated_at": "2026-12-28T09:57:38Z",
   "mode": "g2b_api",
   "range": {
-    "since": "2026-12-23",
-    "until": "2026-12-26"
+    "since": "2026-12-14",
+    "until": "2026-12-28"
   },
   "notices": [
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01927079",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-05",
+      "open_at": "2027-01-05 13:00",
+      "close_at": "2027-01-05 12:00",
+      "close_date": "2027-01-05",
+      "org": "한국생산기술연구원",
+      "title": "AI 학습용 연산처리시스템 제작",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.39,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.39,
+      "presmpt_eok": 0.3545,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927079&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00316995",
+      "plan_no": "P81202600E32-00",
+      "notice_files": [
+        {
+          "name": "1. [규격평가기준서] AI 학습용 연산처리시스템 제작v6.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927079&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 입찰공고문(규격가격).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927079&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 입찰공고문(규격가격).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927079&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01927030",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-05",
+      "open_at": "2027-01-05 13:00",
+      "close_at": "2027-01-05 12:00",
+      "close_date": "2027-01-05",
+      "org": "한국생산기술연구원",
+      "title": "제조공정 AI 행동모델 실시간 제어 검증용 협동로봇",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.275,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.275,
+      "presmpt_eok": 0.25,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01927030&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00317509",
+      "plan_no": "P81202600E54-00",
+      "notice_files": [
+        {
+          "name": "1. 규격평가기준서_제조공정 AI 행동모델 실시간 제어 검증용 협동로봇.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927030&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 입찰공고문(규격가격).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927030&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 입찰공고문(규격가격).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927030&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926983",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 15:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "인하대학교 산학협력단",
+      "title": "2027 AID 아카데미 AI라이프 심화과정 운영 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.5,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.5,
+      "presmpt_eok": 0.4545,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926983&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318059",
+      "plan_no": "R26DD20978771",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926983&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926983&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926829",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 13:00",
+      "close_at": "2027-01-08 12:00",
+      "close_date": "2027-01-08",
+      "org": "영남이공대학교 산학협력단",
+      "title": "피지컬 AI 실습용 휴머노이드 로봇 도입 및 연계교육 위탁운영",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.6,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.6,
+      "presmpt_eok": 0.5455,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926829&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01895512",
+      "prespec_no": "R26BD00312199",
+      "plan_no": "R26DD20960045",
+      "notice_files": [
+        {
+          "name": "붙임1 입찰재공고.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926829&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임2 제안요청서(휴머노이드 로봇).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926829&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임3 계약 관련 제출서류(대학 소정양식).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926829&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926829&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926781",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 18:00",
+      "close_at": "2027-01-08 17:00",
+      "close_date": "2027-01-08",
+      "org": "서울특별시",
+      "title": "2027년 매력일자리 참여자 직무교육(B.행정사무·AI활용)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 6.45,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 6.45,
+      "presmpt_eok": 5.8636,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926781&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01926286",
+      "prespec_no": "R26BD00317356",
+      "plan_no": "R26DD20975543",
+      "notice_files": [
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2997호)(B.행정사무·AI활용).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926781&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(B.행정사무·AI활용).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926781&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "제안요청서(B.행정사무·AI활용)(수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926781&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2997호)(B.행정사무·AI활용).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926781&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926717",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-26",
+      "open_at": "2027-01-26 17:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "한국해양과학기술원",
+      "title": "한국해양과학기술원 해양과학AI연구센터 구축 설계용역(제안공모)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 7.32,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 7.32,
+      "presmpt_eok": 6.6545,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926717&bidPbancOrd=000",
+      "award_method": "설계공모-제안설계공모",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(수기)혼합방식",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00320373",
+      "plan_no": "R26DD20985579",
+      "notice_files": [
+        {
+          "name": "설계용역_공고서_해양과학AI연구센터_구축사업_설계용역_제안공모.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926717&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        },
+        {
+          "name": "과업지시서_해양과학AI연구센터 구축 설계용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926717&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "제안공모 설계지침서_해양과학AI연구센터 구축 설계용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926717&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        },
+        {
+          "name": "설계용역_공고서_해양과학AI연구센터_구축사업_설계용역_제안공모.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926717&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926644",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 11:00",
+      "close_at": "2027-01-05 10:00",
+      "close_date": "2027-01-05",
+      "org": "대구광역시교육청 대구영화학교",
+      "title": "대구영화학교 보조공학기기(AI 스마트 글래스) 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.3588,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.3588,
+      "presmpt_eok": 0.3262,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926644&bidPbancOrd=000",
+      "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00320359",
+      "plan_no": null,
+      "notice_files": [
+        {
+          "name": "공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926644&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "제품 규격서(A규격).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926644&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "제품 규격서(B규격).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926644&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926644&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926580",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-05",
+      "open_at": "2027-01-05 11:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "광운대학교 산학협력단",
+      "title": "이동형 양팔 로봇(AI Worker FFW-SG2)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.7841,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.7841,
+      "presmpt_eok": 0.7128,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926580&bidPbancOrd=000",
+      "award_method": "최저가낙찰제-최저가낙찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20985549",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고안_양식.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926580&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 로봇_물품규격_및_사양서_FFW-SG2.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926580&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 입찰참가서류_양식.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926580&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926565",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 11:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "계원예술대학교",
+      "title": "[2026혁신] D-1 AI기반 스마트영상촬영스튜디오 조명스튜디오 구축 (10종 34점)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "비전·영상"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 0.8,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.8,
+      "presmpt_eok": 0.7273,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926565&bidPbancOrd=000",
+      "award_method": "최저가낙찰제-최저가낙찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318693",
+      "plan_no": "R26DD20981111",
+      "notice_files": [
+        {
+          "name": "입찰공고문 [2026-13].hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926565&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고문 [2026-13].pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926565&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "4 [제2026-13호] 입찰참가신청서식(영상촬영기기_영상제작실).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926565&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "5 [2026-13] 물품규격서(영상기기류_AI기반 스마트영상촬영스튜디오 조명시스템).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926565&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926516",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "한국산업기술시험원",
+      "title": "AI 성능평가용 전산장비 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "인프라",
+      "budget_eok": 0.406,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.406,
+      "presmpt_eok": 0.3691,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "재공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926516&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01906654",
+      "prespec_no": "R26BD00314374",
+      "plan_no": "R26DD20966921",
+      "notice_files": [
+        {
+          "name": "1. 입찰 공고서_AI 성능평가용 전산장비 구매(원본).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926516&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 입찰 공고서_AI 성능평가용 전산장비 구매(변환).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926516&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 용도설명서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926516&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 물품시방서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926516&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926453",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "전북특별자치도교육청 전북인공지능고등학교",
+      "title": "2026학년도 전북인공지능고등학교 야구부 동계 해외전지훈련 위탁 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 1.3765,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 1.3765,
+      "presmpt_eok": 1.2514,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926453&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01900732",
+      "prespec_no": "R26BD00313306",
+      "plan_no": "R26DD20963486",
+      "notice_files": [
+        {
+          "name": "2026학년도 전북인공지능고 야구부 동계 해외전지훈련 용역입찰 재공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926453&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2026학년도 전북인공지능고 야구부 동계 해외전지훈련 용역입찰 재공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926453&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2026학년도 야구부 동계 해외전지훈련 특수조건.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926453&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926453",
+      "bid_ord": "001",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 13:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "전북특별자치도교육청 전북인공지능고등학교",
+      "title": "2026학년도 전북인공지능고등학교 야구부 동계 해외전지훈련 위탁 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 1.3765,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 1.3765,
+      "presmpt_eok": 1.2514,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "변경공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926453&bidPbancOrd=001",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01900732",
+      "prespec_no": "R26BD00313306",
+      "plan_no": "R26DD20963486",
+      "notice_files": [
+        {
+          "name": "2026학년도 전북인공지능고 야구부 동계 해외전지훈련 용역입찰 재공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926453&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2026학년도 전북인공지능고 야구부 동계 해외전지훈련 용역입찰 재공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926453&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2026학년도 야구부 동계 해외전지훈련 특수조건.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926453&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926286",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 18:00",
+      "close_at": "2027-01-08 17:00",
+      "close_date": "2027-01-08",
+      "org": "서울특별시",
+      "title": "2027년 매력일자리 참여자 직무교육(B.행정사무·AI활용)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 6.45,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 6.45,
+      "presmpt_eok": 5.8636,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926286&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00317356",
+      "plan_no": "R26DD20975543",
+      "notice_files": [
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2997호)(B.행정사무·AI활용).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926286&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "제안요청서(B.행정사무·AI활용).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926286&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "과업지시서(B.행정사무·AI활용).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926286&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문(서울특별시 재무공고 제2026-2997호)(B.행정사무·AI활용).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926286&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926286",
+      "bid_ord": "001",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 18:00",
+      "close_at": "2027-01-08 17:00",
+      "close_date": "2027-01-08",
+      "org": "서울특별시",
+      "title": "2027년 매력일자리 참여자 직무교육(B.행정사무·AI활용)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 6.45,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 6.45,
+      "presmpt_eok": 5.8636,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "취소공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926286&bidPbancOrd=001",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00317356",
+      "plan_no": "R26DD20975543",
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926209",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2026-12-29",
+      "open_at": "2026-12-29 15:00",
+      "close_at": "2026-12-29 14:00",
+      "close_date": "2026-12-29",
+      "org": "제주대학교 산학협력단",
+      "title": "AI 스마트돈사 운영 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.924,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.924,
+      "presmpt_eok": 0.84,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926209&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01844424",
+      "prespec_no": "R26BD00289454",
+      "plan_no": "R26DD20905575",
+      "notice_files": []
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926185",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-05",
+      "open_at": "2027-01-05 11:00",
+      "close_at": "2027-01-05 10:00",
+      "close_date": "2027-01-05",
+      "org": "동의대학교 산학협력단",
+      "title": "(동의대학교 산학협력단) 2026학년도 부트캠프AI사업단 성과공유회 운영",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.35,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.35,
+      "presmpt_eok": 0.3182,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926185&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318864",
+      "plan_no": "R26DD20981533",
+      "notice_files": [
+        {
+          "name": "(최종본)입찰공고문_(동의대학교 산학협력단) 2026학년도 부트캠프AI사업단 성과공유회 운영.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926185&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(최종본)입찰공고문_(동의대학교 산학협력단) 2026학년도 부트캠프AI사업단 성과공유회 운영.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926185&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "(최종본)제안요청서_(동의대학교 산학협력단)2026학년도 부트캠프AI사업단 성과공유회 운영.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926185&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "동의대학교_산학협력단_입찰참가_첨부양식(용역).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926185&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01926139",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "한라대학교",
+      "title": "[앵커사업 1-1] AI 졸음운전 감지 시스템 시제품 제작 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.5,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.5,
+      "presmpt_eok": 0.4545,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01926139&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01909848",
+      "prespec_no": "R26BD00313784",
+      "plan_no": "R26DD20975014",
+      "notice_files": [
+        {
+          "name": "1. (재공고)입찰공고문_[앵커사업 1-1] AI 졸음운전 감지 시스템 시제품 제작 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926139&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. (재공고)입찰공고문_[앵커사업 1-1] AI 졸음운전 감지 시스템 시제품 제작 용역.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926139&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 과업지시서_[앵커사업 1-1] AI 졸음운전 감지 시스템 시제품 제작 용역.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926139&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925947",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-12",
+      "open_at": "2027-01-12 09:00",
+      "close_at": "2027-01-11 18:00",
+      "close_date": "2027-01-11",
+      "org": "대한상공회의소",
+      "title": "재직자 AI교육 플랫폼 리뉴얼 및 운영유지보수",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.632,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.632,
+      "presmpt_eok": 0.5745,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925947&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정(SW사업)",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318782",
+      "plan_no": "R26DD20981336",
+      "notice_files": [
+        {
+          "name": "제안요청서(재직자 AI교육 플랫폼 리뉴얼 및 운영유지보수).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925947&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "용역 입찰유의서 등 안내사항.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925947&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰참가서류.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925947&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925947&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925917",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "동서대학교",
+      "title": "2026 AI기본교육과정 개발지원사업 성과공유회 운영 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.35,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.35,
+      "presmpt_eok": 0.3182,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925917&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 80.0,
+      "price_rate": 20.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01888414",
+      "prespec_no": null,
+      "plan_no": "R26DD20963776",
+      "notice_files": [
+        {
+          "name": "입찰재공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925917&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰재공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925917&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2026 AI기본교육과정 성과공유회 운영 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925917&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        },
+        {
+          "name": "입찰참가시 제출서류 서식-동서대학교.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925917&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925891",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-05",
+      "open_at": "2027-01-05 11:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "광운대학교 산학협력단",
+      "title": "[재공고] HUSS 스마트 강의실 조성을 위한 교육용 노트북 구입(LG 그램 Pro AI 2026 (16Z90U-KU7EK))",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.0417,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.0417,
+      "presmpt_eok": 0.038,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "재공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925891&bidPbancOrd=000",
+      "award_method": "최저가낙찰제-최저가낙찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01906694",
+      "prespec_no": null,
+      "plan_no": "R26DD20973505",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고안_양식.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925891&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 물품규격_및_사양서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925891&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "3. 입찰참가서류_양식.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925891&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925832",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 15:00",
+      "close_at": "2026-12-28 14:00",
+      "close_date": "2026-12-28",
+      "org": "어업회사법인 해온바다 주식회사",
+      "title": "제주 넙치양식 AX전환을 위한 AI지능형 양식실증 및 레트로핏 RAS 거점조성사업 실시설계 용역(양식시스템)",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 5.5441,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 5.5441,
+      "presmpt_eok": 5.04,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925832&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(전자)공동이행",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00304375",
+      "plan_no": "R26DD20939463",
+      "notice_files": [
+        {
+          "name": "공고문(최종).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925832&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        }
+      ],
+      "winner": "아쿠아프로",
+      "bid_count": 1,
+      "award_amount_eok": 5.5441,
+      "win_rate_pct": 100.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925781",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 17:00",
+      "close_at": "2026-12-28 16:00",
+      "close_date": "2026-12-28",
+      "org": "식품의약품안전처",
+      "title": "의약품 AI 심사 보조시스템 위탁운영",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 8.21,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 8.21,
+      "presmpt_eok": 8.21,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925781&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": null,
+      "notice_files": [],
+      "award_lookup_at": "2026-12-28"
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925525",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "한림대학교",
+      "title": "한림대학교 글로컬대학 사업 관련 저널리즘 교육 특화 H-LLM 기반 기사 쓰기 실습 서비스 개발 업체 선정",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.4,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.4,
+      "presmpt_eok": 0.3636,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925525&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01891448",
+      "prespec_no": "R26BD00313947",
+      "plan_no": "R26DD20965566",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925525&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925525&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925525&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925525",
+      "bid_ord": "001",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "한림대학교",
+      "title": "한림대학교 글로컬대학 사업 관련 저널리즘 교육 특화 H-LLM 기반 기사 쓰기 실습 서비스 개발 업체 선정",
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "연구·교육·행사",
+      "budget_eok": 0.4,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.4,
+      "presmpt_eok": 0.3636,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "변경공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925525&bidPbancOrd=001",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": true,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01891448",
+      "prespec_no": "R26BD00313947",
+      "plan_no": "R26DD20965566",
+      "notice_files": [
+        {
+          "name": "1. 입찰공고문.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925525&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925525&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925525&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925500",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-08",
+      "open_at": "2027-01-08 11:00",
+      "close_at": "2027-01-08 10:00",
+      "close_date": "2027-01-08",
+      "org": "전남대학교 정보화본부",
+      "title": "교수학생 AI 실습용 NPU 클러스터 구축 사업",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 인프라"
+      ],
+      "nature": "인프라",
+      "budget_eok": 1.56,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 1.56,
+      "presmpt_eok": 1.4182,
+      "base_amount_eok": null,
+      "contract_method": "제한경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925500&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318033",
+      "plan_no": "R26DD20978647",
+      "notice_files": [
+        {
+          "name": "긴급입찰사유서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925500&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "물품구매규격서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925500&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서_교수학생 AI 실습용 NPU 클러스터 구축 사업.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925500&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "제안요청서_교수학생 AI 실습용 NPU 클러스터 구축 사업.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925500&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고서_교수학생 AI 실습용 NPU 클러스터 구축 사업.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925500&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925461",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-19",
+      "open_at": "2027-01-19 11:00",
+      "close_at": "2027-01-19 10:00",
+      "close_date": "2027-01-19",
+      "org": "경북대학교 정보화본부",
+      "title": "경북대학교 AI 데이터센터 기반설비 구축 사업",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "budget_eok": 19.7252,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 19.7252,
+      "presmpt_eok": 17.8182,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "등록공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925461&bidPbancOrd=000",
+      "award_method": "협상에의한계약-협상에 의한 낙찰자 결정",
+      "tech_rate": 90.0,
+      "price_rate": 10.0,
+      "joint_method": "(전자)공동이행",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00301789",
+      "plan_no": null,
+      "notice_files": [
+        {
+          "name": "공고서(국가,일반,고시금액이상,수요기관평가).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925461&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "공고서(국가,일반,고시금액이상,수요기관평가).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925461&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "제안요청서 등.Zip",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925461&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "긴급입찰사유서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925461&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925413",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 13:00",
+      "close_at": "2026-12-28 12:00",
+      "close_date": "2026-12-28",
+      "org": "국립공원공단 국립공원야생생물보전원",
+      "title": "2027년 IoT 지능형 야생동물 위치관리서비스 유지관리",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "budget_eok": 0.2016,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.2016,
+      "presmpt_eok": 0.1833,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "등록공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925413&bidPbancOrd=000",
+      "award_method": "수의시담-수의시담",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": null,
+      "plan_no": "R26DD20984851",
+      "notice_files": [],
+      "winner": "지앤",
+      "bid_count": 1,
+      "award_amount_eok": 0.2016,
+      "win_rate_pct": 100.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "지앤",
+          "amount_eok": 0.2016,
+          "rate_pct": 100.0,
+          "bizno": "1198637805",
+          "ceo": "서민호"
+        }
+      ],
+      "first_rank": "지앤"
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01925395",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 14:00",
+      "close_at": null,
+      "close_date": null,
+      "org": "동의과학대학교 산학협력단",
+      "title": "2026년 전문대학 혁신지원사업 DIT AX 글로벌 역량강화 프로그램 용역",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.5,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.5,
+      "presmpt_eok": 0.4545,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "재공고",
+      "biz": "servc",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01925395&bidPbancOrd=000",
+      "award_method": "규격가격동시입찰-제안적격자 중 예가 내 최저가 투찰자",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": false,
+      "participation_limit": false,
+      "record_limit": false,
+      "rebid": true,
+      "prev_bid_no": "R26BK01908564",
+      "prespec_no": "R26BD00316696",
+      "plan_no": "R26DD20974360",
+      "notice_files": [
+        {
+          "name": "1. 재공고문(산학 입찰 2026-B18호).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925395&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "1. 재공고문(산학 입찰 2026-B18호).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925395&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "2. 제안요청서(산학 입찰 2026-B18호).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925395&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01924869",
+      "bid_ord": "001",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-05",
+      "open_at": "2027-01-05 11:00",
+      "close_at": "2027-01-05 10:00",
+      "close_date": "2027-01-05",
+      "org": "주식회사 뉴로다임",
+      "title": "AI 추론용 엣지 서버 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "인프라",
+      "budget_eok": 0.8976,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.8976,
+      "presmpt_eok": 0.816,
+      "base_amount_eok": null,
+      "contract_method": "일반경쟁",
+      "ntce_kind": "변경공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924869&bidPbancOrd=001",
+      "award_method": "제한적최저가(낙찰하한율)-제한적최저가(낙찰하한율)",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": false,
+      "prev_bid_no": null,
+      "prespec_no": "R26BD00318216",
+      "plan_no": "R26DD20978889",
+      "notice_files": [
+        {
+          "name": "변경공고_(입찰공고서) AI 추론용 엣지 서버 구매_261228.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "변경공고_(입찰공고서) AI 추론용 엣지 서버 구매_261228.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "변경공고_(규격서) AI 추론용 엣지서버_구매 시방서 및 규격서_261228.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924869&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ]
+    },
+    {
+      "source": "g2b_api",
+      "bid_no": "R26BK01924471",
+      "bid_ord": "000",
+      "notice_date": "2026-12-28",
+      "open_date": "2027-01-06",
+      "open_at": "2027-01-06 11:00",
+      "close_at": "2027-01-06 10:00",
+      "close_date": "2027-01-06",
+      "org": "세종특별자치시교육청 고운고등학교",
+      "title": "고운고등학교(세종시)  피지컬AI실 기자재 구매",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "budget_eok": 0.2993,
+      "budget_kind": "배정예산",
+      "asign_budget_eok": 0.2993,
+      "presmpt_eok": 0.2721,
+      "base_amount_eok": null,
+      "contract_method": "수의계약",
+      "ntce_kind": "재공고",
+      "biz": "thng",
+      "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01924471&bidPbancOrd=000",
+      "award_method": "소액수의견적-소액수의견적(2인 이상 견적 제출)",
+      "tech_rate": null,
+      "price_rate": null,
+      "joint_method": "(없음)공동수급불허",
+      "industry_limit": null,
+      "participation_limit": null,
+      "record_limit": null,
+      "rebid": true,
+      "prev_bid_no": "R26BK01900928",
+      "prespec_no": null,
+      "plan_no": "R26DD20970677",
+      "notice_files": [
+        {
+          "name": "★공고문.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924471&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "★공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924471&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "★물품규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924471&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "★계약특수조건.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924471&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "★중소기업자간 경쟁제품 적용예외사유서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924471&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
+        }
+      ]
+    },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01924925",
@@ -407,7 +1957,24 @@
       "prev_bid_no": null,
       "prespec_no": null,
       "plan_no": "R26DD20984158",
-      "notice_files": []
+      "notice_files": [],
+      "winner": "누리미디어",
+      "bid_count": 1,
+      "award_amount_eok": 0.1662,
+      "win_rate_pct": 100.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "누리미디어",
+          "amount_eok": 0.1662,
+          "rate_pct": 100.0,
+          "bizno": "8168100840",
+          "ceo": "최순일"
+        }
+      ],
+      "first_rank": "누리미디어"
     },
     {
       "source": "g2b_api",
@@ -450,7 +2017,24 @@
           "name": "3.과업지시서(업무비서).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01924654&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "에이아이쓰리",
+      "bid_count": 1,
+      "award_amount_eok": 0.738,
+      "win_rate_pct": 90.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 90.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "에이아이쓰리",
+          "amount_eok": 0.738,
+          "rate_pct": 90.0,
+          "bizno": "6048142515",
+          "ceo": "표철민"
+        }
+      ],
+      "first_rank": "에이아이쓰리"
     },
     {
       "source": "g2b_api",
@@ -1270,7 +2854,13 @@
       "prev_bid_no": null,
       "prespec_no": null,
       "plan_no": null,
-      "notice_files": []
+      "notice_files": [],
+      "winner": "에이아이쓰리",
+      "bid_count": 1,
+      "award_amount_eok": 0.4268,
+      "win_rate_pct": 99.838,
+      "status": "낙찰",
+      "award_to_budget_pct": 94.8
     },
     {
       "source": "g2b_api",
@@ -1666,7 +3256,13 @@
           "name": "전자수의시담 공고.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01921708&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "아이티마야",
+      "bid_count": 1,
+      "award_amount_eok": 0.4134,
+      "win_rate_pct": 97.9,
+      "status": "낙찰",
+      "award_to_budget_pct": 97.9
     },
     {
       "source": "g2b_api",
@@ -1709,7 +3305,13 @@
           "name": "과업내용서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01921457&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "커뮤니스타",
+      "bid_count": 1,
+      "award_amount_eok": 0.437,
+      "win_rate_pct": 95.833,
+      "status": "낙찰",
+      "award_to_budget_pct": 96.2
     },
     {
       "source": "g2b_api",
@@ -1747,7 +3349,21 @@
       "prev_bid_no": "R26BK01876372",
       "prespec_no": "R26BD00292967",
       "plan_no": "R26DD20910414",
-      "notice_files": []
+      "notice_files": [],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "솔리데오",
+          "amount_eok": 85.13,
+          "rate_pct": 100.0,
+          "bizno": "1168170775",
+          "ceo": "김숙희"
+        }
+      ],
+      "bid_count": 1,
+      "first_rank": "솔리데오",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -2363,7 +3979,8 @@
           "name": "수의시담안내문(AI업무지원 플랫폼 구매) (2).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01922662&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -2513,7 +4130,18 @@
       "award_amount_eok": 0.855,
       "win_rate_pct": 85.057,
       "status": "낙찰",
-      "award_to_budget_pct": 85.1
+      "award_to_budget_pct": 85.1,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "수퍼빈",
+          "amount_eok": 0.855,
+          "rate_pct": 85.057,
+          "bizno": "3958100208",
+          "ceo": "김정빈"
+        }
+      ],
+      "first_rank": "수퍼빈"
     },
     {
       "source": "g2b_api",
@@ -2811,7 +4439,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00283810",
       "plan_no": null,
-      "notice_files": []
+      "notice_files": [],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -3539,7 +5168,18 @@
       "award_amount_eok": 0.1994,
       "win_rate_pct": 98.0,
       "status": "낙찰",
-      "award_to_budget_pct": 98.0
+      "award_to_budget_pct": 98.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "옵티콘",
+          "amount_eok": 0.1994,
+          "rate_pct": 98.0,
+          "bizno": "5928703695",
+          "ceo": "이신후"
+        }
+      ],
+      "first_rank": "옵티콘"
     },
     {
       "source": "g2b_api",
@@ -3755,7 +5395,8 @@
       "prev_bid_no": null,
       "prespec_no": null,
       "plan_no": "R26DD20975471",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -3793,7 +5434,8 @@
       "prev_bid_no": null,
       "prespec_no": null,
       "plan_no": "R26DD20975470",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -3831,7 +5473,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00296252",
       "plan_no": "R26DD20921034",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -4768,7 +6411,8 @@
           "name": "공고문(최종).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01919316&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -5241,7 +6885,18 @@
       "award_amount_eok": 0.0419,
       "win_rate_pct": 95.0,
       "status": "낙찰",
-      "award_to_budget_pct": 95.0
+      "award_to_budget_pct": 95.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "현대엘리베이터서울사무소",
+          "amount_eok": 0.0419,
+          "rate_pct": 95.0,
+          "bizno": "1018528953",
+          "ceo": "조재천"
+        }
+      ],
+      "first_rank": "현대엘리베이터서울사무소"
     },
     {
       "source": "g2b_api",
@@ -5290,7 +6945,18 @@
       "award_amount_eok": 0.0448,
       "win_rate_pct": 94.994,
       "status": "낙찰",
-      "award_to_budget_pct": 95.1
+      "award_to_budget_pct": 95.1,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "그린엘리베이터",
+          "amount_eok": 0.0448,
+          "rate_pct": 94.994,
+          "bizno": "1408107988",
+          "ceo": "강환흥"
+        }
+      ],
+      "first_rank": "그린엘리베이터"
     },
     {
       "source": "g2b_api",
@@ -5382,7 +7048,8 @@
           "name": "6. 과업내용서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918598&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -5431,7 +7098,18 @@
       "award_amount_eok": 0.1914,
       "win_rate_pct": 94.978,
       "status": "낙찰",
-      "award_to_budget_pct": 95.0
+      "award_to_budget_pct": 95.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "한포넷",
+          "amount_eok": 0.1914,
+          "rate_pct": 94.978,
+          "bizno": "2068611905",
+          "ceo": "이현우"
+        }
+      ],
+      "first_rank": "한포넷"
     },
     {
       "source": "g2b_api",
@@ -5609,7 +7287,24 @@
       "prev_bid_no": "R26BK01841357",
       "prespec_no": "R26BD00282575",
       "plan_no": "R26DD20887694",
-      "notice_files": []
+      "notice_files": [],
+      "winner": "싸인텔레콤",
+      "bid_count": 1,
+      "award_amount_eok": 5.495,
+      "win_rate_pct": 99.967,
+      "status": "낙찰",
+      "award_to_budget_pct": 97.6,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "싸인텔레콤",
+          "amount_eok": 5.495,
+          "rate_pct": 99.967,
+          "bizno": "1148182595",
+          "ceo": "박영기"
+        }
+      ],
+      "first_rank": "싸인텔레콤"
     },
     {
       "source": "g2b_api",
@@ -5719,7 +7414,9 @@
           "name": "기술지원협약서.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01918474&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -5941,7 +7638,246 @@
           "name": "기술지원확약서(2027년 익산시 지능형교통체계(ITS) 유지관리용역).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01917899&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "하이테크",
+          "amount_eok": 2.6021,
+          "rate_pct": 86.767,
+          "bizno": "7968600411",
+          "ceo": "이진희"
+        },
+        {
+          "rank": 2,
+          "name": "동원티앤씨",
+          "amount_eok": 2.6089,
+          "rate_pct": 86.995,
+          "bizno": "2638701692",
+          "ceo": "장영아"
+        },
+        {
+          "rank": 3,
+          "name": "완전정보통신",
+          "amount_eok": 2.6182,
+          "rate_pct": 87.305,
+          "bizno": "4028129236",
+          "ceo": "정현자"
+        },
+        {
+          "rank": 4,
+          "name": "유성전기통신",
+          "amount_eok": 2.6247,
+          "rate_pct": 87.521,
+          "bizno": "1338803154",
+          "ceo": "김호준"
+        },
+        {
+          "rank": 5,
+          "name": "유성씨앤씨",
+          "amount_eok": 2.6267,
+          "rate_pct": 87.587,
+          "bizno": "4108709005",
+          "ceo": "한경임"
+        },
+        {
+          "rank": 6,
+          "name": "유한회사 유성티앤케이",
+          "amount_eok": 2.6373,
+          "rate_pct": 87.942,
+          "bizno": "3998700459",
+          "ceo": "임학현"
+        },
+        {
+          "rank": 7,
+          "name": "에스이씨",
+          "amount_eok": 2.6391,
+          "rate_pct": 87.999,
+          "bizno": "4048143059",
+          "ceo": "최귀숙"
+        },
+        {
+          "rank": null,
+          "name": "미르엘코",
+          "amount_eok": 2.5523,
+          "rate_pct": 85.105,
+          "bizno": "5278802063",
+          "ceo": "양경호"
+        },
+        {
+          "rank": null,
+          "name": "루트",
+          "amount_eok": 2.5612,
+          "rate_pct": 85.402,
+          "bizno": "3038179220",
+          "ceo": "이순미"
+        },
+        {
+          "rank": null,
+          "name": "유한회사 비츠",
+          "amount_eok": 2.5627,
+          "rate_pct": 85.451,
+          "bizno": "4028134461",
+          "ceo": "왕복순"
+        },
+        {
+          "rank": null,
+          "name": "에이치케이",
+          "amount_eok": 2.5667,
+          "rate_pct": 85.585,
+          "bizno": "4048121211",
+          "ceo": "고봉석"
+        },
+        {
+          "rank": null,
+          "name": "건일정보통신",
+          "amount_eok": 2.5685,
+          "rate_pct": 85.645,
+          "bizno": "4180397288",
+          "ceo": "이상건"
+        },
+        {
+          "rank": null,
+          "name": "신화이앤씨",
+          "amount_eok": 2.5707,
+          "rate_pct": 85.719,
+          "bizno": "3818600577",
+          "ceo": "조희진"
+        },
+        {
+          "rank": null,
+          "name": "(유)세일",
+          "amount_eok": 2.5715,
+          "rate_pct": 85.748,
+          "bizno": "4028189592",
+          "ceo": "유입분"
+        },
+        {
+          "rank": null,
+          "name": "포올이앤씨",
+          "amount_eok": 2.5747,
+          "rate_pct": 85.852,
+          "bizno": "4048135559",
+          "ceo": "박금숙"
+        },
+        {
+          "rank": null,
+          "name": "본테크",
+          "amount_eok": 2.5795,
+          "rate_pct": 86.013,
+          "bizno": "4488100439",
+          "ceo": "조은주"
+        },
+        {
+          "rank": null,
+          "name": "마루이앤씨",
+          "amount_eok": 2.5809,
+          "rate_pct": 86.061,
+          "bizno": "4028158842",
+          "ceo": "이경열"
+        },
+        {
+          "rank": null,
+          "name": "정석",
+          "amount_eok": 2.5812,
+          "rate_pct": 86.07,
+          "bizno": "4708700705",
+          "ceo": "김민정"
+        },
+        {
+          "rank": null,
+          "name": "유한회사 승현",
+          "amount_eok": 2.5817,
+          "rate_pct": 86.087,
+          "bizno": "4028180306",
+          "ceo": "송우섭"
+        },
+        {
+          "rank": null,
+          "name": "구이앤금우",
+          "amount_eok": 2.5824,
+          "rate_pct": 86.111,
+          "bizno": "4028164460",
+          "ceo": "박선자"
+        },
+        {
+          "rank": null,
+          "name": "지엔콤",
+          "amount_eok": 2.5842,
+          "rate_pct": 86.171,
+          "bizno": "4028143975",
+          "ceo": "하광호"
+        },
+        {
+          "rank": null,
+          "name": "홍석",
+          "amount_eok": 2.5843,
+          "rate_pct": 86.173,
+          "bizno": "4038132904",
+          "ceo": "송진호"
+        },
+        {
+          "rank": null,
+          "name": "유한회사 이룸엔지니어링",
+          "amount_eok": 2.5845,
+          "rate_pct": 86.18,
+          "bizno": "4028608411",
+          "ceo": "최진영"
+        },
+        {
+          "rank": null,
+          "name": "케이제이산업",
+          "amount_eok": 2.5849,
+          "rate_pct": 86.194,
+          "bizno": "4048131418",
+          "ceo": "김미화"
+        },
+        {
+          "rank": null,
+          "name": "도가테크",
+          "amount_eok": 2.5878,
+          "rate_pct": 86.289,
+          "bizno": "4030622224",
+          "ceo": "백선영"
+        },
+        {
+          "rank": null,
+          "name": "태림전자",
+          "amount_eok": 2.5901,
+          "rate_pct": 86.367,
+          "bizno": "4028113715",
+          "ceo": "강수자"
+        },
+        {
+          "rank": null,
+          "name": "에스이",
+          "amount_eok": 2.5907,
+          "rate_pct": 86.387,
+          "bizno": "4048125008",
+          "ceo": "신혜숙"
+        },
+        {
+          "rank": null,
+          "name": "미르엘텍",
+          "amount_eok": 2.5968,
+          "rate_pct": 86.589,
+          "bizno": "3868603792",
+          "ceo": "양일웅"
+        },
+        {
+          "rank": null,
+          "name": "유한회사 비엔에스테크",
+          "amount_eok": 2.6009,
+          "rate_pct": 86.726,
+          "bizno": "4028154910",
+          "ceo": "김명숙"
+        }
+      ],
+      "bid_count": 29,
+      "second": "동원티앤씨",
+      "first_rank": "하이테크",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -6061,7 +7997,18 @@
       "award_amount_eok": 7.0939,
       "win_rate_pct": 99.984,
       "status": "낙찰",
-      "award_to_budget_pct": 100.0
+      "award_to_budget_pct": 100.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "케이테크글로벌",
+          "amount_eok": 7.0939,
+          "rate_pct": 99.984,
+          "bizno": "1818600263",
+          "ceo": "한광희"
+        }
+      ],
+      "first_rank": "케이테크글로벌"
     },
     {
       "source": "g2b_api",
@@ -6118,7 +8065,18 @@
       "award_amount_eok": 3.5937,
       "win_rate_pct": 99.0,
       "status": "낙찰",
-      "award_to_budget_pct": 99.0
+      "award_to_budget_pct": 99.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "보민글로벌",
+          "amount_eok": 3.5937,
+          "rate_pct": 99.0,
+          "bizno": "4328601030",
+          "ceo": "안영돈"
+        }
+      ],
+      "first_rank": "보민글로벌"
     },
     {
       "source": "g2b_api",
@@ -6232,7 +8190,18 @@
       "award_amount_eok": 5.55,
       "win_rate_pct": 100.0,
       "status": "낙찰",
-      "award_to_budget_pct": 100.0
+      "award_to_budget_pct": 100.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "라이드플럭스",
+          "amount_eok": 5.55,
+          "rate_pct": 100.0,
+          "bizno": "2828601172",
+          "ceo": "박중희"
+        }
+      ],
+      "first_rank": "라이드플럭스"
     },
     {
       "source": "g2b_api",
@@ -6346,7 +8315,13 @@
           "name": "3-1. (계약예규) 물품구매(제조)계약일반조건(계약예규)(제170호)(20260825).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01916826&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "지트",
+      "bid_count": 1,
+      "award_amount_eok": 0.77,
+      "win_rate_pct": 100.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 0.5
     },
     {
       "source": "g2b_api",
@@ -6853,7 +8828,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00314155",
       "plan_no": "R26DD20966178",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -7410,7 +9386,29 @@
           "name": "용역 수의견적 제출 안내 공고문(행정업무지원 AI 시스템 유지관리 용역).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915147&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "새올정보기술",
+          "amount_eok": 0.313,
+          "rate_pct": 93.634,
+          "bizno": "2248163949",
+          "ceo": "강성훈"
+        },
+        {
+          "rank": 2,
+          "name": "이노앤텍",
+          "amount_eok": 0.3197,
+          "rate_pct": 95.632,
+          "bizno": "7338800466",
+          "ceo": "임성기"
+        }
+      ],
+      "bid_count": 2,
+      "second": "이노앤텍",
+      "first_rank": "새올정보기술",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -7461,7 +9459,32 @@
           "name": "제안서,구매규격서(실증데이터).zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01915135&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "엔시스 (N-SYS Co. ,Ltd.)",
+      "bid_count": 2,
+      "award_amount_eok": 16.66,
+      "win_rate_pct": 97.775,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.0,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "엔시스 (N-SYS Co. ,Ltd.)",
+          "amount_eok": 16.66,
+          "rate_pct": 97.775,
+          "bizno": "6218601149",
+          "ceo": "한용준"
+        },
+        {
+          "rank": null,
+          "name": "하이버스이앤씨 (Hybus E&C)",
+          "amount_eok": null,
+          "rate_pct": null,
+          "bizno": "4308102358",
+          "ceo": "방수준"
+        }
+      ],
+      "first_rank": "엔시스 (N-SYS Co. ,Ltd.)"
     },
     {
       "source": "g2b_api",
@@ -7642,7 +9665,9 @@
           "name": "제안서,구매규격서(실증데이터).zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914825&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -7680,7 +9705,8 @@
       "prev_bid_no": "R26BK01883806",
       "prespec_no": "R26BD00310743",
       "plan_no": "R26DD20961474",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -7914,7 +9940,8 @@
           "name": "☆ 입찰공고문_재공고_EAI.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914593&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -8020,7 +10047,8 @@
           "name": "KAIST 규격가격동시입찰 (규격)제안요청서_최종.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01914431&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -8796,7 +10824,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00316070",
       "plan_no": "R26DD20972359",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -8885,7 +10914,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00311792",
       "plan_no": "R26DD20974837",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -9089,7 +11119,8 @@
           "name": "공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898934&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -9289,7 +11320,13 @@
           "name": "붙임1_청주시 생성형AI 업무비서 도입 과업지시서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912745&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "에이아이쓰리",
+      "bid_count": 1,
+      "award_amount_eok": 1.08,
+      "win_rate_pct": 90.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 90.0
     },
     {
       "source": "g2b_api",
@@ -9297,8 +11334,8 @@
       "bid_ord": "000",
       "notice_date": "2026-12-17",
       "open_date": "2026-12-28",
-      "open_at": "2026-12-28 11:00",
-      "close_at": "2026-12-28 10:00",
+      "open_at": "2026-12-28 17:00",
+      "close_at": "2026-12-28 16:00",
       "close_date": "2026-12-28",
       "org": "에코피스 주식회사",
       "title": "2026년 상생협력 실증 프로그램_ AI 수질 관리 및 정화 로봇 연계 스마트 수질 관리 시스템 SW & 서버 HW",
@@ -9348,7 +11385,13 @@
           "name": "3. 긴급공고 사유서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912660&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "넥스톰",
+      "bid_count": 1,
+      "award_amount_eok": 3.942,
+      "win_rate_pct": 100.0,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0
     },
     {
       "source": "g2b_api",
@@ -9399,7 +11442,8 @@
           "name": "2026-28호 전북센터 PILOT동 전기감리 설계서 외.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912465&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -9450,17 +11494,18 @@
           "name": "2026-27호 전북센터 PILOT동 건축감리 설계서 외.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01912412&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
       "bid_no": "R26BK01912364",
       "bid_ord": "000",
       "notice_date": "2026-12-17",
-      "open_date": "2026-12-21",
-      "open_at": "2026-12-21 13:00",
-      "close_at": "2026-12-21 12:00",
-      "close_date": "2026-12-21",
+      "open_date": "2026-12-23",
+      "open_at": "2026-12-23 16:00",
+      "close_at": "2026-12-23 15:00",
+      "close_date": "2026-12-23",
       "org": "연세대학교 미래캠퍼스",
       "title": "[앵커사업] 기능적 노화 예측 AI 솔루션 UXUI 및 대시보드 고도화 용역",
       "scope": "AI SW 확대",
@@ -9940,7 +11985,9 @@
           "name": "C. 긴급입찰 사유서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01911481&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -9991,7 +12038,9 @@
           "name": "C. 긴급입찰 사유서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01911342&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10042,7 +12091,9 @@
           "name": "C. 긴급입찰 사유서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01911342&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10080,7 +12131,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00314378",
       "plan_no": "R26DD20966958",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10336,7 +12388,9 @@
           "name": "과업지시서_AI 기반 코스웨어 기능 고도화 개발 용역.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910908&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10486,7 +12540,9 @@
           "name": "공고문(AI기반 드론활용 산불감시 시스템 구축사업).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910649&bidPbancOrd=000&fileType=&fileSeq=7&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10541,7 +12597,41 @@
           "name": "입찰참가시_제출서류_서식-동서대학교 산학협력단.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910599&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "우리정보시스템",
+      "bid_count": 3,
+      "award_amount_eok": 3.5253,
+      "win_rate_pct": 88.455,
+      "status": "낙찰",
+      "award_to_budget_pct": 88.2,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "우리정보시스템",
+          "amount_eok": 3.5253,
+          "rate_pct": 88.455,
+          "bizno": "5043126127",
+          "ceo": "최주리"
+        },
+        {
+          "rank": 2,
+          "name": "유진이아이에스",
+          "amount_eok": 3.9258,
+          "rate_pct": 98.506,
+          "bizno": "6218142276",
+          "ceo": "신영산"
+        },
+        {
+          "rank": 3,
+          "name": "에이치앤티스",
+          "amount_eok": 3.975,
+          "rate_pct": 99.74,
+          "bizno": "7858802368",
+          "ceo": "김성기"
+        }
+      ],
+      "second": "유진이아이에스",
+      "first_rank": "우리정보시스템"
     },
     {
       "source": "g2b_api",
@@ -10592,7 +12682,8 @@
           "name": "[제안요청서] 부천시 스타트업 대상 AI 마케팅 컨설팅 프로젝트(입찰용).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910577&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10745,7 +12836,8 @@
           "name": "[붙임2]입찰참가신청서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910442&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -10847,7 +12939,8 @@
           "name": "대학혁신지원사업_입찰공고서(안)-정정공고.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910171&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -10898,7 +12991,9 @@
           "name": "2. 제안요청서 등.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909924&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -11116,7 +13211,137 @@
       "award_amount_eok": 0.275,
       "win_rate_pct": 90.998,
       "status": "낙찰",
-      "award_to_budget_pct": 91.7
+      "award_to_budget_pct": 91.7,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "휴네시온",
+          "amount_eok": 0.275,
+          "rate_pct": 90.998,
+          "bizno": "2148746095",
+          "ceo": "정동섭",
+          "price_score": 62.0
+        },
+        {
+          "rank": 2,
+          "name": "다알시스",
+          "amount_eok": 0.2939,
+          "rate_pct": 97.268,
+          "bizno": "3918601817",
+          "ceo": "최윤호",
+          "price_score": 58.0
+        },
+        {
+          "rank": null,
+          "name": "에이치앤엠",
+          "amount_eok": 0.2571,
+          "rate_pct": 85.08,
+          "bizno": "1298639945",
+          "ceo": "강윤구",
+          "price_score": 38.32
+        },
+        {
+          "rank": null,
+          "name": "명품시스템",
+          "amount_eok": 0.2578,
+          "rate_pct": 85.3,
+          "bizno": "3058194305",
+          "ceo": "장빛나",
+          "price_score": 39.2
+        },
+        {
+          "rank": null,
+          "name": "창일",
+          "amount_eok": 0.2586,
+          "rate_pct": 85.581,
+          "bizno": "1358190388",
+          "ceo": "김종수",
+          "price_score": 40.32
+        },
+        {
+          "rank": null,
+          "name": "나은엔지니어링",
+          "amount_eok": 0.2588,
+          "rate_pct": 85.64,
+          "bizno": "1228192774",
+          "ceo": "김철호",
+          "price_score": 40.56
+        },
+        {
+          "rank": null,
+          "name": "닛시시스템",
+          "amount_eok": 0.2589,
+          "rate_pct": 85.675,
+          "bizno": "8708802614",
+          "ceo": "서수진",
+          "price_score": 40.72
+        },
+        {
+          "rank": null,
+          "name": "노하우전기통신",
+          "amount_eok": 0.2594,
+          "rate_pct": 85.841,
+          "bizno": "1058649262",
+          "ceo": "양창화",
+          "price_score": 41.36
+        },
+        {
+          "rank": null,
+          "name": "에이치에스이노텍",
+          "amount_eok": 0.2596,
+          "rate_pct": 85.913,
+          "bizno": "3128646669",
+          "ceo": "박한석",
+          "price_score": 41.64
+        },
+        {
+          "rank": null,
+          "name": "대명통신",
+          "amount_eok": 0.2597,
+          "rate_pct": 85.93,
+          "bizno": "2758600893",
+          "ceo": "강봉수",
+          "price_score": 41.72
+        },
+        {
+          "rank": null,
+          "name": "링크넷코리아",
+          "amount_eok": 0.26,
+          "rate_pct": 86.034,
+          "bizno": "8918600507",
+          "ceo": "홍대진",
+          "price_score": 42.12
+        },
+        {
+          "rank": null,
+          "name": "부림",
+          "amount_eok": 0.26,
+          "rate_pct": 86.043,
+          "bizno": "1358126192",
+          "ceo": "배우상",
+          "price_score": 42.16
+        },
+        {
+          "rank": null,
+          "name": "수호네트워크",
+          "amount_eok": 0.3701,
+          "rate_pct": 122.473,
+          "bizno": "8838803069",
+          "ceo": "임지훈",
+          "price_score": 0.0
+        },
+        {
+          "rank": null,
+          "name": "튜닝맥가이버정보통신",
+          "amount_eok": 0.3741,
+          "rate_pct": 123.79,
+          "bizno": "8428803490",
+          "ceo": "안영환",
+          "price_score": 0.0
+        }
+      ],
+      "second": "다알시스",
+      "first_rank": "휴네시온"
     },
     {
       "source": "g2b_api",
@@ -11169,7 +13394,65 @@
       "award_amount_eok": 0.3711,
       "win_rate_pct": 86.483,
       "status": "낙찰",
-      "award_to_budget_pct": 86.3
+      "award_to_budget_pct": 86.3,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "닛시시스템",
+          "amount_eok": 0.3711,
+          "rate_pct": 86.483,
+          "bizno": "8708802614",
+          "ceo": "서수진",
+          "price_score": 43.92
+        },
+        {
+          "rank": 2,
+          "name": "노하우전기통신",
+          "amount_eok": 0.3719,
+          "rate_pct": 86.659,
+          "bizno": "1058649262",
+          "ceo": "양창화",
+          "price_score": 44.64
+        },
+        {
+          "rank": 3,
+          "name": "부림",
+          "amount_eok": 0.3725,
+          "rate_pct": 86.811,
+          "bizno": "1358126192",
+          "ceo": "배우상",
+          "price_score": 45.24
+        },
+        {
+          "rank": 4,
+          "name": "에이치앤엠",
+          "amount_eok": 0.3728,
+          "rate_pct": 86.869,
+          "bizno": "1298639945",
+          "ceo": "강윤구",
+          "price_score": 45.48
+        },
+        {
+          "rank": 5,
+          "name": "비에이앤티",
+          "amount_eok": 0.429,
+          "rate_pct": 99.974,
+          "bizno": "5498800478",
+          "ceo": "임종훈",
+          "price_score": 58.0
+        },
+        {
+          "rank": null,
+          "name": "어반아이티",
+          "amount_eok": 0.4455,
+          "rate_pct": 103.819,
+          "bizno": "3298800160",
+          "ceo": "윤치열",
+          "price_score": 0.0
+        }
+      ],
+      "second": "노하우전기통신",
+      "first_rank": "닛시시스템"
     },
     {
       "source": "g2b_api",
@@ -11275,7 +13558,8 @@
           "name": "대학혁신지원사업_입찰공고서(안)-최종.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910171&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -11326,7 +13610,13 @@
           "name": "공고문_디브리핑 및 평가시스템_본공고.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01910004&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "성암메테크",
+      "bid_count": 2,
+      "award_amount_eok": 0.78,
+      "win_rate_pct": 97.771,
+      "status": "낙찰",
+      "award_to_budget_pct": 97.7
     },
     {
       "source": "g2b_api",
@@ -11440,7 +13730,8 @@
           "name": "입찰공고문_(재공고)AI-Ready Data 저장 장치 구매.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909879&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -11656,7 +13947,8 @@
           "name": "공고문_2027 CES 연수 프로그램 용역_재공고.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909716&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -11919,7 +14211,8 @@
           "name": "붙임3. 제안요청서(해상교통 데이터 품질·특성 분석 및 AI 실증 활용 기술컨설팅 용역).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909315&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -11970,7 +14263,9 @@
           "name": "공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909277&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -12076,7 +14371,8 @@
           "name": "1. 입찰공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909228&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -12127,7 +14423,9 @@
           "name": "공내역 등.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909212&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -12283,7 +14581,33 @@
           "name": "1.2026년 Track Ⅱ JB-ROOT(지역 주력산업 성장) AI 융합 중환자실 간호 통합 실습 환경구축을 위한 기자재(인공호흡기외 4종)  구매 입찰 공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01909099&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "유한회사 비티메디칼",
+      "bid_count": 2,
+      "award_amount_eok": 0.5895,
+      "win_rate_pct": 97.906,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.3,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "유한회사 비티메디칼",
+          "amount_eok": 0.5895,
+          "rate_pct": 97.906,
+          "bizno": "7608803107",
+          "ceo": "이용열"
+        },
+        {
+          "rank": 2,
+          "name": "에이치메디칼",
+          "amount_eok": 0.5987,
+          "rate_pct": 99.434,
+          "bizno": "6443301525",
+          "ceo": "강해옥"
+        }
+      ],
+      "second": "에이치메디칼",
+      "first_rank": "유한회사 비티메디칼"
     },
     {
       "source": "g2b_api",
@@ -12330,7 +14654,33 @@
           "name": "1.2026년 Track Ⅱ JB-ROOT(지역 주력산업 성장) AI 융합 중환자실 간호 통합 실습 환경구축을 위한 기자재(성인환자시뮬레이터모형외2종) 구매 입찰 공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908784&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "유한회사 비티메디칼",
+      "bid_count": 2,
+      "award_amount_eok": 1.437,
+      "win_rate_pct": 99.273,
+      "status": "낙찰",
+      "award_to_budget_pct": 99.6,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "유한회사 비티메디칼",
+          "amount_eok": 1.437,
+          "rate_pct": 99.273,
+          "bizno": "7608803107",
+          "ceo": "이용열"
+        },
+        {
+          "rank": 2,
+          "name": "에이치메디칼",
+          "amount_eok": 1.441,
+          "rate_pct": 99.549,
+          "bizno": "6443301525",
+          "ceo": "강해옥"
+        }
+      ],
+      "second": "에이치메디칼",
+      "first_rank": "유한회사 비티메디칼"
     },
     {
       "source": "g2b_api",
@@ -12442,7 +14792,8 @@
           "name": "[별지 1] 엔지니어링사업 대가 산출 내역서(실비정액가산방식(전통사찰 방재시스템(지능형통합관제시스템))(1).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908628&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=05"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -12599,7 +14950,8 @@
           "name": "붙임2. 재공고문(결재용).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908354&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -12658,7 +15010,13 @@
           "name": "물품구매계약추가특수조건.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908256&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "라이프사이언스",
+      "bid_count": 2,
+      "award_amount_eok": 0.531,
+      "win_rate_pct": 97.103,
+      "status": "낙찰",
+      "award_to_budget_pct": 97.0
     },
     {
       "source": "g2b_api",
@@ -12713,7 +15071,13 @@
           "name": "물품구매계약추가특수조건.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01908200&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "비에스케이바이오",
+      "bid_count": 2,
+      "award_amount_eok": 0.292,
+      "win_rate_pct": 97.773,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.0
     },
     {
       "source": "g2b_api",
@@ -12919,7 +15283,13 @@
           "name": "공고관련_GPU.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907916&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "싸이버테크",
+      "bid_count": 3,
+      "award_amount_eok": 7.059,
+      "win_rate_pct": 97.342,
+      "status": "낙찰",
+      "award_to_budget_pct": 97.4
     },
     {
       "source": "g2b_api",
@@ -13184,7 +15554,403 @@
       "award_amount_eok": 0.2725,
       "win_rate_pct": 88.063,
       "status": "낙찰",
-      "award_to_budget_pct": 87.3
+      "award_to_budget_pct": 87.3,
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "상유정보통신",
+          "amount_eok": 0.2725,
+          "rate_pct": 88.063,
+          "bizno": "3140321055",
+          "ceo": "유동철"
+        },
+        {
+          "rank": 2,
+          "name": "우강테크",
+          "amount_eok": 0.2727,
+          "rate_pct": 88.109,
+          "bizno": "8978603889",
+          "ceo": "이희원"
+        },
+        {
+          "rank": 3,
+          "name": "케이티엔티",
+          "amount_eok": 0.2728,
+          "rate_pct": 88.162,
+          "bizno": "3148164047",
+          "ceo": "오성근"
+        },
+        {
+          "rank": 4,
+          "name": "유진아이티",
+          "amount_eok": 0.2731,
+          "rate_pct": 88.258,
+          "bizno": "3148197927",
+          "ceo": "홍영기"
+        },
+        {
+          "rank": 5,
+          "name": "더아미",
+          "amount_eok": 0.2733,
+          "rate_pct": 88.324,
+          "bizno": "3058145065",
+          "ceo": "홍범영"
+        },
+        {
+          "rank": 6,
+          "name": "계룡아이씨티",
+          "amount_eok": 0.2734,
+          "rate_pct": 88.327,
+          "bizno": "6968601798",
+          "ceo": "박성윤"
+        },
+        {
+          "rank": 7,
+          "name": "영전정보통신",
+          "amount_eok": 0.2734,
+          "rate_pct": 88.34,
+          "bizno": "3058195003",
+          "ceo": "윤정남"
+        },
+        {
+          "rank": 8,
+          "name": "승리정보통신",
+          "amount_eok": 0.2734,
+          "rate_pct": 88.349,
+          "bizno": "8808700445",
+          "ceo": "유지향"
+        },
+        {
+          "rank": 9,
+          "name": "두일정보통신",
+          "amount_eok": 0.2734,
+          "rate_pct": 88.354,
+          "bizno": "3058157182",
+          "ceo": "이순미"
+        },
+        {
+          "rank": 10,
+          "name": "진성네트웍스",
+          "amount_eok": 0.2736,
+          "rate_pct": 88.41,
+          "bizno": "3018625612",
+          "ceo": "박미영"
+        },
+        {
+          "rank": 11,
+          "name": "티제이비",
+          "amount_eok": 0.2737,
+          "rate_pct": 88.426,
+          "bizno": "3068119895",
+          "ceo": "김세범"
+        },
+        {
+          "rank": 12,
+          "name": "중부보안",
+          "amount_eok": 0.2737,
+          "rate_pct": 88.439,
+          "bizno": "3058171729",
+          "ceo": "도대욱"
+        },
+        {
+          "rank": 13,
+          "name": "오조씨엔에스",
+          "amount_eok": 0.2738,
+          "rate_pct": 88.474,
+          "bizno": "3058608726",
+          "ceo": "송준의"
+        },
+        {
+          "rank": 14,
+          "name": "동천하이테크",
+          "amount_eok": 0.2738,
+          "rate_pct": 88.478,
+          "bizno": "3058605087",
+          "ceo": "이재흥"
+        },
+        {
+          "rank": 15,
+          "name": "아워스",
+          "amount_eok": 0.2739,
+          "rate_pct": 88.519,
+          "bizno": "3058149402",
+          "ceo": "송치선"
+        },
+        {
+          "rank": 16,
+          "name": "시언",
+          "amount_eok": 0.2741,
+          "rate_pct": 88.575,
+          "bizno": "3918103182",
+          "ceo": "이현덕"
+        },
+        {
+          "rank": 17,
+          "name": "엔알",
+          "amount_eok": 0.2743,
+          "rate_pct": 88.623,
+          "bizno": "5258701611",
+          "ceo": "강봉규"
+        },
+        {
+          "rank": 18,
+          "name": "에스티씨",
+          "amount_eok": 0.2745,
+          "rate_pct": 88.694,
+          "bizno": "3148145598",
+          "ceo": "박광수"
+        },
+        {
+          "rank": 19,
+          "name": "혼정보통신",
+          "amount_eok": 0.2746,
+          "rate_pct": 88.72,
+          "bizno": "8278602014",
+          "ceo": "유정아"
+        },
+        {
+          "rank": 20,
+          "name": "에이스기전",
+          "amount_eok": 0.2746,
+          "rate_pct": 88.745,
+          "bizno": "3058620337",
+          "ceo": "이정현"
+        },
+        {
+          "rank": 21,
+          "name": "준성",
+          "amount_eok": 0.2748,
+          "rate_pct": 88.788,
+          "bizno": "3148652605",
+          "ceo": "최준환"
+        },
+        {
+          "rank": 22,
+          "name": "케이에스솔루션",
+          "amount_eok": 0.2749,
+          "rate_pct": 88.826,
+          "bizno": "3148186599",
+          "ceo": "김상순"
+        },
+        {
+          "rank": 23,
+          "name": "대명통신",
+          "amount_eok": 0.275,
+          "rate_pct": 88.845,
+          "bizno": "2758600893",
+          "ceo": "강봉수"
+        },
+        {
+          "rank": 24,
+          "name": "온세계정보통신",
+          "amount_eok": 0.275,
+          "rate_pct": 88.868,
+          "bizno": "3058164776",
+          "ceo": "박미경"
+        },
+        {
+          "rank": 25,
+          "name": "제이엔디",
+          "amount_eok": 0.275,
+          "rate_pct": 88.872,
+          "bizno": "3148637434",
+          "ceo": "정철호"
+        },
+        {
+          "rank": 26,
+          "name": "제이앤씨시스템",
+          "amount_eok": 0.2751,
+          "rate_pct": 88.907,
+          "bizno": "8598700460",
+          "ceo": "백익호"
+        },
+        {
+          "rank": 27,
+          "name": "진 솔루션",
+          "amount_eok": 0.2752,
+          "rate_pct": 88.916,
+          "bizno": "6058178597",
+          "ceo": "김용구"
+        },
+        {
+          "rank": 28,
+          "name": "엠지티",
+          "amount_eok": 0.2753,
+          "rate_pct": 88.94,
+          "bizno": "3148182346",
+          "ceo": "이선종"
+        },
+        {
+          "rank": 29,
+          "name": "디지털정보통신",
+          "amount_eok": 0.2753,
+          "rate_pct": 88.95,
+          "bizno": "3058148441",
+          "ceo": "김화중"
+        },
+        {
+          "rank": 30,
+          "name": "케이폴",
+          "amount_eok": 0.2753,
+          "rate_pct": 88.959,
+          "bizno": "4228802870",
+          "ceo": "박형근"
+        },
+        {
+          "rank": 31,
+          "name": "아이디",
+          "amount_eok": 0.2754,
+          "rate_pct": 88.979,
+          "bizno": "3058632740",
+          "ceo": "박근영"
+        },
+        {
+          "rank": 32,
+          "name": "케이아이티",
+          "amount_eok": 0.2756,
+          "rate_pct": 89.046,
+          "bizno": "1988700079",
+          "ceo": "최애자"
+        },
+        {
+          "rank": 33,
+          "name": "나루테크",
+          "amount_eok": 0.2756,
+          "rate_pct": 89.059,
+          "bizno": "3148630732",
+          "ceo": "김종수"
+        },
+        {
+          "rank": 34,
+          "name": "합동전기",
+          "amount_eok": 0.2757,
+          "rate_pct": 89.072,
+          "bizno": "3058121549",
+          "ceo": "최재익"
+        },
+        {
+          "rank": 35,
+          "name": "테라정보통신",
+          "amount_eok": 0.2757,
+          "rate_pct": 89.085,
+          "bizno": "4078127117",
+          "ceo": "김성현"
+        },
+        {
+          "rank": 36,
+          "name": "더블유아이티",
+          "amount_eok": 0.276,
+          "rate_pct": 89.183,
+          "bizno": "3058129497",
+          "ceo": "강철"
+        },
+        {
+          "rank": 37,
+          "name": "지엔소프트",
+          "amount_eok": 0.276,
+          "rate_pct": 89.19,
+          "bizno": "3148187147",
+          "ceo": "김진수"
+        },
+        {
+          "rank": 38,
+          "name": "에스디정보통신",
+          "amount_eok": 0.2761,
+          "rate_pct": 89.219,
+          "bizno": "2868101669",
+          "ceo": "신동규"
+        },
+        {
+          "rank": 39,
+          "name": "중앙통신",
+          "amount_eok": 0.2767,
+          "rate_pct": 89.396,
+          "bizno": "3058123509",
+          "ceo": "한의동"
+        },
+        {
+          "rank": 40,
+          "name": "명품시스템",
+          "amount_eok": 0.2769,
+          "rate_pct": 89.477,
+          "bizno": "3058194305",
+          "ceo": "장빛나"
+        },
+        {
+          "rank": 41,
+          "name": "오티에스",
+          "amount_eok": 0.2771,
+          "rate_pct": 89.543,
+          "bizno": "3058112787",
+          "ceo": "송무상"
+        },
+        {
+          "rank": 42,
+          "name": "디엘정보통신",
+          "amount_eok": 0.2773,
+          "rate_pct": 89.595,
+          "bizno": "6268601902",
+          "ceo": "손정근"
+        },
+        {
+          "rank": 43,
+          "name": "아이티정보통신",
+          "amount_eok": 0.2775,
+          "rate_pct": 89.653,
+          "bizno": "3058173386",
+          "ceo": "조기환"
+        },
+        {
+          "rank": 44,
+          "name": "시원전기",
+          "amount_eok": 0.2775,
+          "rate_pct": 89.657,
+          "bizno": "3088121081",
+          "ceo": "안혜영"
+        },
+        {
+          "rank": 45,
+          "name": "엘큐정보통신",
+          "amount_eok": 0.2778,
+          "rate_pct": 89.767,
+          "bizno": "6878600567",
+          "ceo": "이완규"
+        },
+        {
+          "rank": 46,
+          "name": "코어링크",
+          "amount_eok": 0.2786,
+          "rate_pct": 90.034,
+          "bizno": "3058151548",
+          "ceo": "김광호"
+        },
+        {
+          "rank": 47,
+          "name": "미래정보산업",
+          "amount_eok": 0.2827,
+          "rate_pct": 91.347,
+          "bizno": "3148124287",
+          "ceo": "김일수"
+        },
+        {
+          "rank": null,
+          "name": "우진엔지니어링",
+          "amount_eok": 0.272,
+          "rate_pct": 87.877,
+          "bizno": "3068128943",
+          "ceo": "정갑진"
+        },
+        {
+          "rank": null,
+          "name": "상왕기업",
+          "amount_eok": 0.31,
+          "rate_pct": 100.168,
+          "bizno": "3148613617",
+          "ceo": "임정호"
+        }
+      ],
+      "second": "우강테크",
+      "first_rank": "상유정보통신"
     },
     {
       "source": "g2b_api",
@@ -13474,7 +16240,8 @@
           "name": "AI 스마트 사회복지시설 CCTV 망분리 솔루션 구축 사업 제안요청서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905014&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -13482,7 +16249,7 @@
       "bid_ord": "000",
       "notice_date": "2026-12-16",
       "open_date": "2026-12-22",
-      "open_at": "2026-12-22 11:00",
+      "open_at": "2026-12-22 10:05",
       "close_at": "2026-12-22 10:00",
       "close_date": "2026-12-22",
       "org": "창신대학교",
@@ -13529,7 +16296,8 @@
           "name": "붙임1. 1-1. 입찰 재공고문(6축 협동로봇 외 2종).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904980&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -13576,7 +16344,8 @@
           "name": "AI 스마트 사회복지시설 실증사업 운영서버 도입 제안요청서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904810&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -13623,7 +16392,8 @@
           "name": "AI 스마트 사회복지시설 실증사업 운영서버 도입 제안요청서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904810&bidPbancOrd=002&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -13806,7 +16576,8 @@
           "name": "붙임1. 공고문(결재용).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896352&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -13924,7 +16695,8 @@
           "name": "제안요청서_제주대학교 AI 교육·행정·연구용 고성능 GPU 서버 구매.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907121&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -14048,7 +16820,8 @@
           "name": "(붙임3) 안전·보건조치 준수 서약서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01907010&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -14111,7 +16884,8 @@
           "name": "(붙임3) 안전·보건조치 준수 서약서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906809&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -14149,7 +16923,8 @@
       "prev_bid_no": null,
       "prespec_no": "R26BD00313878",
       "plan_no": "R26DD20965339",
-      "notice_files": []
+      "notice_files": [],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -14393,7 +17168,13 @@
           "name": "공개-원가계산서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01906558&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "천정플러스원",
+      "bid_count": 248,
+      "award_amount_eok": 1.1913,
+      "win_rate_pct": 89.996,
+      "status": "낙찰",
+      "award_to_budget_pct": 90.6
     },
     {
       "source": "g2b_api",
@@ -15134,7 +17915,21 @@
           "name": "2-2. 유지관리상품_규격서_라온피플.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905279&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "라온피플",
+          "amount_eok": 0.2316,
+          "rate_pct": 100.0,
+          "bizno": "1298641679",
+          "ceo": "이석중"
+        }
+      ],
+      "bid_count": 1,
+      "first_rank": "라온피플",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -15288,7 +18083,8 @@
           "name": "(붙임3)과업지시서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904840&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -15486,7 +18282,9 @@
           "name": "1. 공고문(AI 학생지원통합역량시스템 구축).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904532&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -15598,7 +18396,8 @@
           "name": "[제안요청서] JST공유대학 AI-LXP 기반 학습관리시스템(LMS) 고도화.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01904278&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -15771,7 +18570,28 @@
           "name": "2. 규격서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903723&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "씨이테크서비스",
+          "amount_eok": 0.2209,
+          "rate_pct": 80.32,
+          "bizno": "1438700934",
+          "ceo": "김양수"
+        },
+        {
+          "rank": null,
+          "name": "모르제",
+          "amount_eok": 0.2773,
+          "rate_pct": 100.836,
+          "bizno": "2838101700",
+          "ceo": "박영수"
+        }
+      ],
+      "bid_count": 2,
+      "first_rank": "씨이테크서비스",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -15822,7 +18642,8 @@
           "name": "2. 규격서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903634&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -16604,7 +19425,7 @@
       "bid_ord": "000",
       "notice_date": "2026-12-14",
       "open_date": "2026-12-28",
-      "open_at": "2026-12-28 11:00",
+      "open_at": "2026-12-28 10:46",
       "close_at": "2026-12-28 10:00",
       "close_date": "2026-12-28",
       "org": "전북특별자치도교육청",
@@ -16643,7 +19464,8 @@
           "name": "제안요청서_전북AI평가시스템 및 디지털 디딤돌반, 디지털역량강화 교원 연수.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903739&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -16694,7 +19516,8 @@
           "name": "2. 규격서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903723&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -16745,7 +19568,8 @@
           "name": "2. 규격서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903634&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -16910,7 +19734,8 @@
           "name": "제안요청서 2026년 OTT특화 콘텐츠 제작지원(IP확보형) VFX_AI 용역.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903507&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -16965,7 +19790,8 @@
           "name": "3. 제안요청서_AI 기반 rCF 복합소재 성형공정 최적화 사출 시스템.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01903464&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -17800,8 +20626,8 @@
       "bid_no": "R26BK01901820",
       "bid_ord": "000",
       "notice_date": "2026-12-14",
-      "open_date": "2026-12-30",
-      "open_at": "2026-12-30 10:00",
+      "open_date": "2026-12-28",
+      "open_at": "2026-12-28 13:46",
       "close_at": "2026-12-28 10:00",
       "close_date": "2026-12-28",
       "org": "재단법인 한국에이아이의료헬스케어연구원",
@@ -17848,7 +20674,8 @@
           "name": "제안요청서_피지컬AI 기업지원 오픈랩 디자인 구축 용역.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901820&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -18066,7 +20893,9 @@
           "name": "제안요청서(안) 최종본_261210.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01901586&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -18271,7 +21100,8 @@
           "name": "제안요청서(한국열린사이버대학교 AI 기반 학습지원 플랫폼 고도화 사업).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900987&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -18490,7 +21320,13 @@
           "name": "2026학년도 1, 2학년 AI 융합 비즈니스 크리에이터 캠프 위탁 용역 과업 지시서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900782&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "프로젝트에듀",
+      "bid_count": 12,
+      "award_amount_eok": 0.1039,
+      "win_rate_pct": 73.635,
+      "status": "낙찰",
+      "award_to_budget_pct": 74.2
     },
     {
       "source": "g2b_api",
@@ -18588,7 +21424,8 @@
           "name": "2026학년도 야구부 동계 해외전지훈련 특수조건.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01900732&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -19351,7 +22188,11 @@
       "bid_count": 60,
       "second": "대한정보통신",
       "first_rank": "세오",
-      "status": "1순위"
+      "status": "낙찰",
+      "winner": "세오",
+      "award_amount_eok": 6.9043,
+      "win_rate_pct": 85.535,
+      "award_to_budget_pct": 85.9
     },
     {
       "source": "g2b_api",
@@ -19518,7 +22359,12 @@
           "name": "4. 긴급입찰사유서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899958&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "한국정보공학",
+      "bid_count": 3,
+      "award_amount_eok": 10.245,
+      "status": "낙찰",
+      "award_to_budget_pct": 99.6
     },
     {
       "source": "g2b_api",
@@ -19573,7 +22419,9 @@
           "name": "붙임 1. 제2026-063호 입찰공고문(재공고).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899821&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -19628,7 +22476,9 @@
           "name": "2.물품공급 기술지원 협약서_날인.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899569&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -19683,7 +22533,9 @@
           "name": "3. 물품공급 기술지원협약서.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899564&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -20051,7 +22903,9 @@
           "name": "입찰공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01899254&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -20157,7 +23011,167 @@
           "name": "[제안요청서] 순천향대학교 산학협력단 AI리터러시와윤리.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898663&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "이너모션",
+          "amount_eok": null,
+          "rate_pct": 17.2615,
+          "bizno": "4118702136",
+          "ceo": "서윤경",
+          "price_score": 17.2615,
+          "tech_score": 71.5,
+          "total_score": 88.7615
+        },
+        {
+          "rank": 2,
+          "name": "에이레네미디어",
+          "amount_eok": null,
+          "rate_pct": 19.5063,
+          "bizno": "1414501034",
+          "ceo": "권용관",
+          "price_score": 19.5063,
+          "tech_score": 68.85,
+          "total_score": 88.3563
+        },
+        {
+          "rank": 3,
+          "name": "교육나무",
+          "amount_eok": null,
+          "rate_pct": 14.5714,
+          "bizno": "5218100919",
+          "ceo": "유동우",
+          "price_score": 14.5714,
+          "tech_score": 73.55,
+          "total_score": 88.1214
+        },
+        {
+          "rank": 4,
+          "name": "이음컨텐츠",
+          "amount_eok": null,
+          "rate_pct": 15.5165,
+          "bizno": "1388194516",
+          "ceo": "안정후",
+          "price_score": 15.5165,
+          "tech_score": 72.15,
+          "total_score": 87.6665
+        },
+        {
+          "rank": 5,
+          "name": "프로그미디어랩",
+          "amount_eok": null,
+          "rate_pct": 15.5298,
+          "bizno": "1138677115",
+          "ceo": "이경우",
+          "price_score": 15.5298,
+          "tech_score": 72.0,
+          "total_score": 87.5298
+        },
+        {
+          "rank": 6,
+          "name": "트루빈스",
+          "amount_eok": null,
+          "rate_pct": 16.5881,
+          "bizno": "1298675086",
+          "ceo": "정현희",
+          "price_score": 16.5881,
+          "tech_score": 70.85,
+          "total_score": 87.4381
+        },
+        {
+          "rank": 7,
+          "name": "모션파크",
+          "amount_eok": null,
+          "rate_pct": 16.5,
+          "bizno": "3401600438",
+          "ceo": "박권호",
+          "price_score": 16.5,
+          "tech_score": 70.45,
+          "total_score": 86.95
+        },
+        {
+          "rank": 8,
+          "name": "씨에스랩",
+          "amount_eok": null,
+          "rate_pct": 16.0286,
+          "bizno": "1078783598",
+          "ceo": "양창수",
+          "price_score": 16.0286,
+          "tech_score": 70.5,
+          "total_score": 86.5286
+        },
+        {
+          "rank": 9,
+          "name": "해피스토리",
+          "amount_eok": null,
+          "rate_pct": 15.9375,
+          "bizno": "1010793081",
+          "ceo": "장성순",
+          "price_score": 15.9375,
+          "tech_score": 69.4,
+          "total_score": 85.3375
+        },
+        {
+          "rank": 10,
+          "name": "소프트커뮤니케이션즈",
+          "amount_eok": null,
+          "rate_pct": 15.9375,
+          "bizno": "2648125486",
+          "ceo": "김미경",
+          "price_score": 15.9375,
+          "tech_score": 69.2,
+          "total_score": 85.1375
+        },
+        {
+          "rank": null,
+          "name": "미디어렉스",
+          "amount_eok": null,
+          "rate_pct": 16.5,
+          "bizno": "7812500816",
+          "ceo": "정정훈",
+          "price_score": 16.5,
+          "tech_score": 67.5,
+          "total_score": 84.0
+        },
+        {
+          "rank": null,
+          "name": "코드크레용",
+          "amount_eok": null,
+          "rate_pct": 15.5833,
+          "bizno": "7458802318",
+          "ceo": "박지복",
+          "price_score": 15.5833,
+          "tech_score": 66.2,
+          "total_score": 81.7833
+        },
+        {
+          "rank": null,
+          "name": "스튜디오노바",
+          "amount_eok": null,
+          "rate_pct": 15.8028,
+          "bizno": "6118130846",
+          "ceo": "박은원",
+          "price_score": 15.8028,
+          "tech_score": 58.4,
+          "total_score": 74.2028
+        },
+        {
+          "rank": null,
+          "name": "케이알",
+          "amount_eok": null,
+          "rate_pct": 14.3846,
+          "bizno": "7128602110",
+          "ceo": "류인국",
+          "price_score": 14.3846,
+          "tech_score": 55.65,
+          "total_score": 70.0346
+        }
+      ],
+      "bid_count": 14,
+      "second": "에이레네미디어",
+      "first_rank": "이너모션",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -20255,7 +23269,9 @@
           "name": "AI&RPA도입 에이젠틱 오토메이션 구축 사업_입찰공고서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898596&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -20310,7 +23326,58 @@
           "name": "AI&RPA도입 에이젠틱 오토메이션 구축 사업_입찰공고서.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898596&bidPbancOrd=001&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "다온플레이스",
+          "amount_eok": null,
+          "rate_pct": 9.8958,
+          "bizno": "4108706615",
+          "ceo": "박주현",
+          "price_score": 9.8958,
+          "tech_score": 82.91,
+          "total_score": 92.8058
+        },
+        {
+          "rank": 2,
+          "name": "유플러스아이티",
+          "amount_eok": null,
+          "rate_pct": 9.596,
+          "bizno": "1198196788",
+          "ceo": "김상하",
+          "price_score": 9.596,
+          "tech_score": 79.53,
+          "total_score": 89.126
+        },
+        {
+          "rank": null,
+          "name": "프롬프트타운",
+          "amount_eok": null,
+          "rate_pct": 10.0,
+          "bizno": "5268103003",
+          "ceo": "서진욱",
+          "price_score": 10.0,
+          "tech_score": 65.925,
+          "total_score": 75.925
+        },
+        {
+          "rank": null,
+          "name": "노드인프라",
+          "amount_eok": null,
+          "rate_pct": 9.7938,
+          "bizno": "5038702231",
+          "ceo": "양영석",
+          "price_score": 9.7938,
+          "tech_score": 64.68,
+          "total_score": 74.4738
+        }
+      ],
+      "bid_count": 4,
+      "second": "유플러스아이티",
+      "first_rank": "다온플레이스",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -20648,7 +23715,8 @@
           "name": "(재공고) 2026년 대전AI교육지원센터 SW AI 로봇 구매사업 공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01898272&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -20754,7 +23822,8 @@
           "name": "[붙임2]입찰참가신청서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897789&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -21166,7 +24235,9 @@
           "name": "08. 일반경쟁-2.3억초과-입찰공고문_177.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01897389&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -21270,7 +24341,8 @@
           "name": "4. (제안요청서)AI기반 평가서비스 고도화 구축 용역.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896991&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -21317,7 +24389,58 @@
           "name": "1. 입찰공고문_ AI기반 탄력주차 표준 가이드문서 및 인터페이스 표준 개발.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896600&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "키퍼코리아",
+          "amount_eok": null,
+          "rate_pct": 8.806,
+          "bizno": "4538603073",
+          "ceo": "한수창",
+          "price_score": 8.806,
+          "tech_score": 90.0,
+          "total_score": 98.806
+        },
+        {
+          "rank": 2,
+          "name": "대흥정보",
+          "amount_eok": null,
+          "rate_pct": 9.2476,
+          "bizno": "7728800234",
+          "ceo": "여범수",
+          "price_score": 9.2476,
+          "tech_score": 86.04,
+          "total_score": 95.2876
+        },
+        {
+          "rank": null,
+          "name": "코니크",
+          "amount_eok": null,
+          "rate_pct": 8.9394,
+          "bizno": "7258802935",
+          "ceo": "조영호",
+          "price_score": 8.9394,
+          "tech_score": 74.61,
+          "total_score": 83.5494
+        },
+        {
+          "rank": null,
+          "name": "에듀엠지티",
+          "amount_eok": null,
+          "rate_pct": 10.0,
+          "bizno": "2148862296",
+          "ceo": "정현정",
+          "price_score": 10.0,
+          "tech_score": 71.28,
+          "total_score": 81.28
+        }
+      ],
+      "bid_count": 4,
+      "second": "대흥정보",
+      "first_rank": "키퍼코리아",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -21596,7 +24719,9 @@
           "name": "공고서_R26BK01879103(국가,sw,중기간,수요,하도급지킴이_질병관리청).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01879103&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -21772,7 +24897,12 @@
           "name": "2. AX 비교과 데이터 기반 생성형 AI 실무 프로젝트 및 해외 산업체 연계 프로그램 운영 용역 입찰공고문.docx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01896303&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "winner": "시대의영웅",
+      "bid_count": 4,
+      "award_amount_eok": 0.63,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0
     },
     {
       "source": "g2b_api",
@@ -21991,7 +25121,35 @@
           "name": "붙임4 영남이공대학교 산학협력단 사업자등록증.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01895766&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "프리윌린",
+          "amount_eok": null,
+          "rate_pct": 19.4,
+          "bizno": "8348600713",
+          "ceo": "권기성",
+          "price_score": 19.4,
+          "tech_score": 76.5,
+          "total_score": 95.9
+        },
+        {
+          "rank": null,
+          "name": "노드인프라",
+          "amount_eok": null,
+          "rate_pct": 20.0,
+          "bizno": "5038702231",
+          "ceo": "양영석",
+          "price_score": 20.0,
+          "tech_score": 58.4,
+          "total_score": 78.4
+        }
+      ],
+      "bid_count": 2,
+      "first_rank": "프리윌린",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -22596,7 +25754,9 @@
           "name": "2. 제안요청서(공고)(예지보전 AI 학습 데이터 관리 시스템 구축 용역).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01895265&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -22647,7 +25807,9 @@
           "name": "2. 제안요청서(공고)(예지보전 AI 학습 데이터 관리 시스템 구축 용역).hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01895265&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -23203,7 +26365,13 @@
           "name": "규격서 등.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893562&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "라스코리아",
+      "bid_count": 11,
+      "award_amount_eok": 1.3661,
+      "win_rate_pct": 88.275,
+      "status": "낙찰",
+      "award_to_budget_pct": 85.4
     },
     {
       "source": "g2b_api",
@@ -23266,7 +26434,58 @@
           "name": "5. 입찰참가등록 서식 - 2027년~28년 지능형교통체계 유지관리 용역.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01893240&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "동림티엔에스",
+          "amount_eok": null,
+          "rate_pct": 9.6905,
+          "bizno": "2158622444",
+          "ceo": "이탁수",
+          "price_score": 9.6905,
+          "tech_score": 82.85,
+          "total_score": 92.5405
+        },
+        {
+          "rank": 2,
+          "name": "상림기술",
+          "amount_eok": null,
+          "rate_pct": 10.0,
+          "bizno": "1978702040",
+          "ceo": "임상일",
+          "price_score": 10.0,
+          "tech_score": 77.1375,
+          "total_score": 87.1375
+        },
+        {
+          "rank": null,
+          "name": "싸인텔레콤",
+          "amount_eok": null,
+          "rate_pct": 9.7884,
+          "bizno": "1148182595",
+          "ceo": "박영기",
+          "price_score": 9.7884,
+          "tech_score": 75.13,
+          "total_score": 84.9184
+        },
+        {
+          "rank": null,
+          "name": "진우에이티에스",
+          "amount_eok": null,
+          "rate_pct": 9.9268,
+          "bizno": "1058153698",
+          "ceo": "정진태",
+          "price_score": 9.9268,
+          "tech_score": 73.7675,
+          "total_score": 83.6943
+        }
+      ],
+      "bid_count": 4,
+      "second": "상림기술",
+      "first_rank": "동림티엔에스",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -23425,7 +26644,8 @@
           "name": "공내역서.xlsx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889183&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -24835,7 +28055,13 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01891066&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-12-21"
+      "award_lookup_at": "2026-12-21",
+      "winner": "리안시스템",
+      "bid_count": 2,
+      "award_amount_eok": 1.474,
+      "win_rate_pct": 95.605,
+      "status": "낙찰",
+      "award_to_budget_pct": 96.1
     },
     {
       "source": "g2b_api",
@@ -25367,7 +28593,124 @@
           "name": "(제안요청서) 출자사업 신청 운용사 AI비교 분석 시스템 구축 용역.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01890311&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "위레이저",
+          "amount_eok": null,
+          "rate_pct": 8.6357,
+          "bizno": "6798701392",
+          "ceo": "김현종",
+          "price_score": 8.6357,
+          "tech_score": 90.0,
+          "total_score": 98.6357
+        },
+        {
+          "rank": 2,
+          "name": "세이코어",
+          "amount_eok": null,
+          "rate_pct": 8.6271,
+          "bizno": "8348802582",
+          "ceo": "김성래",
+          "price_score": 8.6271,
+          "tech_score": 86.78,
+          "total_score": 95.4071
+        },
+        {
+          "rank": 3,
+          "name": "내담씨앤씨",
+          "amount_eok": null,
+          "rate_pct": 9.0029,
+          "bizno": "1298624627",
+          "ceo": "한창엽",
+          "price_score": 9.0029,
+          "tech_score": 83.78,
+          "total_score": 92.7829
+        },
+        {
+          "rank": 4,
+          "name": "투라인클라우드",
+          "amount_eok": null,
+          "rate_pct": 8.9178,
+          "bizno": "1448110864",
+          "ceo": "현승엽",
+          "price_score": 8.9178,
+          "tech_score": 80.78,
+          "total_score": 89.6978
+        },
+        {
+          "rank": null,
+          "name": "아이이에이",
+          "amount_eok": null,
+          "rate_pct": 9.1,
+          "bizno": "3158137674",
+          "ceo": "최중배",
+          "price_score": 9.1,
+          "tech_score": 77.78,
+          "total_score": 86.88
+        },
+        {
+          "rank": null,
+          "name": "래티스",
+          "amount_eok": null,
+          "rate_pct": 10.0,
+          "bizno": "5758102914",
+          "ceo": "강상원",
+          "price_score": 10.0,
+          "tech_score": 74.78,
+          "total_score": 84.78
+        },
+        {
+          "rank": null,
+          "name": "디컴트루",
+          "amount_eok": null,
+          "rate_pct": 8.6271,
+          "bizno": "6938801129",
+          "ceo": "진숭식",
+          "price_score": 8.6271,
+          "tech_score": 71.78,
+          "total_score": 80.4071
+        },
+        {
+          "rank": null,
+          "name": "그린다에이아이",
+          "amount_eok": null,
+          "rate_pct": 8.6592,
+          "bizno": "3098802709",
+          "ceo": "강호진",
+          "price_score": 8.6592,
+          "tech_score": 68.78,
+          "total_score": 77.4392
+        },
+        {
+          "rank": null,
+          "name": "제이앤씨시스템즈",
+          "amount_eok": null,
+          "rate_pct": 8.4932,
+          "bizno": "1138666108",
+          "ceo": "홍찬호",
+          "price_score": 8.4932,
+          "tech_score": 65.78,
+          "total_score": 74.2732
+        },
+        {
+          "rank": null,
+          "name": "인텔리콘연구소",
+          "amount_eok": null,
+          "rate_pct": 8.6512,
+          "bizno": "1388186812",
+          "ceo": "임영익",
+          "price_score": 8.6512,
+          "tech_score": 62.78,
+          "total_score": 71.4312
+        }
+      ],
+      "bid_count": 10,
+      "second": "세이코어",
+      "first_rank": "위레이저",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -25740,7 +29083,46 @@
           "name": "퇴직자근무현황 확인서.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885147&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "제타럭스 시스템",
+          "amount_eok": null,
+          "rate_pct": 8.2543,
+          "bizno": "2158763796",
+          "ceo": "고인석",
+          "price_score": 8.2543,
+          "tech_score": 81.513,
+          "total_score": 89.7673
+        },
+        {
+          "rank": null,
+          "name": "드림아이디어소프트",
+          "amount_eok": null,
+          "rate_pct": 10.0,
+          "bizno": "1158600908",
+          "ceo": "이제환",
+          "price_score": 10.0,
+          "tech_score": 76.041,
+          "total_score": 86.041
+        },
+        {
+          "rank": null,
+          "name": "디투이노베이션",
+          "amount_eok": null,
+          "rate_pct": 8.1709,
+          "bizno": "2148814533",
+          "ceo": "안지환",
+          "price_score": 8.1709,
+          "tech_score": 68.301,
+          "total_score": 76.4719
+        }
+      ],
+      "bid_count": 3,
+      "first_rank": "제타럭스 시스템",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -26683,7 +30065,9 @@
           "name": "기타계약서류(SH전자공고 제2026-387호)_재공고.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889603&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -26797,7 +30181,9 @@
           "name": "기타계약서류(SH전자공고 제2026-387호)_재공고.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01889326&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -27452,7 +30838,36 @@
           "name": "재공고서(국가SW,중기간,20억미만,발표,긴급,차등)_정보시스템유지관리서비스.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887477&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders": [
+        {
+          "rank": 1,
+          "name": "피씨엔",
+          "amount_eok": null,
+          "rate_pct": 9.7252,
+          "bizno": "2158607972",
+          "ceo": "송광헌",
+          "price_score": 9.7252,
+          "tech_score": 90.0,
+          "total_score": 99.7252
+        },
+        {
+          "rank": 2,
+          "name": "한국에스엔에스인재개발원",
+          "amount_eok": null,
+          "rate_pct": 10.0,
+          "bizno": "3358702851",
+          "ceo": "김두환",
+          "price_score": 10.0,
+          "tech_score": 86.22,
+          "total_score": 96.22
+        }
+      ],
+      "bid_count": 2,
+      "second": "한국에스엔에스인재개발원",
+      "first_rank": "피씨엔",
+      "status": "1순위"
     },
     {
       "source": "g2b_api",
@@ -27747,7 +31162,8 @@
           "name": "제안요청서_2026학년도 동계 교과(클라우드 Literacy, 소버린 AI Literacy) 교육과정 개발·운영 및 실습환경 지원 용역.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887095&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -27806,7 +31222,8 @@
           "name": "1. 입찰공고문 1부.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01887065&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -27916,7 +31333,8 @@
           "name": "제안요청서 등(AI로봇 디지털 트윈 기반 가상 시뮬레이션 및 통합 플랫폼).zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01886828&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -28955,7 +32373,9 @@
           "name": "입찰공고서_6146(국가_협상_공가).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01857400&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -30030,7 +33450,8 @@
           "name": "붙임문서.zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885499&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -30314,7 +33735,8 @@
           "name": "입찰공고문.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01885089&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -31066,7 +34488,9 @@
           "name": "입찰참가 제출서류 서식.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883728&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -31561,7 +34985,8 @@
           "name": "제안요청서_경희대_AI부트캠프_통합.hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01883222&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -32439,7 +35864,8 @@
           "name": "붙임-AI·협동로봇 융합 실습실 구축 물품 구매 업체 선정 입찰 공고〔2단계(규격·가격분리 동시)〕.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01882567&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -32683,7 +36109,8 @@
           "name": "입찰공고문 R26BK01872639.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01872639&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -33422,7 +36849,9 @@
           "name": "붙임4. 공단형 AI 플랫폼 구축 입찰공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01880143&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -37862,7 +41291,8 @@
           "name": "입찰공고서(국가_협상_수평_1458_중소_차등(3)_공동)(확대).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01876492&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -39424,7 +42854,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01874131&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -39579,7 +43010,8 @@
           "name": "공내역서.xlsx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01873604&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -40883,7 +44315,8 @@
           "name": "05. 입찰공고문_피지컬AI 데이터 공동활용 플랫폼 구축용역 - 수정.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868431&bidPbancOrd=001&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -41204,7 +44637,8 @@
           "name": "붙임1. 공고문(결재용).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01855286&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -42186,7 +45620,8 @@
           "name": "제안요청서_이동형드론통제소_재공고.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01869742&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -42625,7 +46060,9 @@
           "name": "공고자료(기뢰전).zip",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868936&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -42833,7 +46270,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01868326&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-12-14"
+      "award_lookup_at": "2026-12-14",
+      "winner": "에프앤마이스",
+      "bid_count": 6,
+      "award_amount_eok": 0.7828,
+      "status": "낙찰",
+      "award_to_budget_pct": 87.0
     },
     {
       "source": "g2b_api",
@@ -43735,7 +47177,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01867657&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-12-11"
+      "award_lookup_at": "2026-12-11",
+      "winner": "이지로보틱스",
+      "bid_count": 2,
+      "award_amount_eok": 25.8,
+      "status": "낙찰",
+      "award_to_budget_pct": 99.2
     },
     {
       "source": "g2b_api",
@@ -46504,7 +49951,9 @@
           "name": "R26BK01864639_국가과학기술연구회.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01864639&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -50449,7 +53898,8 @@
           "name": "공고서_국가_제한_디지털콘텐츠개발_단독_수요기관평가.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01834671&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -51033,7 +54483,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01862759&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -52785,7 +56236,8 @@
           "name": "2. 제안요청서_최종(공고용).pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847092&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -53388,7 +56840,13 @@
           "name": "2026학년도 양산인공지고등학교 AI융합팩토리과 실습기자재 구입 입찰 공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01859541&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
-      ]
+      ],
+      "winner": "지앨",
+      "bid_count": 2,
+      "award_amount_eok": 5.26,
+      "win_rate_pct": 98.32,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.3
     },
     {
       "source": "g2b_api",
@@ -56861,7 +60319,10 @@
       "bid_count": 8,
       "second": "아이엔소프트",
       "first_rank": "크래프틱시스템즈",
-      "status": "1순위"
+      "status": "낙찰",
+      "winner": "크래프틱시스템즈",
+      "award_amount_eok": 1.6,
+      "award_to_budget_pct": 96.6
     },
     {
       "source": "g2b_api",
@@ -58437,7 +61898,9 @@
           "name": "4.제안서 접수조서 양식 (1).hwp",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01854321&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -61319,7 +64782,13 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01847945&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
         }
       ],
-      "award_lookup_at": "2026-12-11"
+      "award_lookup_at": "2026-12-11",
+      "winner": "레드텍",
+      "bid_count": 51,
+      "award_amount_eok": 2.047,
+      "win_rate_pct": 97.365,
+      "status": "낙찰",
+      "award_to_budget_pct": 93.0
     },
     {
       "source": "g2b_api",
@@ -61568,7 +65037,9 @@
           "name": "[서식] 입찰업체 서약서 및 공동책임서.hwpx",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01822449&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28",
+      "bidders_empty": true
     },
     {
       "source": "g2b_api",
@@ -62079,7 +65550,12 @@
         }
       ],
       "award_lookup_at": "2026-12-21",
-      "bidders_empty": true
+      "bidders_empty": true,
+      "winner": "라이프멘토스",
+      "bid_count": 3,
+      "award_amount_eok": 7.9,
+      "status": "낙찰",
+      "award_to_budget_pct": 98.8
     },
     {
       "source": "g2b_api",
@@ -62647,7 +66123,8 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01848574&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "bidders_empty": true
+      "bidders_empty": true,
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -64703,7 +68180,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01846476&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-12-07"
+      "award_lookup_at": "2026-12-07",
+      "winner": "체리코끼리",
+      "bid_count": 2,
+      "award_amount_eok": 1.87,
+      "status": "낙찰",
+      "award_to_budget_pct": 93.5
     },
     {
       "source": "g2b_api",
@@ -65743,7 +69225,12 @@
         }
       ],
       "award_lookup_at": "2026-12-11",
-      "bidders_empty": true
+      "bidders_empty": true,
+      "winner": "삼성디지컴",
+      "bid_count": 2,
+      "award_amount_eok": 3.4588,
+      "status": "낙찰",
+      "award_to_budget_pct": 97.9
     },
     {
       "source": "g2b_api",
@@ -68200,7 +71687,8 @@
           "name": "공고서_국가_장기_일반_보안관제_단독_설명회_수요기관평가.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01837786&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -83931,7 +87419,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01826833&bidPbancOrd=000&fileType=&fileSeq=11&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-30"
+      "award_lookup_at": "2026-11-30",
+      "winner": "명지전문대학 산학협력단",
+      "bid_count": 4,
+      "award_amount_eok": 82.4878,
+      "status": "낙찰",
+      "award_to_budget_pct": 85.0
     },
     {
       "source": "g2b_api",
@@ -85209,7 +88702,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01826759&bidPbancOrd=002&fileType=&fileSeq=3&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-11-30"
+      "award_lookup_at": "2026-11-30",
+      "winner": "에이치엠컴퍼니",
+      "bid_count": 2,
+      "award_amount_eok": 2.3,
+      "status": "낙찰",
+      "award_to_budget_pct": 100.0
     },
     {
       "source": "g2b_api",
@@ -90670,7 +94168,8 @@
           "name": "입찰공고문.pdf",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01819516&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=03"
         }
-      ]
+      ],
+      "award_lookup_at": "2026-12-28"
     },
     {
       "source": "g2b_api",
@@ -94660,7 +98159,12 @@
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01745687&bidPbancOrd=001&fileType=&fileSeq=6&prcmBsneSeCd=03"
         }
       ],
-      "award_lookup_at": "2026-12-08"
+      "award_lookup_at": "2026-12-08",
+      "winner": "사단법인 한국국제개발협력센터",
+      "bid_count": 3,
+      "award_amount_eok": 14.4335,
+      "status": "낙찰",
+      "award_to_budget_pct": 90.9
     },
     {
       "source": "g2b_api",
@@ -121793,7 +125297,12 @@
         }
       ],
       "award_lookup_at": "2026-11-30",
-      "bidders_empty": true
+      "bidders_empty": true,
+      "winner": "지플러스",
+      "bid_count": 3,
+      "award_amount_eok": 11.4994,
+      "status": "낙찰",
+      "award_to_budget_pct": 91.3
     },
     {
       "source": "g2b_api",
@@ -195670,20 +199179,39 @@
     }
   ],
   "stats": {
-    "raw": 83,
-    "classified": 78,
-    "stored": 3221,
-    "band": 593,
-    "with_winner": 1274,
+    "raw": 410,
+    "classified": 388,
+    "stored": 3251,
+    "band": 595,
+    "with_winner": 1312,
     "awards": {
-      "fetched": 3402,
-      "updated": 4
+      "fetched": 14456,
+      "updated": 38
     },
     "scope": {
-      "생성형·Agent": 293,
-      "AI SW 확대": 2928
+      "생성형·Agent": 295,
+      "AI SW 확대": 2956
+    },
+    "awards_enrich": {
+      "range": {
+        "since": "2026-11-28",
+        "until": "2026-12-28"
+      },
+      "fetched": 23366,
+      "updated": 0,
+      "lookups": 80,
+      "lookup_api_errors": 0
+    },
+    "with_bidders": 631,
+    "bidders_enrich": {
+      "targets": 94,
+      "fetched": 94,
+      "updated": 32,
+      "empty": 62,
+      "skipped": 0,
+      "bootstrap_upserts": 0
     },
     "budget_sanitized": 0
   },
-  "reclassified_at": "2026-12-27T08:54:22Z"
+  "reclassified_at": "2026-12-28T09:52:51Z"
 }
