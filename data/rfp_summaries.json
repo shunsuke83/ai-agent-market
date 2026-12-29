@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T10:00:29Z",
+  "generated_at": "2026-12-29T09:37:10Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -40175,6 +40175,68 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01926689": {
+      "bid_no": "R26BK01926689",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-29T09:36:13Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "규격서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 15275,
+      "summary": {
+        "overview": "본 사업은 서울과학기술대학교 산학협력단의 연구를 위해 LLM/VLM 기반 디지털트윈 모델 자동 생성 및 가상데이터 생성용 전용 서버 1식을 구매·구축하는 사업입니다. 고성능 GPU 워크스테이션 서버 납품, 설치, 시운전 및 3년간의 무상 유지보수를 수행합니다.",
+        "evaluation": "규격·가격 동시입찰 방식으로, 제안서 평가 점수 85점 이상을 획득한 적격업체 중 예정가격 이하 최저가격 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "LLM/VLM 전용 서버 납품 및 설치",
+          "장비 시운전 및 성능 검증",
+          "3년간 무상 유지보수 수행",
+          "장비 운용 교육훈련 제공"
+        ],
+        "tech": [
+          "GPU 서버",
+          "LLM",
+          "VLM",
+          "NVIDIA RTX PRO 6000 Blackwell",
+          "Intel Xeon W9-3595X",
+          "Ubuntu Linux 24.04"
+        ],
+        "requirements": [
+          "나라장터 컴퓨터서버(4321150102) 입찰참가자격 등록 업체",
+          "소기업 또는 소상공인 확인서를 소지한 업체",
+          "LLM/VLM 기반 전용 서버 납품이 가능한 업체",
+          "조세포탈 등 비해당 서약서 제출 가능 업체"
+        ],
+        "cautions": [
+          "제안서 표지 및 본문에 회사명 등 특정 입찰자를 인식할 수 있는 일체의 표시 금지",
+          "수요기관 승인 없는 일괄 하도급 금지",
+          "규격기술입찰서 및 관련 서류는 e발주평가시스템을 통해 PDF 파일로 전자제출 필수 (총용량 300MB 이내)",
+          "낙찰 통보 후 10일 이내 계약 체결 필요"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01926781": {
       "bid_no": "R26BK01926781",
       "bid_ord": "000",
@@ -40232,6 +40294,211 @@
           "제안서 발표는 반드시 사업관리책임자(PM)가 직접 진행해야 하며 불참 시 입찰참가가 취소됨",
           "정성제안서 평가본 작성 시 표지 및 본문에 회사명, 대표자명, 로고 등 식별정보를 제외해야 함",
           "과업 수행 중 취득한 성과품의 소유권은 서울특별시에 귀속되며 관련 정보의 외부에 유출 및 누설을 금함"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01927682": {
+      "bid_no": "R26BK01927682",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=5&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=6&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2026-12-29T09:35:57Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2. 제안요청서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "1. 규격서.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "0. 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927682&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 8084,
+      "summary": {
+        "overview": "본 사업은 AI 기반 지역유산 디지털 큐레이션 및 생성형 인공지능 연구를 위해 대규모 데이터 처리와 고성능 GPU 연산이 가능한 연구 환경을 구축하는 것을 목적으로 합니다. 연구실 내 설치가 용이하도록 액체냉각 방식의 고성능 GPU 서버 1세트 및 표준 서버 랙을 공급받아 현장에 설치하고 운용 환경을 제공합니다.",
+        "evaluation": "제한(총액) 규격가격동시입찰 방식으로 제안서 서면평가 결과 100점 만점에 85점 이상을 득한 적격 업체를 대상으로 가격 개찰을 실시합니다.",
+        "tasks": [
+          "액체냉각 고성능 GPU 서버 납품 및 현장 설치",
+          "19인치 42U 표준 서버 랙 구성",
+          "Linux OS 및 CUDA/PyTorch 등 개발 환경 구축",
+          "장비 시험운영 및 제반 테스트 수행",
+          "엔지니어에 의한 무상 사용자 교육 실시",
+          "3년간 무상 사후관리 및 하자보수 지원"
+        ],
+        "tech": [
+          "고성능 GPU 서버",
+          "액체냉각(Direct Liquid Cooling)",
+          "대규모 언어모델(LLM)",
+          "검색증강생성(RAG)",
+          "CUDA 및 cuDNN",
+          "PyTorch 및 TensorFlow"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조 자격 요건 및 부정당업자 미제재자",
+          "소기업 또는 소상공인 확인서 소지자",
+          "컴퓨터서버(4321150102) 직접생산확인증명서 소지자",
+          "나라장터에 컴퓨터서버(4321150102) 제조 또는 공급물품 입찰참가자격 등록자"
+        ],
+        "cautions": [
+          "공동수급 불허",
+          "계약일로부터 6주(42일) 이내 납품 및 현장설치 완료 조건",
+          "검수 완료 후 3년 이상 무상 하자담보책임 준수",
+          "연구실 환경 운용을 위한 액체냉각 및 저소음 세부 규격 충족 필수"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01927697": {
+      "bid_no": "R26BK01927697",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927697&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927697&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-29T09:36:32Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서_국립목포대학교 AI 라운지 및 피지컬 AI 체험센터 구축.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "(원본) 입찰공고서_국립목포대학교 AI 라운지 및 피지컬 AI 체험센터 구축.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927697&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        },
+        {
+          "name": "긴급입찰사유서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318517&fileType=BFDTL&fileSeq=2"
+        }
+      ],
+      "fields": {
+        "period": "계약체결일로부터 2027. 2. 17.까지",
+        "sme_only": true,
+        "big_firm_limit": true,
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 47627,
+      "summary": {
+        "overview": "국립목포대학교 도림캠퍼스 정보종합센터 1층 공간(1,120.04㎡)에 AI 플랫폼, 로봇 연동, 디스플레이, 콘텐츠 및 교육 인프라를 종합 구축하는 사업입니다. 대학 구성원 및 지역 방문객이 상시 활용할 수 있는 통합 AI 체험·교육·실증 공간 조성을 목적으로 합니다. 과업기간은 계약체결일부터 2027년 2월 17일까지입니다.",
+        "evaluation": "기술능력평가 90%와 입찰가격평가 10%를 합산하여 기술평가 배점한도의 85% 이상인 협상적격자 중 고득점순으로 협상을 실시합니다.",
+        "tasks": [
+          "AI 플랫폼 및 공간 관제 시스템 구축",
+          "로봇 연동 및 시스템 통합",
+          "전시·체험 미디어 콘텐츠 개발",
+          "공간별 디스플레이 및 체험 HW 납품·설치",
+          "개인화 스튜디오 장비 및 가구 구축",
+          "AI·로봇 교육 커리큘럼 개발 및 운영 준비"
+        ],
+        "tech": [
+          "엣지 AI 추론 모듈",
+          "시각지능 및 엣지 익명화 비전 카메라",
+          "한국어 생성형 AI 및 RAG",
+          "디지털트윈 공간지능 오케스트레이션 플랫폼",
+          "로봇 플릿 관제 SW 및 3D 라이다",
+          "이머시브 미디어 서버 및 트래킹 SW"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업 또는 디지털콘텐츠개발서비스사업 등) 등록업체",
+          "중·소기업 또는 소상공인 확인서 소지업체 (대기업 참여제한)",
+          "분담 분야별 직접생산확인증명서 소지업체",
+          "분담이행방식 공동수급(대표사 포함 4인 이하) 또는 단독 입찰",
+          "하도급 불가 요건 충족업체"
+        ],
+        "cautions": [
+          "하도급이 엄격히 금지되며 공동수급체 구성원도 분담 부분을 하도급할 수 없음",
+          "분담이행방식의 공동수급만 가능하며 대표사가 통합 유지보수 및 하자보수 단일 창구 책임을 짐",
+          "2027년 3월 1년부터 1년간 무상 유지보수 의무 및 기간 내 별도 도입 로봇 3종의 무상 연동 작업을 수행해야 함",
+          "비전 카메라 등 수집 데이터는 엣지 익명화 처리하여 원본 미저장 및 외부 반출 금지 수칙을 준수해야 함"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01927891": {
+      "bid_no": "R26BK01927891",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927891&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927891&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312990&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312990&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312990&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2026-12-29T09:36:51Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "제안요청서_AI 기반 비파괴 품질등급 판별시스템.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312990&fileType=BFDTL&fileSeq=2"
+        },
+        {
+          "name": "재공고서_협상계약_수요기관평가).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01927891&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "사양서_AI 장비(수정).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00312990&fileType=BFDTL&fileSeq=3"
+        }
+      ],
+      "fields": {
+        "period": "착수일로부터 3개월"
+      },
+      "chars": 52325,
+      "summary": {
+        "overview": "목포시 마른김거래소에 반입되는 마른김의 품질 특성을 객관적이고 일관되게 평가하기 위해 AI 기반 비파괴 품질등급 판별 시스템을 구축하는 사업입니다. 7개 품질지표 측정 및 4등급 AI 판별 모델을 탑재한 비파괴 검사 통합장비 2대를 제작·설치하고, 통합관리 웹 플랫폼 및 DBMS 구축, 거래 플랫폼 연계 인터페이스를 개발합니다.",
+        "evaluation": "기술능력평가 80%와 입찰가격평가 20%를 합산하여 종합점수를 산출하고, 기술평가 배점한도의 85% 이상인 적격자 중 고득점순으로 협상을 진행하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "AI 비파괴 품질검사 통합장비 2대 제작 및 설치",
+          "7개 품질지표 및 4등급 AI 판별 모델 구축",
+          "통합관리 웹 플랫폼 및 DBMS 구축",
+          "마른김거래소 거래 플랫폼 연계 인터페이스 구축",
+          "성능시험, 데이터 검증 및 현장 시운전",
+          "운영자 교육 및 하자보증·기술지원"
+        ],
+        "tech": [
+          "AI 판별 모델",
+          "NIR 스펙트럼 측정기",
+          "CMOS 라인스캔/글로벌셔터 카메라",
+          "이미지 후처리 S/W",
+          "산업용 PC",
+          "DBMS"
+        ],
+        "requirements": [
+          "소프트웨어사업자(컴퓨터관련서비스사업, 업종코드 1468) 등록업체",
+          "나라장터에 적외선분광기(세부품명번호 4111540801) 제조 또는 공급물품 등록업체",
+          "대기업 및 중견기업 참여 제한 (사업금액 20억원 미만)",
+          "공동수급(공동이행방식) 가능 (5개사 이내, 최소지분율 5% 이상)",
+          "관련 경력이 확인되는 전문 기술인력 보유"
+        ],
+        "cautions": [
+          "사업의 전부 및 주요 부분에 대한 하도급은 허용되지 않으며, 부대 설치 업무에 한해 사전 서면 승인 후 일부 하도급 가능",
+          "제안서와 가격입찰서 중 어느 하나라도 미제출 시 입찰무효 처리됨",
+          "하자담보책임기간은 2년(단, SW 하자담보책임기간은 1년)임",
+          "장비 1대당 2개 이송라인으로 마른김 100장(속)당 180초 이내의 검사속도를 준수해야 함"
         ]
       },
       "model": "gemini-3.6-flash",

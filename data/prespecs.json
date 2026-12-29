@@ -1,11 +1,121 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T09:47:44Z",
+  "generated_at": "2026-12-29T09:30:08Z",
   "range": {
-    "since": "2026-12-14",
-    "until": "2026-12-28"
+    "since": "2026-12-26",
+    "until": "2026-12-29"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00320854",
+      "title": "2027년 AI·디지털분야 역량 교육 프로그램 개발·운영 용역",
+      "org": "서울특별시 구로구",
+      "order_org": "서울특별시 구로구",
+      "registered_at": "2026-12-29 18:04",
+      "registered_date": "2026-12-29",
+      "opinion_close_at": "2027-01-03 23:59",
+      "asign_budget_eok": 3.032,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320854&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00320818",
+      "title": "[앵커-Scaleup][앵커-R&D][앵커-AX] 2026년 영남대학교 앵커사업단 2차년도 산학연공동기술개발과제 성과공유회 용역(2차년도)",
+      "org": "영남대학교",
+      "order_org": "영남대학교",
+      "registered_at": "2026-12-29 16:48",
+      "registered_date": "2026-12-29",
+      "opinion_close_at": "2027-01-03 23:59",
+      "asign_budget_eok": 0.2832,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320818&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00320794",
+      "title": "2027년 건강모아 AI 학습 등 유지보수",
+      "org": "국민건강보험공단",
+      "order_org": "조달청",
+      "registered_at": "2026-12-29 16:24",
+      "registered_date": "2026-12-29",
+      "opinion_close_at": "2027-01-05 23:59",
+      "asign_budget_eok": 2.9957,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320794&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00320792",
+      "title": "2027년 AI이삭이 서비스 운영 사업 용역",
+      "org": "농촌진흥청",
+      "order_org": "조달청",
+      "registered_at": "2026-12-29 16:22",
+      "registered_date": "2026-12-29",
+      "opinion_close_at": "2027-01-05 23:59",
+      "asign_budget_eok": 6.2956,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320792&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00320552",
+      "title": "2027년 AI 요약 DB 구매 사업",
+      "org": "지식재산처",
+      "order_org": "조달청 대전지방조달청",
+      "registered_at": "2026-12-29 10:16",
+      "registered_date": "2026-12-29",
+      "opinion_close_at": "2027-01-03 23:59",
+      "asign_budget_eok": 2.0201,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320552&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00320407",
       "title": "국가과학AI연구센터 정보화전략계획(ISP) 수립 용역",
