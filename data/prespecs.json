@@ -1,11 +1,188 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T09:30:08Z",
+  "generated_at": "2026-12-30T09:18:18Z",
   "range": {
-    "since": "2026-12-26",
-    "until": "2026-12-29"
+    "since": "2026-12-27",
+    "until": "2026-12-30"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00321322",
+      "title": "AI 활용 보호체계 진단 및 개인정보 영향평가 사업",
+      "org": "서민금융진흥원",
+      "order_org": "서민금융진흥원",
+      "registered_at": "2026-12-30 18:08",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-04 23:59",
+      "asign_budget_eok": 3.44,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321322&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321322&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00321309",
+      "title": "(새로운 입찰) [AID] AI를 활용한 RPA 및 Agent 프로젝트 개발 사업",
+      "org": "영남이공대학교 산학협력단",
+      "order_org": "영남이공대학교 산학협력단",
+      "registered_at": "2026-12-30 17:40",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-04 23:59",
+      "asign_budget_eok": 1.2,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 에이전트"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321309&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00320903",
+      "title": "생성형 AI 기반 챗봇 구축",
+      "org": "경기도 광명시",
+      "order_org": "경기도 광명시",
+      "registered_at": "2026-12-30 16:24",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-02 23:59",
+      "asign_budget_eok": 2.7999,
+      "scope": "생성형·Agent",
+      "fields": [
+        "생성형·LLM"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320903&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00321248",
+      "title": "2027년 구미시 지능형교통체계(ITS) 유지관리 용역",
+      "org": "경상북도 구미시",
+      "order_org": "조달청 대구지방조달청",
+      "registered_at": "2026-12-30 16:10",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-04 23:59",
+      "asign_budget_eok": 4.3222,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321248&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00321146",
+      "title": "소재 전용 AI 컴퓨팅 인프라 장비 구축",
+      "org": "한국화학연구원",
+      "order_org": "조달청",
+      "registered_at": "2026-12-30 14:21",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-04 23:59",
+      "asign_budget_eok": 103.6731,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321146&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "thng",
+      "biz_div": "물품",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00321117",
+      "title": "의약품 AI 심사 및 산업지원 체계 구축(2차)",
+      "org": "식품의약품안전처",
+      "order_org": "조달청",
+      "registered_at": "2026-12-30 13:47",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-04 23:59",
+      "asign_budget_eok": 51.0622,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321117&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
+    {
+      "prespec_no": "R26BD00321071",
+      "title": "[청년] 청년도약 인재양성 부트캠프 반도체AI 초급과정 교육운영 및 중급과정 홍보지원·과정개발 용역",
+      "org": "조선이공대학교 산학협력단",
+      "order_org": "조선이공대학교 산학협력단",
+      "registered_at": "2026-12-30 11:27",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-03 23:59",
+      "asign_budget_eok": 0.77,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321071&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00320938",
+      "title": "경북대학교 Agentic AI 기반 학습설계 및 진로성장 지원 플랫폼(KNUWAY) 고도화 사업",
+      "org": "경북대학교 정보화본부",
+      "order_org": "조달청 대구지방조달청",
+      "registered_at": "2026-12-30 08:46",
+      "registered_date": "2026-12-30",
+      "opinion_close_at": "2027-01-04 23:59",
+      "asign_budget_eok": 4.0335,
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 에이전트"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00320938&fileType=BFDTL&fileSeq=1"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": true
+    },
     {
       "prespec_no": "R26BD00320854",
       "title": "2027년 AI·디지털분야 역량 교육 프로그램 개발·운영 용역",
