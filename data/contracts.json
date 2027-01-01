@@ -1,7 +1,549 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:23:30Z",
+  "generated_at": "2027-01-01T09:49:29Z",
   "contracts": [
+    {
+      "contract_no": "R26TA02605426",
+      "title": "[지원] 뇌졸중 환자(또는 장애인)의 회복을 위한 AI기반 하지재활 다기능(평가훈련예후추정) 평가 및 훈련 시스템 개발 및 검증",
+      "org": "보건복지부 국립재활원",
+      "contract_org": "조달청 서울지방조달청",
+      "signed_date": "2027-01-01",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 3.63,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "대구한의대학교산학협력단",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "5158206593"
+        }
+      ],
+      "bid_no": "R26BK01399620",
+      "registered_at": "2026-12-31 09:55",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02605426&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02565569",
+      "title": "KAC AI 중장기 마스터플랜(ISMP) 수립 용역(2차년도)",
+      "org": "한국공항공사",
+      "contract_org": "한국공항공사",
+      "signed_date": "2027-01-01",
+      "period_text": "금차 160일, 총차 205일",
+      "end_date": "2027-06-09",
+      "amount_eok": 26.73,
+      "long_term": "장기",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 엘지씨엔에스",
+          "role": "주계약업체",
+          "share": 50.0,
+          "bizno": "1168119477"
+        },
+        {
+          "name": "주식회사아이지엠세계경영연구원",
+          "role": "도급업체",
+          "share": 50.0,
+          "bizno": "1018624196"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-23 19:19",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02565569&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략"
+    },
+    {
+      "contract_no": "R26TA02624212",
+      "title": "2027년 기후부-AI 플랫폼 운영 및 서비스 개선",
+      "org": "기후에너지환경부",
+      "contract_org": "기후에너지환경부",
+      "signed_date": "2027-01-01",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 1.5,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 에이아이쓰리",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6048142515"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-29 08:34",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02624212&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "생성형·Agent",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02610657",
+      "title": "특수교 계측기 이상신호 분석을 위한 인공지능 적용성 검증(2/2차)",
+      "org": "국토안전관리원",
+      "contract_org": "국토안전관리원",
+      "signed_date": "2027-01-01",
+      "period_text": "금차 181일, 총차 259일",
+      "end_date": "2027-06-30",
+      "amount_eok": 2.1785,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "유니콘스(주)",
+          "role": "주계약업체",
+          "share": 70.0,
+          "bizno": "1058664278"
+        },
+        {
+          "name": "충남대학교 산학협력단",
+          "role": "도급업체",
+          "share": 30.0,
+          "bizno": "3148209264"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-30 21:49",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02610657&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02635681",
+      "title": "인적오류 특성 DB 기반 인적 수행도 평가예측 인공지능 핵심기능 개발(3차연도)",
+      "org": "한국철도기술연구원",
+      "contract_org": "한국철도기술연구원",
+      "signed_date": "2027-01-01",
+      "period_text": "금차 347일, 총차 849일",
+      "end_date": "2027-12-13",
+      "amount_eok": 5.12,
+      "long_term": "장기",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "한국과학기술원",
+          "role": "주계약업체",
+          "share": 52.0,
+          "bizno": "3148201980"
+        },
+        {
+          "name": "이엔유주식회사",
+          "role": "도급업체",
+          "share": 48.0,
+          "bizno": "3148619192"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-31 13:50",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02635681&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02163234",
+      "title": "충북대학교병원 AI 기반 진료시스템 서비스 도입 및 통합 플랫폼 구축 사업",
+      "org": "충북대학교병원",
+      "contract_org": "충북대학교병원",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 122일, 총차 122일",
+      "end_date": "2027-03-31",
+      "amount_eok": 8.4556,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "이지케어텍 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1018167322"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-31 10:05",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02163234&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02578050",
+      "title": "AI기반 중기 기상예측 기술개발(장기, 3차년도)",
+      "org": "기상청 국립기상과학원",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-31",
+      "period_text": null,
+      "end_date": null,
+      "amount_eok": 20.44,
+      "long_term": "장기",
+      "method": "수의계약",
+      "joint": true,
+      "firms": [
+        {
+          "name": "한국과학기술원",
+          "role": "주계약업체",
+          "share": 62.0,
+          "bizno": "3148201980"
+        },
+        {
+          "name": "서울대학교 산학협력단",
+          "role": "도급업체",
+          "share": 19.0,
+          "bizno": "1198203684"
+        },
+        {
+          "name": "광주과학기술원",
+          "role": "도급업체",
+          "share": 19.0,
+          "bizno": "4108207550"
+        }
+      ],
+      "bid_no": "R25BK00767738",
+      "registered_at": "2026-12-31 11:00",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02578050&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "데이터·예측"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02636775",
+      "title": "2027년 지능형 업무관리 플랫폼(온AI) 운영 및 유지관리",
+      "org": "한국지능정보사회진흥원",
+      "contract_org": "조달청 대구지방조달청",
+      "signed_date": "2026-12-31",
+      "period_text": "2027/12/31",
+      "end_date": "2027-12-31",
+      "amount_eok": 85.13,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": true,
+      "firms": [
+        {
+          "name": "(주)투이컨설팅",
+          "role": "도급업체",
+          "share": 10.0,
+          "bizno": "1168155115"
+        },
+        {
+          "name": "주식회사 솔리데오",
+          "role": "주계약업체",
+          "share": 45.0,
+          "bizno": "1168170775"
+        },
+        {
+          "name": "주식회사 유알피",
+          "role": "도급업체",
+          "share": 35.0,
+          "bizno": "1078655270"
+        },
+        {
+          "name": "주식회사 클라비",
+          "role": "도급업체",
+          "share": 10.0,
+          "bizno": "5868802378"
+        }
+      ],
+      "bid_no": "R26BK01921252",
+      "registered_at": "2026-12-31 10:39",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02636775&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02617278",
+      "title": "27년 AI 규제정보시스템 운영 및 유지관리 사업",
+      "org": "국무조정실",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-31",
+      "period_text": "2027/12/31",
+      "end_date": "2027-12-31",
+      "amount_eok": 6.95,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": true,
+      "firms": [
+        {
+          "name": "(주)브이티더블유",
+          "role": "주계약업체",
+          "share": 51.0,
+          "bizno": "2118669582"
+        },
+        {
+          "name": "(주)오투",
+          "role": "도급업체",
+          "share": 49.0,
+          "bizno": "1138604757"
+        }
+      ],
+      "bid_no": "R26BK01795021",
+      "registered_at": "2026-12-31 15:06",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02617278&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02651202",
+      "title": "AI 기반 생육지원 데이터센터 구축 ISMP 수립",
+      "org": "농림수산식품교육문화정보원",
+      "contract_org": "농림수산식품교육문화정보원",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 335일, 총차 335일",
+      "end_date": "2027-11-30",
+      "amount_eok": 9.7999,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)브이티더블유",
+          "role": "주계약업체",
+          "share": 70.0,
+          "bizno": "2118669582"
+        },
+        {
+          "name": "주식회사 옵트에이아이",
+          "role": "도급업체",
+          "share": 10.0,
+          "bizno": "1948702191"
+        },
+        {
+          "name": "주식회사 인핸스",
+          "role": "도급업체",
+          "share": 20.0,
+          "bizno": "1658602221"
+        }
+      ],
+      "bid_no": "R26BK01821717",
+      "registered_at": "2026-12-31 17:20",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02651202&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략"
+    },
+    {
+      "contract_no": "R26TA02608053",
+      "title": "2027년 AI내편중구 기능개선 및 유지관리 용역",
+      "org": "서울특별시 중구",
+      "contract_org": "서울특별시 중구",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 1.267,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 피씨엔",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "2158607972"
+        }
+      ],
+      "bid_no": "R26BK01819085",
+      "registered_at": "2026-12-30 13:43",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02608053&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02636680",
+      "title": "전주시  AI 스마트빌리지(한옥마을) 구축 사업",
+      "org": "전북특별자치도 전주시",
+      "contract_org": "전북특별자치도 전주시",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 180일, 총차 180일",
+      "end_date": "2027-07-02",
+      "amount_eok": 20.2005,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 케이티",
+          "role": "주계약업체",
+          "share": 54.46,
+          "bizno": "1028142945"
+        },
+        {
+          "name": "주식회사 조인잇",
+          "role": "도급업체",
+          "share": 45.54,
+          "bizno": "5698800996"
+        }
+      ],
+      "bid_no": "R26BK01867044",
+      "registered_at": "2026-12-31 14:15",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02636680&ctrtChgOrd=01&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02648511",
+      "title": "2027년 서울 AI 허브 건물(시설·미화)관리 용역 입찰_PA202602942",
+      "org": "서울대학교산학협력단",
+      "contract_org": "서울대학교산학협력단",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 9.6313,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)벨 에스엠",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1078680124"
+        }
+      ],
+      "bid_no": "R26BK01885799",
+      "registered_at": "2026-12-31 11:18",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02648511&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02644361",
+      "title": "AI기반 영농일지 통합 고도화 용역(2차분)",
+      "org": "제주특별자치도 농업기술원",
+      "contract_org": "제주특별자치도 농업기술원",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 179일, 총차 427일",
+      "end_date": "2027-06-28",
+      "amount_eok": 2.94,
+      "long_term": "장기",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)넥스트이지",
+          "role": "도급업체",
+          "share": 0.0,
+          "bizno": "6168131646"
+        },
+        {
+          "name": "주식회사 랩씨드",
+          "role": "주계약업체",
+          "share": 0.0,
+          "bizno": "6848802333"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-31 13:47",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02644361&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02585883",
+      "title": "인공지능 돌봄 로봇 관리 운영 용역(장기계속 계약) / 장기4차",
+      "org": "대전광역시",
+      "contract_org": "대전광역시",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 328일, 총차 1080일",
+      "end_date": "2027-11-24",
+      "amount_eok": 20.196,
+      "long_term": "장기",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "미스터마인드 주식회사",
+          "role": "주계약업체",
+          "share": null,
+          "bizno": "8018600765"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-31 15:04",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02585883&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02645452",
+      "title": "2027년 익산시 지능형교통체계(ITS) 유지관리 용역",
+      "org": "전북특별자치도 익산시",
+      "contract_org": "전북특별자치도 익산시",
+      "signed_date": "2026-12-31",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 2.6089,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "동원티앤씨 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "2638701692"
+        }
+      ],
+      "bid_no": "R26BK01917899",
+      "registered_at": "2026-12-31 13:07",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02645452&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
     {
       "contract_no": "R26TA01490146",
       "title": "2026 대학연계 방과후 AI-SW 특화 프로그램 지원 사업 용역",
@@ -602,6 +1144,327 @@
       "nature": null
     },
     {
+      "contract_no": "R26TA02617589",
+      "title": "기획예산처 AI·데이터 기반 정보보호 고도화 전략계획 수립 컨설팅 사업",
+      "org": "기획예산처",
+      "contract_org": "조달청",
+      "signed_date": "2026-12-30",
+      "period_text": "계약 후 120일 이내",
+      "end_date": "2027-04-29",
+      "amount_eok": 2.97,
+      "long_term": "신규",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)씨에이에스",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1168137757"
+        }
+      ],
+      "bid_no": "R26BK01834642",
+      "registered_at": "2026-12-30 18:58",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02617589&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략"
+    },
+    {
+      "contract_no": "R26TA02645493",
+      "title": "2027년 AI데이터안심활용센터 운영 및 유지보수",
+      "org": "한국지능정보사회진흥원",
+      "contract_org": "조달청 대구지방조달청",
+      "signed_date": "2026-12-30",
+      "period_text": "2027/12/31",
+      "end_date": "2027-12-31",
+      "amount_eok": 14.3946,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": true,
+      "firms": [
+        {
+          "name": "주식회사 피씨엔",
+          "role": "주계약업체",
+          "share": 45.3,
+          "bizno": "2158607972"
+        },
+        {
+          "name": "주식회사 아름아이씨티",
+          "role": "도급업체",
+          "share": 43.5,
+          "bizno": "1178191434"
+        },
+        {
+          "name": "주식회사 데이타스",
+          "role": "도급업체",
+          "share": 11.2,
+          "bizno": "5498601677"
+        }
+      ],
+      "bid_no": "R26BK01887477",
+      "registered_at": "2026-12-31 08:11",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02645493&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02630460",
+      "title": "2027년 AI 새빛봇 클라우드 인프라 이용",
+      "org": "경기도 수원시",
+      "contract_org": "경기도 수원시",
+      "signed_date": "2026-12-30",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 1.2896,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "카테노이드 주식회사",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "1148689540"
+        }
+      ],
+      "bid_no": null,
+      "registered_at": "2026-12-30 20:57",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02630460&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null
+    },
+    {
+      "contract_no": "R26TA02641844",
+      "title": "바이오데이터 기반 AI 기술 개발 지원 및 서비스플랫폼 구축 용역",
+      "org": "(재)원주의료기기산업진흥원",
+      "contract_org": "(재)원주의료기기산업진흥원",
+      "signed_date": "2026-12-30",
+      "period_text": "금차 122일, 총차 122일",
+      "end_date": "2027-04-30",
+      "amount_eok": 5.994,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 아이티앤",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "6538700858"
+        }
+      ],
+      "bid_no": "R26BK01901586",
+      "registered_at": "2026-12-31 11:43",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02641844&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "의료·바이오 AI"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02647691",
+      "title": "2027년 전북 AI 평가시스템, 디지털디딤돌반 및 디지털 역량강화 연수 위탁용역(수의시담)",
+      "org": "전북특별자치도교육청",
+      "contract_org": "전북특별자치도교육청",
+      "signed_date": "2026-12-30",
+      "period_text": "금차 59일, 총차 59일",
+      "end_date": "2027-02-26",
+      "amount_eok": 1.6243,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)에스넷",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4018152826"
+        }
+      ],
+      "bid_no": "R26BK01927925",
+      "registered_at": "2026-12-31 16:36",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02647691&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "연구·교육·행사"
+    },
+    {
+      "contract_no": "R26TA02600376",
+      "title": "국가생명공학정책연구센터 통합시스템 AX 전략수립(ISP·ISMP)",
+      "org": "한국생명공학연구원",
+      "contract_org": "조달청 대전지방조달청",
+      "signed_date": "2026-12-30",
+      "period_text": "2027/07/31",
+      "end_date": "2027-07-31",
+      "amount_eok": 1.35,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 미주씨앤디",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "3148637792"
+        }
+      ],
+      "bid_no": "R26BK01815091",
+      "registered_at": "2026-12-31 08:31",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02600376&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AX·전략"
+      ],
+      "nature": "ISP·전략"
+    },
+    {
+      "contract_no": "R26TA02646624",
+      "title": "AX 혁신 R&D센터 구축 설계 용역",
+      "org": "재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
+      "contract_org": "재단법인 대구디지털혁신진흥원(지역거점 AX혁신 기술개발 사업단)",
+      "signed_date": "2026-12-30",
+      "period_text": "금차 120일, 총차 120일",
+      "end_date": "2027-04-28",
+      "amount_eok": 7.04,
+      "long_term": "신규",
+      "method": "수의계약",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 동우에이스건축사사무소",
+          "role": "주계약업체",
+          "share": 57.87,
+          "bizno": "5028162909"
+        },
+        {
+          "name": "주식회사 세진이엔씨",
+          "role": "도급업체",
+          "share": 2.84,
+          "bizno": "5028140114"
+        },
+        {
+          "name": "(주)맥엔드엠이씨",
+          "role": "도급업체",
+          "share": 5.26,
+          "bizno": "2148732757"
+        },
+        {
+          "name": "(주)제원이엔씨",
+          "role": "도급업체",
+          "share": 2.55,
+          "bizno": "5028184897"
+        },
+        {
+          "name": "주식회사이노조경디자인",
+          "role": "도급업체",
+          "share": 0.71,
+          "bizno": "5028600534"
+        },
+        {
+          "name": "주식회사 서원이엔지",
+          "role": "도급업체",
+          "share": 5.97,
+          "bizno": "6588700756"
+        },
+        {
+          "name": "건축사사무소 태가",
+          "role": "도급업체",
+          "share": 24.8,
+          "bizno": "8173200864"
+        }
+      ],
+      "bid_no": "R26BK01839783",
+      "registered_at": "2026-12-31 15:43",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02646624&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화"
+    },
+    {
+      "contract_no": "R26TA02636787",
+      "title": "2027년 전주시 지능형교통시스템(ITS) 유지관리 용역",
+      "org": "전북특별자치도 전주시",
+      "contract_org": "전북특별자치도 전주시",
+      "signed_date": "2026-12-30",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 4.7918,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 마루이앤씨",
+          "role": "주계약업체",
+          "share": 100.0,
+          "bizno": "4028158842"
+        }
+      ],
+      "bid_no": "R26BK01895536",
+      "registered_at": "2026-12-31 14:55",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02636787&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02638708",
+      "title": "2027년~28년 지능형교통체계(ITS) 유지관리 용역(1차년도)",
+      "org": "울산광역시",
+      "contract_org": "울산광역시",
+      "signed_date": "2026-12-30",
+      "period_text": "금차 365일, 총차 731일",
+      "end_date": "2028-12-31",
+      "amount_eok": 63.0,
+      "long_term": "장기",
+      "method": "일반경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "(주)동림티엔에스",
+          "role": "주계약업체",
+          "share": 40.0,
+          "bizno": "2158622444"
+        },
+        {
+          "name": "(주)온브랜딩",
+          "role": "도급업체",
+          "share": 25.0,
+          "bizno": "6108167976"
+        },
+        {
+          "name": "가온아이티에스(주)",
+          "role": "도급업체",
+          "share": 35.0,
+          "bizno": "6208148388"
+        }
+      ],
+      "bid_no": "R26BK01893240",
+      "registered_at": "2026-12-31 14:10",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02638708&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
       "contract_no": "R26TA01997532",
       "title": "2026 산업 AI 통합브랜드 구축 및 컨퍼런스·특별전시관 기획·운영 대행",
       "org": "대한무역투자진흥공사",
@@ -1194,6 +2057,41 @@
       "bid_no": "R25BK01243484",
       "registered_at": "2026-12-29 18:47",
       "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02620010&ctrtChgOrd=00&prcmBsneSeCd=조070002&srchName=ctrtCrst&openUrl=Y",
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "운영·유지보수"
+    },
+    {
+      "contract_no": "R26TA02581108",
+      "title": "2027년 동두천시 지능형교통체계(ITS) 유지관리 용역",
+      "org": "경기도 동두천시",
+      "contract_org": "경기도 동두천시",
+      "signed_date": "2026-12-29",
+      "period_text": "금차 365일, 총차 365일",
+      "end_date": "2027-12-31",
+      "amount_eok": 1.385,
+      "long_term": "신규",
+      "method": "제한경쟁",
+      "joint": false,
+      "firms": [
+        {
+          "name": "주식회사 이츠",
+          "role": "주계약업체",
+          "share": 90.0,
+          "bizno": "1378643528"
+        },
+        {
+          "name": "주식회사 에이피솔루션",
+          "role": "도급업체",
+          "share": 10.0,
+          "bizno": "1708600701"
+        }
+      ],
+      "bid_no": "R26BK01848211",
+      "registered_at": "2026-12-31 15:43",
+      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02581108&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
       "scope": "AI SW 확대",
       "fields": [
         "AI 일반"
@@ -14900,35 +15798,6 @@
         "AX·전략"
       ],
       "nature": "ISP·전략"
-    },
-    {
-      "contract_no": "R26TA02163234",
-      "title": "충북대학교병원 AI 기반 진료시스템 서비스 도입 및 통합 플랫폼 구축 사업",
-      "org": "충북대학교병원",
-      "contract_org": "충북대학교병원",
-      "signed_date": "2026-09-01",
-      "period_text": "금차 122일, 총차 122일",
-      "end_date": "2026-12-31",
-      "amount_eok": 4.9184,
-      "long_term": "신규",
-      "method": "수의계약",
-      "joint": false,
-      "firms": [
-        {
-          "name": "이지케어텍 주식회사",
-          "role": "주계약업체",
-          "share": 100.0,
-          "bizno": "1018167322"
-        }
-      ],
-      "bid_no": null,
-      "registered_at": "2026-08-31 17:33",
-      "url": "https://www.g2b.go.kr/link/FIUA027_01/single/?ctrtNo=R26TA02163234&ctrtChgOrd=00&prcmBsneSeCd=조070003&srchName=ctrtCrst&openUrl=Y",
-      "scope": "AI SW 확대",
-      "fields": [
-        "AI 일반"
-      ],
-      "nature": "시스템 구축·고도화"
     },
     {
       "contract_no": "R26TA02185314",

@@ -1,11 +1,58 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T09:18:18Z",
+  "generated_at": "2027-01-01T09:44:22Z",
   "range": {
-    "since": "2026-12-27",
-    "until": "2026-12-30"
+    "since": "2026-12-29",
+    "until": "2027-01-01"
   },
   "prespecs": [
+    {
+      "prespec_no": "R26BD00321688",
+      "title": "(동의대학교 산학협력단) [앵커] 지역 중소기업 AX 전환을 위한 기술 실증 용역",
+      "org": "동의대학교 산학협력단",
+      "order_org": "동의대학교 산학협력단",
+      "registered_at": "2026-12-31 14:51",
+      "registered_date": "2026-12-31",
+      "opinion_close_at": "2027-01-05 23:59",
+      "asign_budget_eok": 0.8,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": null,
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321688&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321688&fileType=BFDTL&fileSeq=2"
+      ],
+      "biz": "servc",
+      "biz_div": "일반용역",
+      "sw_biz": false
+    },
+    {
+      "prespec_no": "R26BD00321596",
+      "title": "신약개발지원센터 5·6층 AI 기반 자율랩 및 자동화 플랫폼 시설 구축공사 설계용역",
+      "org": "오송첨단의료산업진흥재단",
+      "order_org": "오송첨단의료산업진흥재단",
+      "registered_at": "2026-12-31 13:38",
+      "registered_date": "2026-12-31",
+      "opinion_close_at": "2027-01-05 23:59",
+      "asign_budget_eok": 0.5956,
+      "scope": "AI SW 확대",
+      "fields": [
+        "AI 일반"
+      ],
+      "nature": "시스템 구축·고도화",
+      "bid_nos": [],
+      "spec_files": [
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321596&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321596&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321596&fileType=BFDTL&fileSeq=3"
+      ],
+      "biz": "servc",
+      "biz_div": "기술용역",
+      "sw_biz": false
+    },
     {
       "prespec_no": "R26BD00321322",
       "title": "AI 활용 보호체계 진단 및 개인정보 영향평가 사업",
@@ -153,7 +200,9 @@
         "AI 일반"
       ],
       "nature": "연구·교육·행사",
-      "bid_nos": [],
+      "bid_nos": [
+        "R26BK01931398"
+      ],
       "spec_files": [
         "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00321071&fileType=BFDTL&fileSeq=1"
       ],

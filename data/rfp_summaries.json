@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:43:32Z",
+  "generated_at": "2027-01-01T09:51:42Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -37206,6 +37206,66 @@
       "model": "gemini-3.6-flash",
       "status": "ok"
     },
+    "R26BK01905934": {
+      "bid_no": "R26BK01905934",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905934&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905934&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905934&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905934&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=03"
+      ],
+      "updated_at": "2027-01-01T09:50:40Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "18. 제안요청서_AI 기반 동물 인플루엔자 광범위 항원 설계 및 치료 항체 라이브러리 플랫폼 구축.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905934&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03"
+        },
+        {
+          "name": "18. 공고문_[학술] AI 기반 동물 인플루엔자 광범위 항원 설계 및 치료 항체 라이브러리 플랫폼 구축.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01905934&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "계약일로부터~2029.12.31.까지",
+        "subcontract_limit": true
+      },
+      "chars": 32242,
+      "summary": {
+        "overview": "본 사업은 인체 감염 위험이 있는 동물 인플루엔자 바이러스 변이에 대응하기 위해 AI 기반 범용 항원 예측 및 치료 항체 라이브러리 플랫폼을 구축하는 용역 사업입니다. 단백질 언어모델 및 구조예측 AI를 활용해 Group I/II 범용 항원과 항체 후보를 설계하고, in silico·in vitro·in vivo 동물 효능평가를 거쳐 최종 치료용 항체 후보를 도출합니다.",
+        "evaluation": "기술능력평가(90%)와 가격평가(10%)를 합산하여 기술평가 점수가 85% 이상인 자 중 고득점순으로 협상하는 협상에 의한 계약 방식입니다.",
+        "tasks": [
+          "동물 인플루엔자 서열 및 항원 구조 데이터 수집·전처리",
+          "단백질 언어모델 기반 범용 항원 예측 모델 구축 및 항체 후보 서열 도출",
+          "구조예측 AI 기반 3D 모델링 및 결합 친화도 in silico 분석",
+          "범용 항원 표적 항체 후보 제작 및 in vitro 결합력·중화능 평가",
+          "동물모델(in vivo) 활용 치료 효능 검증 및 항체 서열 최적화"
+        ],
+        "tech": [
+          "단백질 언어모델",
+          "구조예측 AI",
+          "3차원 구조 모델링",
+          "In silico 친화도 분석",
+          "Affinity Maturation (친화도 성숙)"
+        ],
+        "requirements": [
+          "나라장터 학술·연구용역(업종코드 1169) 등록 자격 보유자",
+          "연구책임자 자격 충족자(박사/전문자격 경력 5년, 석사 10년, 학사 12년 이상 등)",
+          "국가연구개발혁신법 등 관련 법령에 따라 참여제한 처분을 받지 않은 연구자",
+          "동물실험윤리위원회(IACUC) 심의 및 LMO 등 생명윤리·안전 법적 조건 이행 가능 기관"
+        ],
+        "cautions": [
+          "공동계약(공동수급) 및 하도급 불가",
+          "전체 사업기간(3년 총 4.2억 원) 금액으로 입찰가격 투찰",
+          "동물실험(IACUC) 심의결과서 제출 및 오믹스/연구데이터 기탁(CODA) 준수 필요",
+          "평가위원 사전 접촉 금지(위반 시 총점 5점 감점)"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01906932": {
       "bid_no": "R26BK01906932",
       "bid_ord": "000",
@@ -39990,17 +40050,65 @@
     },
     "R26BK01925226": {
       "bid_no": "R26BK01925226",
-      "bid_ord": "001",
+      "bid_ord": "002",
       "source": "notice",
       "source_urls": [
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=05",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=05",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=05"
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=05",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=002&fileType=&fileSeq=2&prcmBsneSeCd=05",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=002&fileType=&fileSeq=3&prcmBsneSeCd=05",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=002&fileType=&fileSeq=4&prcmBsneSeCd=05"
       ],
-      "updated_at": "2026-12-31T09:40:32Z",
-      "attempts": 1,
-      "files": [],
-      "status": "no_text"
+      "updated_at": "2027-01-01T09:50:17Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "과업지시서(27년 김제시 지능형 교통시스템(ITS) 유지보수 용역)_최종.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=002&fileType=&fileSeq=2&prcmBsneSeCd=05"
+        },
+        {
+          "name": "공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01925226&bidPbancOrd=002&fileType=&fileSeq=1&prcmBsneSeCd=05"
+        }
+      ],
+      "fields": {
+        "period": "종료 후 제3자가 동일용역을 수행하게 될 경우 계약상대자는 제3자에게 용역수행에 필요한 전반적인 사항에 대한"
+      },
+      "chars": 41120,
+      "summary": {
+        "overview": "본 사업은 김제시 지능형 교통체계(ITS) 시설물의 안정적인 운영과 신속한 장애 복구를 통해 중단 없는 교통정보 서비스를 제공하는 것을 목적으로 합니다. 과업 범위는 교통정보 센터 전산시스템, 네트워크, 소프트웨어 및 현장시설물(VMS, CCTV, 스마트교차로 등) 일체의 유지관리입니다. 사업 기간은 2027년 1월 1일부터 12월 31일까지 1년간 추진됩니다.",
+        "evaluation": "예정가격 이하 최저가(낙찰하한율 86.745%) 입찰자 순으로 전북특별자치도 정보통신용역 적격심사를 거쳐 종합평점 95점 이상인 자를 낙찰자로 결정합니다.",
+        "tasks": [
+          "ITS 센터 전산시스템 운영 관리",
+          "현장시설물 유지보수 및 예방정비",
+          "제어 및 운영 프로그램 유지관리",
+          "유지보수 전문인력(2명) 상주 근무",
+          "ITS 망구성도 및 정보 현행화",
+          "장애발생 시 긴급복구 및 비상대응"
+        ],
+        "tech": [
+          "Unix 서버",
+          "Oracle DBMS",
+          "CISCO 백본스위치",
+          "SSL-VPN",
+          "스마트교차로시스템",
+          "DSRC-RSE"
+        ],
+        "requirements": [
+          "입찰공고일 180일 전부터 전북특별자치도 내 주된 영업소를 둔 업체",
+          "소프트웨어사업자(컴퓨터관련서비스사업) 및 정보통신공사업 등록업체",
+          "중소기업자로서 직접생산증명서(정보시스템유지관리서비스) 소지 업체",
+          "최근 실적 산정기간 내 센터전산과 현장이 포함된 ITS 유지보수 단일 실적 보유 업체",
+          "Unix/Oracle 관리가능 중급기술자 1인 및 현장 초급숙련기술자 1인 이상 상주 투입"
+        ],
+        "cautions": [
+          "본 사업은 하도급이 불허되며 중견 및 대기업은 입찰에 참여할 수 없습니다.",
+          "적격심사 서류 제출 시 해당 HW/SW 부문 제조사(공급사)의 기술지원 확약서를 제출해야 합니다.",
+          "장애 통보 수신 후 4시간 이내 현장 도착, 24시간 이내 복구 완료 의무가 적용됩니다.",
+          "대금 청구 시 청구금액의 2.5%에 해당하는 전북특별자치도 지역개발공채를 매입해야 합니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
     },
     "R26BK01925461": {
       "bid_no": "R26BK01925461",
@@ -40191,61 +40299,61 @@
     },
     "R26BK01926689": {
       "bid_no": "R26BK01926689",
-      "bid_ord": "000",
+      "bid_ord": "001",
       "source": "notice",
       "source_urls": [
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
-        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
       ],
-      "updated_at": "2026-12-29T09:36:13Z",
+      "updated_at": "2027-01-01T09:50:05Z",
       "attempts": 0,
       "files": [
         {
-          "name": "제안요청서.hwp",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+          "name": "제안요청서(수정).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01"
         },
         {
-          "name": "규격서.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+          "name": "규격서(수정).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
         },
         {
-          "name": "입찰공고문.pdf",
-          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+          "name": "입찰공고문(수정).pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01926689&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01"
         }
       ],
       "fields": {
         "sme_only": true
       },
-      "chars": 15275,
+      "chars": 13048,
       "summary": {
-        "overview": "본 사업은 서울과학기술대학교 산학협력단의 연구를 위해 LLM/VLM 기반 디지털트윈 모델 자동 생성 및 가상데이터 생성용 전용 서버 1식을 구매·구축하는 사업입니다. 고성능 GPU 워크스테이션 서버 납품, 설치, 시운전 및 3년간의 무상 유지보수를 수행합니다.",
-        "evaluation": "규격·가격 동시입찰 방식으로, 제안서 평가 점수 85점 이상을 획득한 적격업체 중 예정가격 이하 최저가격 입찰자를 낙찰자로 선정합니다.",
+        "overview": "본 사업은 서울과학기술대학교 산학협력단의 LLM/VLM 기반 디지털트윈 모델 자동 생성·자기진화 및 가상데이터 생성용 전용 서버 1식을 구축하는 사업입니다. 제안사는 수요기관이 제시한 규격 기준을 충족하는 장비를 공급 및 설치하고 시운전까지 완료하여 2027년 4월 30일까지 납품해야 합니다.",
+        "evaluation": "규격·가격 동시입찰 방식으로 규격/기술평가 점수 85점 이상 획득 업체 중 예정가격 이하 최저가격 투찰자를 낙찰자로 선정합니다.",
         "tasks": [
-          "LLM/VLM 전용 서버 납품 및 설치",
-          "장비 시운전 및 성능 검증",
-          "3년간 무상 유지보수 수행",
-          "장비 운용 교육훈련 제공"
+          "전용 서버 납품 및 현장 설치",
+          "장비 시운전 및 연계 검증",
+          "3년간 무상 유지보수 지원",
+          "사용자 교육훈련 제공"
         ],
         "tech": [
-          "GPU 서버",
-          "LLM",
-          "VLM",
-          "NVIDIA RTX PRO 6000 Blackwell",
+          "LLM/VLM",
           "Intel Xeon W9-3595X",
-          "Ubuntu Linux 24.04"
+          "NVIDIA RTX PRO 6000 Blackwell Max-Q",
+          "Ubuntu Linux 24.04",
+          "NVMe SSD",
+          "Isaac Sim"
         ],
         "requirements": [
           "나라장터 컴퓨터서버(4321150102) 입찰참가자격 등록 업체",
-          "소기업 또는 소상공인 확인서를 소지한 업체",
-          "LLM/VLM 기반 전용 서버 납품이 가능한 업체",
-          "조세포탈 등 비해당 서약서 제출 가능 업체"
+          "소기업 또는 소상공인 확인서 소지 업체",
+          "LLM/VLM 기반 전용 서버 납품 가능 업체",
+          "제안요청서 및 규격서 사양 동등 이상 충족 업체"
         ],
         "cautions": [
-          "제안서 표지 및 본문에 회사명 등 특정 입찰자를 인식할 수 있는 일체의 표시 금지",
-          "수요기관 승인 없는 일괄 하도급 금지",
-          "규격기술입찰서 및 관련 서류는 e발주평가시스템을 통해 PDF 파일로 전자제출 필수 (총용량 300MB 이내)",
-          "낙찰 통보 후 10일 이내 계약 체결 필요"
+          "수요기관 사전 승인 없는 일괄 하도급 금지",
+          "제안서 표지 및 규격서에 회사명 등 특정 입찰자 인식 표기 금지",
+          "동등 이상 제품 제안 시 카탈로그/데이터시트 및 규격대비표 제출 필수",
+          "낙찰 후 제안 제품 변경 시 수요기관 사전 승인 필요"
         ]
       },
       "model": "gemini-3.6-flash",
@@ -40561,6 +40669,68 @@
       "attempts": 1,
       "files": [],
       "status": "no_text"
+    },
+    "R26BK01931498": {
+      "bid_no": "R26BK01931498",
+      "bid_ord": "001",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2027-01-01T09:51:09Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "(붙임2) 규격서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        },
+        {
+          "name": "(붙임3) 규격검토확인서.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        },
+        {
+          "name": "(붙임1) 공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931498&bidPbancOrd=001&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true
+      },
+      "chars": 9795,
+      "summary": {
+        "overview": "본 사업은 한국방송통신대학교 컴퓨터과학과의 2026학년도 실험실습용 기자재인 AI 서버와 노트북을 구매 납품하기 위한 건입니다. 계약체결일로부터 30일 이내에 지정 장소로 미사용 신품 및 정품 물품을 납품하고 정상 작동 여부를 확인해야 합니다.",
+        "evaluation": "예정가격 이하로서 예정가격의 88% 이상으로 견적서를 제출한 자 중 최저가격 제출자를 계약상대자로 결정합니다.",
+        "tasks": [
+          "AI 서버 및 노트북 기자재 납품",
+          "납품 물품 정상작동 확인",
+          "규격검토확인서 및 증빙서류 제출",
+          "무상 하자보수 및 사후관리"
+        ],
+        "tech": [
+          "NVIDIA DGX",
+          "Grace Blackwell Superchip",
+          "Jetson AGX Orin",
+          "M5 Max",
+          "NVMe SSD",
+          "Linux / macOS"
+        ],
+        "requirements": [
+          "나라장터에 서버(세부품명번호 4321150101) 제조 또는 공급물품으로 등록한 자",
+          "소기업 또는 소상공인 확인서를 소지한 자",
+          "국가계약법 시행령 제12조 및 시행규칙 제14조에 따른 자격을 갖춘 자",
+          "조달청 및 나라장터 전자입찰 이용자등록을 완료한 자"
+        ],
+        "cautions": [
+          "공동계약(공동수급)이 불가능합니다.",
+          "개찰 후 계약상대자 결정 예정자는 공고 규격 충족 여부를 확인하는 규격검토확인서 및 증빙을 제출해야 합니다.",
+          "소기업·소상공인 확인서는 견적서 제출 마감일 전일까지 발급된 것으로 유효기간 내에 있어야 합니다.",
+          "정당한 사유 없이 계약 체결을 포기하거나 미이행할 경우 향후 소액수의계약 대상 제외 등 제재를 받을 수 있습니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
     }
   }
 }
