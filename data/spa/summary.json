@@ -1,10 +1,10 @@
 {
-  "generated_at": "데이터 기준 2027-01-01 18:57 KST · D1 동기화 · CF 미러 동기화",
-  "generated_at_iso": "2027-01-01T18:57:54.597307+09:00",
+  "generated_at": "데이터 기준 2027-01-02 18:15 KST · D1 동기화 · CF 미러 동기화",
+  "generated_at_iso": "2027-01-02T18:15:59.427674+09:00",
   "has_fit": true,
   "total_notices": 1205,
   "open_notices": 73,
-  "new_notices": 40,
+  "new_notices": 38,
   "go_count": 0,
   "review_count": 21,
   "closing_soon": 59,
@@ -37,7 +37,7 @@
       "award_to_budget_pct": null,
       "win_rate_pct": null,
       "g2b_url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01931706&bidPbancOrd=000",
-      "hw_included": false,
+      "hw_included": true,
       "soft_excluded": false,
       "exclude_reason": null,
       "fit_verdict": "NO-GO",
@@ -46,6 +46,7 @@
         "솔루션 미매칭",
         "사업유형 기타",
         "일정 미충족 (마감까지 영업일 3일)",
+        "신용등급 미확인 (경영상태(신용등급) 평가 — 보유 B+, 감점 가능성 확인)",
         "구축·제품 중심 사업 아님(검토)",
         "GenON S/A 솔루션 신호 없음",
         "예산 55.9억 대형 — 제논 주관 컨소시엄 구성 가능할 때만 — 구간 기본 REVIEW"
@@ -78,6 +79,62 @@
         "presmpt_eok": 50.8498,
         "budget_kind": "배정예산",
         "source": "g2b_api"
+      },
+      "rfp_summary": {
+        "status": "ok",
+        "source": "notice",
+        "updated_at": "2027-01-02T09:11:24Z",
+        "model": "gemini-3.6-flash",
+        "overview": "제조 현장 물류 실증을 위해 이기종 자율주행 물류 운반 로봇(AMR) 5종 20대 및 통합 운영 플랫폼 1식을 구축하는 사업입니다. 전북대학교 지정 장소 3개 층에 분산 설치되며 이기종 AMR 통합 관제, 정밀 도킹, 표준 이적재 인터페이스 및 상위 시스템 연동을 통한 테스트베드 환경 생성을 목적으로 합니다.",
+        "tasks": [
+          "AMR 5종 20대 및 충전장치 납품",
+          "이기종 물류 오케스트레이션 솔루션 구축",
+          "이적재 포트·버퍼 및 정밀 도킹/PIO 설비 구축",
+          "통합 관제 서버 및 산업용 무선 AP 네트워크 구축",
+          "상위 시스템(MES·WMS·PLC 등) 연동 및 시운전",
+          "운영자 교육 훈련 및 기술지원"
+        ],
+        "tech": [
+          "SLAM 자율주행",
+          "이기종 AMR 통합관제 솔루션",
+          "E84 준용 병렬 I/O (PIO)",
+          "LiDAR 및 RGB-D 카메라",
+          "Wi-Fi 6 무선 AP 네트워크",
+          "Modbus TCP / 제조사 API 어댑터"
+        ],
+        "requirements": [
+          "「국가계약법 시행령」 제12조에 따른 유자격자",
+          "나라장터에 자동화생산시스템(2317168501) 제조 또는 공급 등록업체",
+          "중소기업·소상공인확인서 보유 업체",
+          "조달청 및 공공기관 제출용 신용평가등급확인서 제출 가능 업체",
+          "부정당업자 제재를 받고 있지 않은 업체"
+        ],
+        "evaluation": "규격가격동시입찰 방식으로 서면 규격 평가에서 100점 만점 중 85점 이상을 얻은 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 선정합니다.",
+        "cautions": [
+          "공동계약 및 공동수급 참여가 불가합니다.",
+          "예산 사용 기간 제한에 따라 납기 연장이 허용되지 않으므로 계약체결일로부터 6개월 이내 이행 완료가 가능해야 합니다.",
+          "향후 신축 테스트베드로의 이전을 고려하여 탈부착 및 재설치가 용이한 모듈형 구조로 설계·설치해야 합니다.",
+          "과업 수행 중 습득한 정보에 대한 대외비 준수 및 보안 책임이 적용됩니다."
+        ],
+        "period": null,
+        "condition_flags": [
+          "중소기업 제한 언급",
+          "제안 발표 있음"
+        ],
+        "files": [
+          {
+            "name": "규격제안요청서_최종.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+          },
+          {
+            "name": "KAIST 물품 구매 입찰 공고서_규격가격동시입찰_(재공고) 기술실증 테스트베드 AI 자율주행 물류 운반 Cell 시스템 구매_263935_최종.pdf",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+          },
+          {
+            "name": "물품 내역 및 세부 규격서_최종.hwpx",
+            "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+          }
+        ]
       },
       "fit_stops": [
         "일정 미충족 (마감까지 영업일 3일)"

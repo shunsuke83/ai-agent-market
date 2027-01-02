@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T09:51:42Z",
+  "generated_at": "2027-01-02T09:12:43Z",
   "summaries": {
     "R26BK01745687": {
       "bid_no": "R26BK01745687",
@@ -40670,6 +40670,72 @@
       "files": [],
       "status": "no_text"
     },
+    "R26BK01930533": {
+      "bid_no": "R26BK01930533",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930533&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930533&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=03",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318725&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318725&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318725&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2027-01-02T09:11:42Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "수정2 [붙임2] 전산감리 용역사업 제안요청서(지능형생활안정지원시스템 구축사업).hwp",
+          "url": "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00318725&fileType=BFDTL&fileSeq=1"
+        },
+        {
+          "name": "공고서R26BK01930533_감리(국가,제한,공동,차등,조달평가,온라인서면).hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01930533&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=03"
+        }
+      ],
+      "fields": {
+        "period": "❍ 계약체결일로부터 12개월",
+        "sme_only": true,
+        "subcontract_limit": true,
+        "presentation": true
+      },
+      "chars": 60116,
+      "summary": {
+        "overview": "본 사업은 근로복지공단의 지능형생활안정지원시스템 구축사업 전반에 대한 효율성 향상과 안정성 확보를 위해 수행되는 전산감리 용역입니다. 계약체결일로부터 12개월 동안 요구정의, 설계, 종료 등 3단계 현장감리를 추진하여 제반 과업 요구사항의 적정 이행 여부를 종합 점검합니다.",
+        "evaluation": "기술능력평가 90%와 가격평가 10%를 합산한 종합평가로 순위를 정하며, 차등점수제(2점 차)를 적용하여 우선협상대상자를 선정합니다.",
+        "tasks": [
+          "3단계 정기 현장감리 수행",
+          "과업 요구사항 이행 상태 점검",
+          "데이터베이스 및 이관 정합성 검증",
+          "정보보안 및 SW 보안약점 진단",
+          "시스템 아키텍처 및 대내외 연계 점검",
+          "사업 평가 및 사용자 만족도 조사"
+        ],
+        "tech": [
+          "VLM OCR",
+          "EAI/ESB",
+          "Open API",
+          "Web Service",
+          "전자정부 표준프레임워크",
+          "HTML5"
+        ],
+        "requirements": [
+          "정보시스템 감리법인(업종코드 6146) 등록 업체",
+          "중소기업 또는 소상공인 확인서 소지 업체 (대기업 및 중견기업 참여 불가)",
+          "감리 투입경력 1년 이상인 상근 수석감리원을 총괄감리원으로 배치",
+          "참여 감리원 중 해당 법인의 상근감리원 비율 50% 이상 유지",
+          "감리 대상 사업자와 특수관계 및 사업상 경쟁관계가 없을 것"
+        ],
+        "cautions": [
+          "하도급은 절대 불가하며, 공동수급(공동이행방식, 5개사 이하, 최소지분 10% 이상)만 가능합니다.",
+          "누출금지 대상정보 유출 등 보안 위규 시 보안위약금 부과 및 부정당업자 제재를 받을 수 있습니다.",
+          "현장감리 수행 기간 동안 투입감리원은 업무 일과시간 100% 상주해야 하며 임의 교체가 불가합니다.",
+          "가격입찰서와 제안서 중 하나라도 제출하지 않을 경우 입찰 무효 처리됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
     "R26BK01931498": {
       "bid_no": "R26BK01931498",
       "bid_ord": "001",
@@ -40727,6 +40793,190 @@
           "개찰 후 계약상대자 결정 예정자는 공고 규격 충족 여부를 확인하는 규격검토확인서 및 증빙을 제출해야 합니다.",
           "소기업·소상공인 확인서는 견적서 제출 마감일 전일까지 발급된 것으로 유효기간 내에 있어야 합니다.",
           "정당한 사유 없이 계약 체결을 포기하거나 미이행할 경우 향후 소액수의계약 대상 제외 등 제재를 받을 수 있습니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01931706": {
+      "bid_no": "R26BK01931706",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2027-01-02T09:11:24Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "규격제안요청서_최종.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=4&prcmBsneSeCd=01"
+        },
+        {
+          "name": "KAIST 물품 구매 입찰 공고서_규격가격동시입찰_(재공고) 기술실증 테스트베드 AI 자율주행 물류 운반 Cell 시스템 구매_263935_최종.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "물품 내역 및 세부 규격서_최종.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01931706&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {
+        "sme_only": true,
+        "presentation": true
+      },
+      "chars": 32438,
+      "summary": {
+        "overview": "제조 현장 물류 실증을 위해 이기종 자율주행 물류 운반 로봇(AMR) 5종 20대 및 통합 운영 플랫폼 1식을 구축하는 사업입니다. 전북대학교 지정 장소 3개 층에 분산 설치되며 이기종 AMR 통합 관제, 정밀 도킹, 표준 이적재 인터페이스 및 상위 시스템 연동을 통한 테스트베드 환경 생성을 목적으로 합니다.",
+        "evaluation": "규격가격동시입찰 방식으로 서면 규격 평가에서 100점 만점 중 85점 이상을 얻은 적격자 중 예정가격 이하 최저가 입찰자를 낙찰자로 선정합니다.",
+        "tasks": [
+          "AMR 5종 20대 및 충전장치 납품",
+          "이기종 물류 오케스트레이션 솔루션 구축",
+          "이적재 포트·버퍼 및 정밀 도킹/PIO 설비 구축",
+          "통합 관제 서버 및 산업용 무선 AP 네트워크 구축",
+          "상위 시스템(MES·WMS·PLC 등) 연동 및 시운전",
+          "운영자 교육 훈련 및 기술지원"
+        ],
+        "tech": [
+          "SLAM 자율주행",
+          "이기종 AMR 통합관제 솔루션",
+          "E84 준용 병렬 I/O (PIO)",
+          "LiDAR 및 RGB-D 카메라",
+          "Wi-Fi 6 무선 AP 네트워크",
+          "Modbus TCP / 제조사 API 어댑터"
+        ],
+        "requirements": [
+          "「국가계약법 시행령」 제12조에 따른 유자격자",
+          "나라장터에 자동화생산시스템(2317168501) 제조 또는 공급 등록업체",
+          "중소기업·소상공인확인서 보유 업체",
+          "조달청 및 공공기관 제출용 신용평가등급확인서 제출 가능 업체",
+          "부정당업자 제재를 받고 있지 않은 업체"
+        ],
+        "cautions": [
+          "공동계약 및 공동수급 참여가 불가합니다.",
+          "예산 사용 기간 제한에 따라 납기 연장이 허용되지 않으므로 계약체결일로부터 6개월 이내 이행 완료가 가능해야 합니다.",
+          "향후 신축 테스트베드로의 이전을 고려하여 탈부착 및 재설치가 용이한 모듈형 구조로 설계·설치해야 합니다.",
+          "과업 수행 중 습득한 정보에 대한 대외비 준수 및 보안 책임이 적용됩니다."
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01932234": {
+      "bid_no": "R26BK01932234",
+      "bid_ord": "000",
+      "source": "notice+prespec",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316005&fileType=BFDTL&fileSeq=1",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316005&fileType=BFDTL&fileSeq=2",
+        "https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316005&fileType=BFDTL&fileSeq=3"
+      ],
+      "updated_at": "2027-01-02T09:12:22Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "1. 입찰공고문_(혁신)AI-Care 365 시스템 지원 GPU 서버 1세트 구매.hwp",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2. 물품 총괄표 및 사양서_(혁신)AI-Care 365 시스템 지원 GPU 서버 1세트 구매.hwpx",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932234&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 7779,
+      "summary": {
+        "overview": "본 사업은 전주비전대학교 산학협력단의 (혁신) AI-Care 365 시스템 운영을 지원하기 위한 GPU 서버 1세트를 구매하고 설치하는 사업입니다. 제안 물품의 납품, 시운전, 사용자 교육 및 검사완료일로부터 1년간의 무상 하자보증 지원을 목적으로 합니다.",
+        "evaluation": "규격입찰서 서류 평가를 통해 적격자로 확정된 업체 중 예정가격 이하 최저가격으로 가격입찰서를 제출한 업체를 낙찰자로 선정하는 2단계(규격·가격 분리 동시) 최저가 입찰 방식입니다.",
+        "tasks": [
+          "GPU 서버 1세트 납품 및 설치",
+          "시스템 시운전 및 사용자 교육",
+          "제조사 공급 및 기술지원 확약서 제출",
+          "1년간 무상 하자보증 및 장애 대응"
+        ],
+        "tech": [
+          "GPU 서버(KTNF KR580S3)",
+          "Intel Xeon Gold 6530 CPU",
+          "NVIDIA RTX PRO 6000 96GB",
+          "DDR5 ECC RDIMM 메모리",
+          "U.2 NVMe SSD / SATA SSD",
+          "PCIe4 NVMe HW RAID 컨트롤러"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조 자격요건을 갖추고 제76조에 의한 입찰참가자격 제한을 받지 아니한 자",
+          "조달청 나라장터에 입찰참가자격 등록을 완료한 업체",
+          "물품사양서의 규격 또는 동등 이상 제품을 기한 내 납품할 수 있는 업체",
+          "제조사가 아닌 경우 계약 시 제조사(또는 국내 공식수입사)의 공급증명원 및 기술지원·A/S 확약서 제출 가능 자"
+        ],
+        "cautions": [
+          "규격입찰서는 대학 총무지원실로 방문/우편 제출해야 하며, 가격입찰서는 나라장터 전자 제출만 가능",
+          "규격입찰서에는 가격을 기재하지 않아야 하며, 동등 이상 제품 제안 시 요구 규격 비교 근거 제출 필수",
+          "낙찰 통지 후 5일 이내 계약 미체결 시 입찰보증금(입찰금액 5/100 이상)은 대학에 귀속됨",
+          "가격입찰 시 면세사업자 포함 부가가치세를 포함한 총액으로 투찰해야 함"
+        ]
+      },
+      "model": "gemini-3.6-flash",
+      "status": "ok"
+    },
+    "R26BK01932450": {
+      "bid_no": "R26BK01932450",
+      "bid_ord": "000",
+      "source": "notice",
+      "source_urls": [
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01",
+        "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=3&prcmBsneSeCd=01"
+      ],
+      "updated_at": "2027-01-02T09:12:04Z",
+      "attempts": 0,
+      "files": [
+        {
+          "name": "2026-05 규격서.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=1&prcmBsneSeCd=01"
+        },
+        {
+          "name": "2026-05 입찰공고문.pdf",
+          "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01932450&bidPbancOrd=000&fileType=&fileSeq=2&prcmBsneSeCd=01"
+        }
+      ],
+      "fields": {},
+      "chars": 5435,
+      "summary": {
+        "overview": "본 사업은 국가연구개발(R&D)사업 로봇연구를 위한 서버용 워크스테이션 1대 및 소형 AI 컴퓨터(DGX Spark) 2대를 구입 및 구축하는 사업입니다. 입찰업체는 계약 후 28일 이내 장비 납품·설치, 수냉 시스템 제어 구축, OS 및 AI 개발 환경 세팅을 완료하고 시스템 안정화를 수행해야 합니다.",
+        "evaluation": "일반경쟁입찰 기반의 제한적 최저가(낙찰하한율 적용, 예정가격 이하) 낙찰 방식으로 낙찰자를 결정합니다.",
+        "tasks": [
+          "서버 및 소형 AI 컴퓨터 납품·설치",
+          "Linux OS 및 AI 개발 환경 설치·검증",
+          "4-GPU 수냉 시스템 구축 및 모니터링 설정",
+          "24시간 Full Load 부하 테스트 및 보고서 작성",
+          "교내 네트워크 및 원격 접속(SSH, IPMI) 설정",
+          "폐자재 수거 및 운영 매뉴얼 제출"
+        ],
+        "tech": [
+          "GPU 서버",
+          "NVIDIA RTX PRO 6000 Blackwell",
+          "DGX Spark",
+          "4-GPU 수냉 시스템",
+          "Linux (Ubuntu 24.04)",
+          "CUDA / PyTorch / TensorFlow"
+        ],
+        "requirements": [
+          "국가계약법 시행령 제12조에 따른 경쟁입찰 참가자격을 갖춘 업체",
+          "부정당업자 제재, 부도, 파산, 회생절차 진행 중이 아닌 업체",
+          "전 품목 제조사 정품공급확약서 및 기술지원확인서 제출 가능 업체",
+          "입찰 시 예상견적서의 10% 이상 입찰보증보험증권 제출 업체"
+        ],
+        "cautions": [
+          "계약체결일로부터 28일 이내 납품 및 설치 완료 (이후 14일 이내 검수 완료)",
+          "입찰 시 제조사 정품공급확약서 및 기술지원확인서 필수 제출",
+          "GPU/CPU 100% Full Load 상태 24시간 구동 증빙 및 검수 보고서 제출 필수",
+          "납품 전 설치 장소의 전원 용량(3kW 이상 부하 대응) 사전 현장 확인 필요"
         ]
       },
       "model": "gemini-3.6-flash",
